@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261129-81 seq=81 exp=1796050522",
+      "advancedStatus": "pack_id=20261129-82 seq=82 exp=1796050776",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:55",
+      "lastChecked": "14:59",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-29",
-    "expiresAt": "2026-11-30 14:55",
+    "expiresAt": "2026-11-30 14:59",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Halvash website reported that Molavi Bashir Salahzehi, a local commander of the IRGC, was killed in a shooting in Sarbaz County. Salahzehi was shot around 2 PM and died. The Sarbaz County police commander said two unknown motorcyclists fled after the shooting, and efforts to arrest the perpetrators continue.",
-        "time": "14:56",
-        "ts": 1795877808
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -826,14 +819,21 @@
         "text": "The commander of Shiraz county police reported the arrest of a citizen on suspicion of burning banners related to gatherings in this county.",
         "time": "14:54",
         "ts": 1795964041
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International on Sunday, 8 Azar, showing the flaring of gas flares at the Jafir and Azadegan oil fields in Khuzestan province and the resulting severe air pollution.",
+        "time": "14:55",
+        "ts": 1795964130
       }
     ],
     "language": "en",
-    "packId": "20261129-81",
-    "sequence": 81,
+    "packId": "20261129-82",
+    "sequence": 82,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:55"
+    "updatedAt": "14:59"
   },
   "verified": true
 }
