@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261129-146 seq=146 exp=1796080846",
+      "advancedStatus": "pack_id=20261129-147 seq=147 exp=1796081498",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:20",
+      "lastChecked": "23:31",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-11-29",
-    "expiresAt": "2026-11-30 23:20",
+    "expiresAt": "2026-11-30 23:31",
     "items": [
       {
         "channel": "Iran International",
@@ -994,14 +994,21 @@
         "text": "Donald Trump spoke about the possibility of the Islamic Republic's involvement in a group of drones flying near a British airbase, saying it can never be certain but they will investigate. He also said the Islamic Republic might have accessed Starlink at the start of the Iran war and that the US has access to everything others have. Trump reacted to the Socialist Party's defeat in Spain's parliamentary elections by saying it was good news and that Pedro Sánchez deserved to lose.",
         "time": "23:17",
         "ts": 1795994240
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Caspian Airlines announced that due to sanctions and international restrictions, it is suspending all its flights to Turkey. This suspension started on Tuesday, 9 Azar, and the resumption time has not been announced. The US Treasury Department sanctioned the Turkish airport services company Fugo for providing services to sanctioned Iranian airlines.",
+        "time": "23:28",
+        "ts": 1795994914
       }
     ],
     "language": "en",
-    "packId": "20261129-146",
-    "sequence": 146,
+    "packId": "20261129-147",
+    "sequence": 147,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:20"
+    "updatedAt": "23:31"
   },
   "verified": true
 }
