@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261129-63 seq=63 exp=1796042430",
+      "advancedStatus": "pack_id=20261129-64 seq=64 exp=1796043343",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:40",
+      "lastChecked": "12:55",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-29",
-    "expiresAt": "2026-11-30 12:40",
+    "expiresAt": "2026-11-30 12:55",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Despite nearly a month passing since the arrest of Ebrahim Asmani, a Turk (Azerbaijani) activist, he remains in indefinite detention at the Tabriz Intelligence Department's detention center. According to reports by Harana News Agency, this situation has caused concern for his family.",
-        "time": "12:48",
-        "ts": 1795870082
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "One month after planting hybrid grass at Azadi Stadium, preparations for hosting football matches continue. ISNA news agency published a video showing the latest status of Azadi Stadium, including images of the new grass and the preparation stages of the playing field.",
-        "time": "12:49",
-        "ts": 1795870141
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -847,14 +833,21 @@
         "text": "After Maziar Zare resigned as head coach of Malavan, several other members of the team's technical staff also withdrew from continuing cooperation. Malavan's defeat against Esteghlal Khuzestan caused Zare to resign for the second time and he stated he does not intend to return. The technical staff situation of Malavan is unclear ahead of the match against Shams Azar, and today's training was also held under uncertain conditions.",
         "time": "12:38",
         "ts": 1795955920
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "The parliament approved the general framework of the bill to amend the law establishing the Ministry of Intelligence; the bill foresees the formation of two new organizations within the ministry's structure and grants the Supreme Leader the authority to appoint their heads. This move facilitates the increase of Mojtaba Khamenei's direct powers in the Ministry of Intelligence.",
+        "time": "12:54",
+        "ts": 1795956866
       }
     ],
     "language": "en",
-    "packId": "20261129-63",
-    "sequence": 63,
+    "packId": "20261129-64",
+    "sequence": 64,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:40"
+    "updatedAt": "12:55"
   },
   "verified": true
 }
