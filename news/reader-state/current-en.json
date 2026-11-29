@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261129-21 seq=21 exp=1796027181",
+      "advancedStatus": "pack_id=20261129-22 seq=22 exp=1796027457",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:26",
+      "lastChecked": "08:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-11-29",
-    "expiresAt": "2026-11-30 08:26",
+    "expiresAt": "2026-11-30 08:30",
     "items": [
       {
         "channel": "Iran International",
@@ -798,14 +798,21 @@
         "text": "A coalition led by Saudi Arabia announced that on Saturday, 7 Azar, it targeted sites in Yemen that it said were vital sources supporting operations of the Houthis backed by the Islamic Republic. Reuters identified the attack location as a power plant in the city of Mocha in Yemen. However, the extent of damage to the power plant has not been confirmed.",
         "time": "08:21",
         "ts": 1795940488
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "An indictment has been issued against a woman in Tehran for killing her husband by suffocation. The woman is currently in custody.",
+        "time": "08:29",
+        "ts": 1795940985
       }
     ],
     "language": "en",
-    "packId": "20261129-21",
-    "sequence": 21,
+    "packId": "20261129-22",
+    "sequence": 22,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:26"
+    "updatedAt": "08:30"
   },
   "verified": true
 }
