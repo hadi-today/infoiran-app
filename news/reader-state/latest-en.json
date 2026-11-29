@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261129-54 seq=54 exp=1796039466",
+      "advancedStatus": "pack_id=20261129-56 seq=56 exp=1796039728",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:51",
+      "lastChecked": "11:55",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-11-29",
-    "expiresAt": "2026-11-30 11:51",
+    "expiresAt": "2026-11-30 11:55",
     "items": [
       {
         "channel": "Iran International",
@@ -826,14 +826,28 @@
         "text": "A video received by Iran International shows that Iranians held gatherings in Turin, Italy on Friday in support of Prince Pahlavi and the national revolution.",
         "time": "11:46",
         "ts": 1795952798
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A video received by Iran International shows a citizen in Nahavand, Hamadan province, burning government banners with a picture of Ali Khamenei and the slogan \"Long live the Shah.\"",
+        "time": "11:47",
+        "ts": 1795952852
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "In continuation of Social Security retirees' protests, today some of them gathered in front of the organization's buildings in Ahvaz and Kermanshah. Equalizing salaries, increasing payments in line with inflation, removing Social Security from government monopoly, and resolving supplementary insurance issues are among their demands.",
+        "time": "11:53",
+        "ts": 1795953237
       }
     ],
     "language": "en",
-    "packId": "20261129-54",
-    "sequence": 54,
+    "packId": "20261129-56",
+    "sequence": 56,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:51"
+    "updatedAt": "11:55"
   },
   "verified": true
 }
