@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261129-69 seq=69 exp=1796044985",
+      "advancedStatus": "pack_id=20261129-70 seq=70 exp=1796046134",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:23",
+      "lastChecked": "13:42",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-29",
-    "expiresAt": "2026-11-30 13:23",
+    "expiresAt": "2026-11-30 13:42",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A video received by Iran International shows that Iranians in Sweden gathered on Saturday in Gothenburg to support the national revolution and commemorate the martyrs.",
-        "time": "13:40",
-        "ts": 1795873216
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -847,14 +840,21 @@
         "text": "On the current day, Parviz Bangini, a citizen from Bukan, was arrested to serve an eight-month prison sentence and was transferred to Bukan prison.",
         "time": "13:21",
         "ts": 1795958480
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Hossein Kermanpour, head of the Ministry of Health's Information and Public Relations Center, announced that from 9 Aban to 7 Azar 1405, 865 people in the country have been poisoned due to alcohol consumption, with 32 deaths reported. Farideh Hassanzadeh, spokesperson for Hormozgan University of Medical Sciences, reported 150 poisoning cases in the province and said 13 people have died from these poisonings. In Hormozgan, 11 women and 13 teenagers aged 12 to 18 were among the poisoned individuals.",
+        "time": "13:38",
+        "ts": 1795959492
       }
     ],
     "language": "en",
-    "packId": "20261129-69",
-    "sequence": 69,
+    "packId": "20261129-70",
+    "sequence": 70,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:23"
+    "updatedAt": "13:42"
   },
   "verified": true
 }
