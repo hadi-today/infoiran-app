@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261129-59 seq=59 exp=1796040719",
+      "advancedStatus": "pack_id=20261129-60 seq=60 exp=1796041432",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:11",
+      "lastChecked": "12:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-29",
-    "expiresAt": "2026-11-30 12:11",
+    "expiresAt": "2026-11-30 12:23",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Reports from currency rate websites and some citizen accounts indicate that with worsening economic conditions in Iran, the price of the US dollar approached 300,000 tomans on Saturday.",
-        "time": "12:14",
-        "ts": 1795868075
-      },
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Arash Akazee, a toxicology specialist, said some people suspected of alcohol poisoning delay going to medical centers due to fear of legal consequences. He pointed to the danger of methanol in homemade and non-standard drinks. He also said legal restrictions on production, sale, and consumption of alcohol have led to the expansion of unofficial markets.",
-        "time": "12:16",
-        "ts": 1795868175
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -847,14 +833,21 @@
         "text": "Citizens report increased livelihood pressures, inability to cover expenses, and concerns about the future following the exchange rate surpassing 300,000 tomans. Baharan Azadi, a member of Iran International's editorial team, talks about these messages.",
         "time": "12:10",
         "ts": 1795954203
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A video received by Iran International shows a citizen saying that the slogan \"Long live the Shah\" was graffitied on the walls of buildings belonging to the IRGC and Basij in the city of Lendeh, Kohgiluyeh and Boyer-Ahmad province.",
+        "time": "12:22",
+        "ts": 1795954952
       }
     ],
     "language": "en",
-    "packId": "20261129-59",
-    "sequence": 59,
+    "packId": "20261129-60",
+    "sequence": 60,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:11"
+    "updatedAt": "12:23"
   },
   "verified": true
 }
