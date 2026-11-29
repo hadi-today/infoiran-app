@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261129-102 seq=102 exp=1796059733",
+      "advancedStatus": "pack_id=20261129-103 seq=103 exp=1796059740",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:28",
+      "lastChecked": "17:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-11-29",
-    "expiresAt": "2026-11-30 17:28",
+    "expiresAt": "2026-11-30 17:29",
     "items": [
       {
         "channel": "HRANA",
@@ -875,14 +875,21 @@
         "text": "The Appeals Court confirmed the prison sentence and supplementary punishment of Kourosh Karamati, a Christian convert. He was sentenced in Tir month by the Mashhad Revolutionary Court to four years of imprisonment and five years and one day of deprivation of social rights.",
         "time": "17:15",
         "ts": 1795972522
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Three government religious authorities and clerical figures close to the Islamic Republic have confirmed Mojtaba Khamenei's qualification to issue fatwas and be a marja' of taqlid. Mehr News Agency reported that Hashem Hosseini Bushehri, Gholamali Safaei Bushehri, and Abbas Kaabi confirmed his qualification in response to questions about following Mojtaba Khamenei. These confirmations were published amid uncertainties about the end of Mojtaba Khamenei's religious studies, and he announced on 23 September 1403 the suspension of his advanced jurisprudence and principles classes.",
+        "time": "17:27",
+        "ts": 1795973259
       }
     ],
     "language": "en",
-    "packId": "20261129-102",
-    "sequence": 102,
+    "packId": "20261129-103",
+    "sequence": 103,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:28"
+    "updatedAt": "17:29"
   },
   "verified": true
 }
