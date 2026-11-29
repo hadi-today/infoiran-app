@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261129-93 seq=93 exp=1796055293",
+      "advancedStatus": "pack_id=20261129-94 seq=94 exp=1796056413",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:14",
+      "lastChecked": "16:33",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-29",
-    "expiresAt": "2026-11-30 16:14",
+    "expiresAt": "2026-11-30 16:33",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Benjamin Netanyahu, Prime Minister of Israel, announced on Saturday, 7 Azar, that he is ready to form a national unity government and accepted that Gadi Eizenkot would be prime minister in the first part of the government's term. He called for immediate negotiations to form a national unity government and said confronting threats to Israel's existence requires cooperation of all parties that consider Israel the national state of the Jewish people. Netanyahu did not specify a timeline for the transfer of power and did not report reaching an agreement with Eizenkot.",
-        "time": "16:19",
-        "ts": 1795882766
-      },
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "The Central Province Intelligence Department reported the arrest of 13 citizens in Shazand County due to their alleged involvement in the protests of Dey 1404.",
-        "time": "16:21",
-        "ts": 1795882894
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -875,14 +861,21 @@
         "text": "Eli Cohen, Israel's Minister of Energy, reposted an image of Masoud Pezeshkian, head of the Islamic Republic's government, reading in the dark on social network X, stating that with the fall of the Islamic Republic, light will return to the lives of the Iranian people. He wrote in a message in Persian addressed to the Iranian people: \"People of Iran, the day this dark-minded regime falls, light will return to your lives, in both senses. Stay strong.\"",
         "time": "16:10",
         "ts": 1795968648
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Videos received by Iran International show that a group of Iranians residing in the Netherlands marched against the Islamic Republic in The Hague on Saturday, 7 Azar.",
+        "time": "16:32",
+        "ts": 1795969962
       }
     ],
     "language": "en",
-    "packId": "20261129-93",
-    "sequence": 93,
+    "packId": "20261129-94",
+    "sequence": 94,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:14"
+    "updatedAt": "16:33"
   },
   "verified": true
 }
