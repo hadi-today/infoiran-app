@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261129-123 seq=123 exp=1796066559",
+      "advancedStatus": "pack_id=20261129-124 seq=124 exp=1796067245",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:22",
+      "lastChecked": "19:34",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-11-29",
-    "expiresAt": "2026-11-30 19:22",
+    "expiresAt": "2026-11-30 19:34",
     "items": [
       {
         "channel": "Iran International",
@@ -917,14 +917,21 @@
         "text": "Mehdi Mahdavi-Azad said on the program \"Cheshmandaz\" that the restructuring of the Ministry of Intelligence by the direct order of Mojtaba Khamenei is the last nail in the coffin of republicanism and the governmental nature of intelligence institutions.",
         "time": "19:18",
         "ts": 1795979938
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Vahid Vidafar, a resident of Tabriz, was sentenced by the First Branch of the Revolutionary Court of Tabriz to 34 months in prison for starting espionage in favor of Israel and 4 months for insulting the Supreme Leader of the Islamic Republic. This sentence was issued in late Aban 1405.",
+        "time": "19:30",
+        "ts": 1795980643
       }
     ],
     "language": "en",
-    "packId": "20261129-123",
-    "sequence": 123,
+    "packId": "20261129-124",
+    "sequence": 124,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:22"
+    "updatedAt": "19:34"
   },
   "verified": true
 }
