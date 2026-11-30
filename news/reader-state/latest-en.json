@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-61 seq=61 exp=1796125375",
+      "advancedStatus": "pack_id=20261130-62 seq=62 exp=1796125587",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:42",
+      "lastChecked": "11:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 11:42",
+    "expiresAt": "2026-12-01 11:46",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Iranian national basketball team, after losing their first match in the fifth window of the 2027 World Cup qualifiers, won their second match against the Philippines with a score of 85 to 72. This match was held at the Karisma Arena in Seremban, Malaysia, and Iran defeated the host by 13 points. The Iranian national team faces two tough matches against New Zealand and Australia in the sixth and final window of the World Cup qualifiers.",
-        "time": "11:43",
-        "ts": 1795952601
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1015,14 +1008,21 @@
         "text": "Hossein Mohseni, spokesperson for the IRGC, said that US bases in the region have been rendered unusable by effective strikes and the US has had to move its forces to more distant bases. He added that the number of US military forces in the region has reached a minimum. Mohseni also said Israel does not want any country to be more powerful than it and the IRGC has warned some neighboring countries that Israel will also target them.",
         "time": "11:41",
         "ts": 1796038876
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The police commander of Shirvan announced the arrest of a person who had been wanted for 15 years on charges of acid attack leading to the murder of a woman.",
+        "time": "11:44",
+        "ts": 1796039072
       }
     ],
     "language": "en",
-    "packId": "20261130-61",
-    "sequence": 61,
+    "packId": "20261130-62",
+    "sequence": 62,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:42"
+    "updatedAt": "11:46"
   },
   "verified": true
 }
