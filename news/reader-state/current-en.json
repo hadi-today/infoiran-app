@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-101 seq=101 exp=1796141752",
+      "advancedStatus": "pack_id=20261130-102 seq=102 exp=1796141956",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:15",
+      "lastChecked": "16:19",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 16:15",
+    "expiresAt": "2026-12-01 16:19",
     "items": [
       {
         "channel": "Iran International",
@@ -980,14 +980,21 @@
         "text": "Friedrich Merz, Chancellor of Germany, met with Pope Leo XIV and Italian Prime Minister Giorgia Meloni in Rome on Monday. Merz and Meloni emphasized continuing support for Ukraine and strengthening economic and defense cooperation.",
         "time": "16:14",
         "ts": 1796055249
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Majid Saeedi, a photojournalist, has been detained by security forces in Tehran for 83 days, and his place of detention remains unknown. Harana News Agency reported that the lack of information about his fate continues. Additionally, the detaining authority and the status of his case remain unknown.",
+        "time": "16:16",
+        "ts": 1796055362
       }
     ],
     "language": "en",
-    "packId": "20261130-101",
-    "sequence": 101,
+    "packId": "20261130-102",
+    "sequence": 102,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:15"
+    "updatedAt": "16:19"
   },
   "verified": true
 }
