@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-31 seq=31 exp=1796114840",
+      "advancedStatus": "pack_id=20261130-32 seq=32 exp=1796115497",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:47",
+      "lastChecked": "08:58",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 08:47",
+    "expiresAt": "2026-12-01 08:58",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Nirvana Torbatinejad was tried today, Sunday, 8 Azar, in two separate cases at the First Branch of the Revolutionary Court of Gorgan. She was charged with \"propaganda activities against the regime\" and \"activities in favor of hostile governments and Israel.\" In the court session, she denied the charges and her lawyer requested an acquittal.",
-        "time": "08:48",
-        "ts": 1795942134
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1022,14 +1015,21 @@
         "text": "Gholamali Fakhari, CEO of Mazandaran Red Crescent Society, announced the end of the search operation and the transfer of Ali Derakhshani's body from the Lumer Glacier area to judicial authorities. After the body was spotted and identified in the Lumer Glacier area, rescue teams and mountaineers transferred it to the base camp and handed it over. Derakhshani had ascended Mount Damavand on the evening of 12 Aban with another climber and went missing during the descent.",
         "time": "08:40",
         "ts": 1796028053
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A man in Mashhad was killed after being run over by a car during a dispute motivated by honor. The suspect, who had fled, was arrested by the police and transferred to Branch 255 of the Public and Revolutionary Prosecutor's Office in Mashhad.",
+        "time": "08:55",
+        "ts": 1796028909
       }
     ],
     "language": "en",
-    "packId": "20261130-31",
-    "sequence": 31,
+    "packId": "20261130-32",
+    "sequence": 32,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:47"
+    "updatedAt": "08:58"
   },
   "verified": true
 }
