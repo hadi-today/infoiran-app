@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-133 seq=133 exp=1796155190",
+      "advancedStatus": "pack_id=20261130-134 seq=134 exp=1796155386",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:59",
+      "lastChecked": "20:03",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 19:59",
+    "expiresAt": "2026-12-01 20:03",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Iran International obtained information indicating that the brother of Ahmadinejad's prayer leader was responsible for the assassination of the wife of the Israeli consul general in Turkey. Also, Naji Sharifi Zindashti organized a death squad targeting a Jewish citizen in Greece. This information was obtained from the IRGC and drug traffickers.",
-        "time": "20:00",
-        "ts": 1795982422
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -952,14 +945,21 @@
         "text": "Mohammad Mashinchian said in this week's \"Chortakeh\" program that the continuation of the deadlock of neither war nor peace and the imposition of economic war on Iran led to the dollar crossing the 300,000 toman mark; a scenario he had previously warned about.",
         "time": "19:58",
         "ts": 1796068700
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The sister of the late Ali Mohammad Moradi spoke in a video about the grief of losing her brother, saying they had many wishes for him that they all took to his grave. Ali Mohammad Moradi, 26 years old, was killed on the evening of 19 Dey 1404 in Marvdasht.",
+        "time": "20:00",
+        "ts": 1796068844
       }
     ],
     "language": "en",
-    "packId": "20261130-133",
-    "sequence": 133,
+    "packId": "20261130-134",
+    "sequence": 134,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:59"
+    "updatedAt": "20:03"
   },
   "verified": true
 }
