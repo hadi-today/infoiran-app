@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-149 seq=149 exp=1796166316",
+      "advancedStatus": "pack_id=20261130-150 seq=150 exp=1796168520",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:05",
+      "lastChecked": "23:42",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 23:05",
+    "expiresAt": "2026-12-01 23:42",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Donald Trump spoke about the possibility of the Islamic Republic's involvement in a group of drones flying near a British airbase, saying it can never be certain but they will investigate. He also said the Islamic Republic might have accessed Starlink at the start of the Iran war and that the US has access to everything others have. Trump reacted to the Socialist Party's defeat in Spain's parliamentary elections by saying it was good news and that Pedro Sánchez deserved to lose.",
-        "time": "23:17",
-        "ts": 1795994240
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Caspian Airlines announced that due to sanctions and international restrictions, it is suspending all its flights to Turkey. This suspension started on Tuesday, 9 Azar, and the resumption time has not been announced. The US Treasury Department sanctioned the Turkish airport services company Fugo for providing services to sanctioned Iranian airlines.",
-        "time": "23:28",
-        "ts": 1795994914
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -931,14 +917,21 @@
         "text": "The US Department of Defense issued a statement responding to a Washington Post claim and denied Iran's use of Starlink internet in military operations against its own forces. The Washington Post had claimed Tehran used Starlink terminals in its military attacks against US forces, but the Pentagon and SpaceX completely denied this report.",
         "time": "23:02",
         "ts": 1796079730
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Amir Giti, a member of Iran International's editorial team, said Israel can carry out attacks against the Islamic Republic's positions independently of the US, but targeting underground nuclear facilities is difficult without US military involvement. He said economic pressure and naval blockade are also factors that could delay Washington's decision for a military attack.",
+        "time": "23:40",
+        "ts": 1796082035
       }
     ],
     "language": "en",
-    "packId": "20261130-149",
-    "sequence": 149,
+    "packId": "20261130-150",
+    "sequence": 150,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:05"
+    "updatedAt": "23:42"
   },
   "verified": true
 }
