@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-108 seq=108 exp=1796144632",
+      "advancedStatus": "pack_id=20261130-109 seq=109 exp=1796145055",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:03",
+      "lastChecked": "17:10",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 17:03",
+    "expiresAt": "2026-12-01 17:10",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "SpaceX denied The Washington Post's report about the use of Starlink satellite internet by the Islamic Republic forces and said there is no evidence in the company or the Pentagon of such use. SpaceX demanded a retraction of the report and an apology from The Washington Post. A Pentagon spokesperson also stated that the US Department of Defense has no record regarding this matter.",
-        "time": "17:10",
-        "ts": 1795972226
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -987,14 +980,21 @@
         "text": "The mother of Maedeh Moradi-Kian showed her daughter's clothes with bullet impacts and tears in a video on social media and said Maedeh was hit with a dagger and direct gunfire. She also showed hospital documents regarding the impact of a war bullet and the amputation of her daughter's limb.",
         "time": "17:00",
         "ts": 1796058027
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Donald Trump reshared a Wall Street Journal report on Truth Social about economic pressure on Iran caused by the US blockade. The report, published on 4 Azar, highlighted reductions in fuel and food subsidies and worker protests over unpaid wages. The Wall Street Journal described this situation as a result of economic pressure from the US naval blockade on Iran.",
+        "time": "17:08",
+        "ts": 1796058518
       }
     ],
     "language": "en",
-    "packId": "20261130-108",
-    "sequence": 108,
+    "packId": "20261130-109",
+    "sequence": 109,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:03"
+    "updatedAt": "17:10"
   },
   "verified": true
 }
