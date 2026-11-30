@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-91 seq=91 exp=1796136964",
+      "advancedStatus": "pack_id=20261130-92 seq=92 exp=1796137167",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:56",
+      "lastChecked": "14:59",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 14:56",
+    "expiresAt": "2026-12-01 14:59",
     "items": [
-      {
-        "channel": "Vahid Online",
-        "language": "en",
-        "text": "The activities of executive agencies, offices, banks, and public institutions in Tehran were suspended on Wednesday, 11 Azar, due to the ECO summit held in the city. This decision was made to facilitate citizens' commuting. Schools and universities in Tehran will also hold virtual classes on this day.",
-        "time": "14:58",
-        "ts": 1795964339
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1001,14 +994,21 @@
         "text": "The UK Maritime Trade Operations Center announced on Monday, 9 Azar, that it received a delayed report of an unknown projectile hitting an oil tanker while exiting the Strait of Hormuz. The incident occurred on 6 Azar, six nautical miles north of Khasab, Oman, and no reports of human casualties or environmental consequences have been received so far. The center urged passing ships to exercise caution and report suspicious activities.",
         "time": "14:54",
         "ts": 1796050476
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Masoud Pezeshkian, head of the Islamic Republic government, referred to the use of \"Korsi\" in Japan to reduce energy consumption and said this method should not be mocked. He added that behaviors such as leaving doors open and excessive energy consumption \"should be mocked.\" He also said that saving energy \"is not a bad thing.\"",
+        "time": "14:57",
+        "ts": 1796050650
       }
     ],
     "language": "en",
-    "packId": "20261130-91",
-    "sequence": 91,
+    "packId": "20261130-92",
+    "sequence": 92,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:56"
+    "updatedAt": "14:59"
   },
   "verified": true
 }
