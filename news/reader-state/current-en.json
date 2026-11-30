@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-09 seq=9 exp=1796101580",
+      "advancedStatus": "pack_id=20261130-11 seq=11 exp=1796101809",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "05:06",
+      "lastChecked": "05:10",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 05:06",
+    "expiresAt": "2026-12-01 05:10",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Farzin Nadimi, a senior defense and security researcher at the Washington Institute, said Starlink equipment was brought into Iran for citizens' internet access but some of it fell into the hands of the government. He added this access allowed the Islamic Republic to use Starlink for military purposes during the war with the US.",
-        "time": "05:06",
-        "ts": 1795928815
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1029,14 +1022,28 @@
         "text": "Farzin Nadimi, a senior defense and security researcher, referred to a Washington Post report about the Islamic Republic's military use of Starlink and said that the communication and command infrastructure of the Islamic Republic's armed forces is vulnerable to cyber attacks and electronic warfare. He emphasized that despite investment in the space program, the government has not been able to create an independent communication network for wartime conditions.",
         "time": "04:39",
         "ts": 1796013570
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "About 40 days before the first anniversary of the bloody crackdown on the Dey protests, a group of Iranians living in Calgary, Canada, gathered in front of the city hall. The participants expressed support for the people of Iran and demanded the halt of the death sentences for Milad Armoon, Navid Najaran, and Soda Ebrahimi Shamsabadi.",
+        "time": "05:03",
+        "ts": 1796015022
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Iranian Constitutional Party (Liberal Democrat) announced the start of the \"Iranian Justice-Seeking Project\" to historically document and pursue justice for those killed in the massacre of the Iranian people on the 18th and 19th of Dey 1404. The party stated its goal is to officially register these two days as the \"Memorial of Iran's Eternal Names\" in city councils, parliaments, and international assemblies. According to information received by Iran International, more than 36,000 people were killed during the suppression of protests on the 18th and 19th of Dey by the Islamic Republic forces.",
+        "time": "05:06",
+        "ts": 1796015183
       }
     ],
     "language": "en",
-    "packId": "20261130-09",
-    "sequence": 9,
+    "packId": "20261130-11",
+    "sequence": 11,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "05:06"
+    "updatedAt": "05:10"
   },
   "verified": true
 }
