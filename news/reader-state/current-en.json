@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-01 seq=1 exp=1796089795",
+      "advancedStatus": "pack_id=20261130-03 seq=3 exp=1796095252",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:49",
+      "lastChecked": "03:20",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 01:49",
+    "expiresAt": "2026-12-01 03:20",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Iran Human Rights Organization reported that Taraneh Rahimi, a 21-year-old protester sentenced to death in connection with the January 2026 protests, was transferred to Al-Zahra Hospital in Isfahan on Saturday after severe injuries from falling down prison stairs. Her lawyer said prison officials prevented her treatment in the infirmary, but other prisoners insisted and she was transferred to the hospital. Rahimi is one of 16 defendants in the \"Shohada Square\" case sentenced to death.",
-        "time": "03:07",
-        "ts": 1795921677
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -994,14 +987,28 @@
         "text": "Thousands of people in Spain celebrated on Sunday, 8 Azar, after the victory of conservative and right-wing parties in the early parliamentary elections. Pedro Sánchez, the socialist Prime Minister of Spain, accepted his defeat after right-wing parties won an absolute majority of parliamentary seats.",
         "time": "23:57",
         "ts": 1795996667
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "US Central Command (CENTCOM) forces targeted an Iranian surface unmanned vessel on November 29 that was attempting to lay mines in the Strait of Hormuz. US forces observed the Islamic Revolutionary Guard Corps launching this unmanned vessel, and a US military aircraft destroyed it with precision munitions before any naval mines were laid.",
+        "time": "02:23",
+        "ts": 1796005384
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The US Central Command (CENTCOM) announced that American forces destroyed an unmanned vessel of the IRGC on Sunday, 8 Azar, which was attempting to lay mines in the Strait of Hormuz. CENTCOM added that this attack took place one week after clearing all international shipping routes in the Strait of Hormuz of IRGC mines, and over 4,000 commercial ships have passed under US military protection through the strait. US forces continue to monitor the waters closely and are ready to protect freedom of navigation.",
+        "time": "03:18",
+        "ts": 1796008711
       }
     ],
     "language": "en",
-    "packId": "20261130-01",
-    "sequence": 1,
+    "packId": "20261130-03",
+    "sequence": 3,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "01:49"
+    "updatedAt": "03:20"
   },
   "verified": true
 }
