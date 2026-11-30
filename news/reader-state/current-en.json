@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-97 seq=97 exp=1796139269",
+      "advancedStatus": "pack_id=20261130-98 seq=98 exp=1796139489",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:34",
+      "lastChecked": "15:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 15:34",
+    "expiresAt": "2026-12-01 15:38",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Manuel Neuer, captain of Bayern Munich, announced that he will retire from professional football at the end of the current season when his contract expires. He mentioned that he wants to provide more opportunities for his young successor, Jonas Urbig. Neuer said he does not intend to play after the summer and is trying to enjoy the remaining time.",
-        "time": "15:37",
-        "ts": 1795966659
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -980,14 +973,21 @@
         "text": "A student from Karaj sent a video to Iran International saying that students are harassed by the officials of the school they attend and must give their phone passwords every day so their private messages can be read.",
         "time": "15:33",
         "ts": 1796052803
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "In continuation of the arrests of several citizens in Abdanan, Abolfazl Kakayi, a citizen of this city, was arrested by security forces and transferred to an unknown location.",
+        "time": "15:33",
+        "ts": 1796052835
       }
     ],
     "language": "en",
-    "packId": "20261130-97",
-    "sequence": 97,
+    "packId": "20261130-98",
+    "sequence": 98,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:34"
+    "updatedAt": "15:38"
   },
   "verified": true
 }
