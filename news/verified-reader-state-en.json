@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-62 seq=62 exp=1796125587",
+      "advancedStatus": "pack_id=20261130-63 seq=63 exp=1796125810",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:46",
+      "lastChecked": "11:50",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 11:46",
+    "expiresAt": "2026-12-01 11:50",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A video received by Iran International shows that Iranians held gatherings in Turin, Italy on Friday in support of Prince Pahlavi and the national revolution.",
-        "time": "11:46",
-        "ts": 1795952798
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A video received by Iran International shows a citizen in Nahavand, Hamadan province, burning government banners with a picture of Ali Khamenei and the slogan \"Long live the Shah.\"",
-        "time": "11:47",
-        "ts": 1795952852
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -1015,14 +1001,21 @@
         "text": "The police commander of Shirvan announced the arrest of a person who had been wanted for 15 years on charges of acid attack leading to the murder of a woman.",
         "time": "11:44",
         "ts": 1796039072
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The First Deputy of the Judiciary announced the registration of 400 criminal complaints by the prosecutor's office against productions made in the country's home video network.",
+        "time": "11:48",
+        "ts": 1796039304
       }
     ],
     "language": "en",
-    "packId": "20261130-62",
-    "sequence": 62,
+    "packId": "20261130-63",
+    "sequence": 63,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:46"
+    "updatedAt": "11:50"
   },
   "verified": true
 }
