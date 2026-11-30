@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-118 seq=118 exp=1796148201",
+      "advancedStatus": "pack_id=20261130-119 seq=119 exp=1796148378",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:03",
+      "lastChecked": "18:06",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 18:03",
+    "expiresAt": "2026-12-01 18:06",
     "items": [
       {
         "channel": "Iran International",
@@ -952,14 +952,21 @@
         "text": "It was reported that the US military is on alert for an attack on Iran. It was also reported that Trump opposed an immediate Israeli attack.",
         "time": "18:01",
         "ts": 1796061697
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "At 20:46, a loud explosion was heard in Chabahar. The source and nature of these sounds are still unknown. Explosions were also heard in Jask, Hormozgan province, and speculations suggest warning shots were fired at unauthorized ships.",
+        "time": "18:03",
+        "ts": 1796061803
       }
     ],
     "language": "en",
-    "packId": "20261130-118",
-    "sequence": 118,
+    "packId": "20261130-119",
+    "sequence": 119,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:03"
+    "updatedAt": "18:06"
   },
   "verified": true
 }
