@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-04 seq=4 exp=1796099421",
+      "advancedStatus": "pack_id=20261130-05 seq=5 exp=1796099652",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:30",
+      "lastChecked": "04:34",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 04:30",
+    "expiresAt": "2026-12-01 04:34",
     "items": [
       {
         "channel": "Iran International",
@@ -1008,14 +1008,21 @@
         "text": "Nicholas Gilani, an investment banker, said the Islamic Republic no longer has the ability to control the country's economy. He emphasized that the government has separated its economy and financial resources from the public economy. Gilani added that the government considers its survival successful as long as it can fund its loyal forces.",
         "time": "04:26",
         "ts": 1796012789
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Navid Mohibi, a political analyst, mentioned the renewed possibility of the Islamic Republic exiting the Nuclear Non-Proliferation Treaty and said American officials distinguish between raising this issue and an actual decision to leave the NPT. He emphasized that even without leaving the treaty, the lack of access by the International Atomic Energy Agency to Iran's facilities and uranium reserves has caused serious concerns for the U.S.",
+        "time": "04:30",
+        "ts": 1796013033
       }
     ],
     "language": "en",
-    "packId": "20261130-04",
-    "sequence": 4,
+    "packId": "20261130-05",
+    "sequence": 5,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:30"
+    "updatedAt": "04:34"
   },
   "verified": true
 }
