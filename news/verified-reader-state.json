@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261130-72 seq=72 exp=1796130090",
+      "advancedStatus": "pack_id=20261130-73 seq=73 exp=1796130303",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:01",
+      "lastChecked": "13:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-11-30",
-    "expiresAt": "2026-12-01 13:01",
+    "expiresAt": "2026-12-01 13:05",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -866,13 +866,19 @@
         "text": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، آلودگی شدید هوا را در تهران نشان می‌دهد و می‌گوید: «از شدت آلودگی برج میلاد در حال غیب شدن است.»",
         "time": "13:00",
         "ts": 1796043636
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "بانک مرکزی بریتانیا اعلام کرد هیچ چشم‌انداز معقولی برای خروج بانک سپه اینترنشنال از وضعیت ورشکستگی وجود ندارد. این بانک درخواست ورود به فرایند مدیریت قضایی را به دادگاه ارائه خواهد کرد و بانک مرکزی بریتانیا با این درخواست مخالفتی ندارد. تحریم‌های بریتانیا علیه این بانک مانع از ازسرگیری فعالیت عادی آن شده است.",
+        "time": "13:01",
+        "ts": 1796043679
       }
     ],
-    "packId": "20261130-72",
-    "sequence": 72,
+    "packId": "20261130-73",
+    "sequence": 73,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "13:01"
+    "updatedAt": "13:05"
   },
   "verified": true
 }
