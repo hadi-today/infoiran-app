@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-52 seq=52 exp=1796213717",
+      "advancedStatus": "pack_id=20261201-53 seq=53 exp=1796213925",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:15",
+      "lastChecked": "12:18",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 12:15",
+    "expiresAt": "2026-12-02 12:18",
     "items": [
       {
         "channel": "HRANA",
@@ -826,14 +826,21 @@
         "text": "According to information provided to Iran International by an informed source, Dalal Naeimi, a Baháʼí citizen, was arrested on Sunday, 8 Azar, following a raid by eight security agents on her home in Karaj. The agents confiscated some of her and her daughter's personal belongings after searching the house, and the detaining authority and location of this Baháʼí citizen remain unknown. Dalal Naeimi has spent about 12 and a half years in prison so far.",
         "time": "12:12",
         "ts": 1796127123
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Football Federation denied reports about publishing two ads to recruit an Italian assistant with a monthly salary of 15,000 euros. Mehdi Mohammadi Nabi stated that any job advertisement for the national team on the FutbolJobs website is not from the federation. The ads on this job site mentioned conditions such as Italian nationality and a valid UEFA Pro License.",
+        "time": "12:14",
+        "ts": 1796127292
       }
     ],
     "language": "en",
-    "packId": "20261201-52",
-    "sequence": 52,
+    "packId": "20261201-53",
+    "sequence": 53,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:15"
+    "updatedAt": "12:18"
   },
   "verified": true
 }
