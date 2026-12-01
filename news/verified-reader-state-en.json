@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-100 seq=100 exp=1796231825",
+      "advancedStatus": "pack_id=20261201-102 seq=102 exp=1796232695",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:17",
+      "lastChecked": "17:31",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 17:17",
+    "expiresAt": "2026-12-02 17:31",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "According to the Iraqi Ministry of Interior, the Federal Intelligence and Investigation Agency of Iraq reported the discovery of an intrusion into one of the oil pipelines in Kirkuk province. Energy police intelligence officers, after investigation and field inspection and in coordination with the North Oil Company, found clear signs of intrusion, including special tools for opening the pipeline valve and traces of digging and soil filling around it.",
-        "time": "17:22",
-        "ts": 1796059374
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -868,14 +861,28 @@
         "text": "Ghasem Shoaleh Saadi said that during wartime, soldiers' rights can be violated. He emphasized the responsibility of commanders to protect the lives of their subordinates and stated that some of their decisions can be punishable even without proving intent. He also spoke about the possibility of claiming damages for psychological harm caused by military service during war and the potential violation of individuals' rights in military courts during wartime.",
         "time": "17:11",
         "ts": 1796145111
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Today, Tuesday 10 Azar, shooting by military forces in the border areas of Baneh county led to the injury of a kolbar.",
+        "time": "17:16",
+        "ts": 1796145411
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Craig and Lindsay Foreman, a British couple imprisoned in Evin Prison, started a hunger strike on 10 Azar in protest against detention conditions and unfulfilled promises. They have been detained for nearly 700 days and face restrictions such as not receiving essential items and limited contact with family. They have asked the UK government to officially recognize their detention as arbitrary and take effective actions for their release.",
+        "time": "17:26",
+        "ts": 1796145996
       }
     ],
     "language": "en",
-    "packId": "20261201-100",
-    "sequence": 100,
+    "packId": "20261201-102",
+    "sequence": 102,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:17"
+    "updatedAt": "17:31"
   },
   "verified": true
 }
