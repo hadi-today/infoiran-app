@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-05 seq=5 exp=1796185627",
+      "advancedStatus": "pack_id=20261201-06 seq=6 exp=1796186215",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:27",
+      "lastChecked": "04:36",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,29 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 04:27",
+    "expiresAt": "2026-12-02 04:36",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Navid Mohibi, a political analyst, mentioned the renewed possibility of the Islamic Republic exiting the Nuclear Non-Proliferation Treaty and said American officials distinguish between raising this issue and an actual decision to leave the NPT. He emphasized that even without leaving the treaty, the lack of access by the International Atomic Energy Agency to Iran's facilities and uranium reserves has caused serious concerns for the U.S.",
-        "time": "04:30",
-        "ts": 1796013033
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Alireza Manafi, a digital security researcher, said SpaceX has access to the geographical location, IP address, and internet usage of Starlink devices, but identifying the users' identities in Iran is not easily possible. He emphasized that merely having access to a device's information is not sufficient to determine the user's identity or the type of usage.",
-        "time": "04:34",
-        "ts": 1796013296
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Australia's Channel 9 program \"60 Minutes\" reported on an operational network of the IRGC in the country and stated that the command chain of this network ultimately leads to Esmail Qaani. Australian security officials warned about the possibility of the Islamic Republic's involvement in other attacks and the continued activities of government agents against opponents.",
-        "time": "04:36",
-        "ts": 1796013388
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -938,14 +917,21 @@
         "text": "Scott Busent, the US Treasury Secretary, announced that more closures of institutions related to the Islamic Republic and seizure of their assets will occur in the next two weeks. He referred to the collapse of Bank Sepah in the UK and emphasized the continuation of maximum pressure by Washington and its allies.",
         "time": "04:23",
         "ts": 1796099028
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "East Asia Forum warned that the economic consequences of the US war with the Islamic Republic and the Strait of Hormuz crisis, including rising inflation and worsening economic inequality, continue to affect Asian countries and Australia.",
+        "time": "04:34",
+        "ts": 1796099646
       }
     ],
     "language": "en",
-    "packId": "20261201-05",
-    "sequence": 5,
+    "packId": "20261201-06",
+    "sequence": 6,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:27"
+    "updatedAt": "04:36"
   },
   "verified": true
 }
