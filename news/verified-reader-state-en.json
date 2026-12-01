@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-30 seq=30 exp=1796203085",
+      "advancedStatus": "pack_id=20261201-31 seq=31 exp=1796203527",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:18",
+      "lastChecked": "09:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 09:18",
+    "expiresAt": "2026-12-02 09:25",
     "items": [
       {
         "channel": "Iran International",
@@ -861,14 +861,21 @@
         "text": "Following the widespread outbreak of influenza in Iran, Iran International's audience reports empty classrooms, crowded medical centers, drug shortages, and some citizens' financial inability to visit doctors. Citizens from Isfahan, Kerman, and Shiraz also report hospital problems in supplying medicine and medical items.",
         "time": "09:16",
         "ts": 1796116560
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Didier Andong, the Gabonese midfielder of last season's Esteghlal, filed an official complaint against the club, demanding overdue payments and contractual compensation that could reach up to $2,670,000. In his complaint, he accused Esteghlal club of unilateral termination of cooperation and illegal contract transfer.",
+        "time": "09:24",
+        "ts": 1796117071
       }
     ],
     "language": "en",
-    "packId": "20261201-30",
-    "sequence": 30,
+    "packId": "20261201-31",
+    "sequence": 31,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:18"
+    "updatedAt": "09:25"
   },
   "verified": true
 }
