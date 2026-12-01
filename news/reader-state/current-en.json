@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-85 seq=85 exp=1796227226",
+      "advancedStatus": "pack_id=20261201-86 seq=86 exp=1796227454",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:00",
+      "lastChecked": "16:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 16:00",
+    "expiresAt": "2026-12-02 16:04",
     "items": [
       {
         "channel": "Iran International",
@@ -826,14 +826,21 @@
         "text": "Zeinab Mastan, the 22-year-old head coach of Turgutlu Spor in Turkey, won her first official match 4-1 and became the first woman in the club's history to lead the team in an official game. Turgutlu Spor defeated Manisa Başakşehir in their first match under Mastan's leadership. Mastan said breaking taboos is painful but she would be proud if it paves the way for other women.",
         "time": "15:39",
         "ts": 1796139564
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International showing crowding near Azadegan station in Tehran and said the metro situation is terrible and buses have become very few. People wait here for hours hoping to find a taxi to their destination, which is also very expensive.",
+        "time": "16:01",
+        "ts": 1796140863
       }
     ],
     "language": "en",
-    "packId": "20261201-85",
-    "sequence": 85,
+    "packId": "20261201-86",
+    "sequence": 86,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:00"
+    "updatedAt": "16:04"
   },
   "verified": true
 }
