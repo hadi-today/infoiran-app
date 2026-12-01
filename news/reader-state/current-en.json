@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-37 seq=37 exp=1796206668",
+      "advancedStatus": "pack_id=20261201-38 seq=38 exp=1796207460",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:17",
+      "lastChecked": "10:31",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 10:17",
+    "expiresAt": "2026-12-02 10:31",
     "items": [
       {
         "channel": "Iran International",
@@ -875,14 +875,21 @@
         "text": "Simultaneous with the increase in influenza spread in Iran, schools in at least 10 provinces were closed or switched to remote learning. The Ministry of Health reported that 28 provinces have passed the high alert threshold for this disease and 33% of tests on suspected samples were positive. Alan Fotouhi explains the factors behind the spread, prevention, and treatment of influenza.",
         "time": "10:17",
         "ts": 1796120236
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The detention of Omid Ahmadi Nejad, a resident of Ahvaz, has continued for over 40 days, and he remains held in the Ahvaz Intelligence Department detention center. His family is worried about his uncertain status, and security and judicial authorities have not provided any clear explanation regarding the reason for his detention or the charges against him. This situation has increased the concerns of his family and close ones.",
+        "time": "10:28",
+        "ts": 1796120910
       }
     ],
     "language": "en",
-    "packId": "20261201-37",
-    "sequence": 37,
+    "packId": "20261201-38",
+    "sequence": 38,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:17"
+    "updatedAt": "10:31"
   },
   "verified": true
 }
