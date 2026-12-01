@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-24 seq=24 exp=1796199099",
+      "advancedStatus": "pack_id=20261201-25 seq=25 exp=1796199860",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:11",
+      "lastChecked": "08:24",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 08:11",
+    "expiresAt": "2026-12-02 08:24",
     "items": [
       {
         "channel": "HRANA",
@@ -903,14 +903,21 @@
         "text": "The Football Federation's Appeals Committee rejected Gol Gohar Sirjan club's protest and confirmed that reviewing the case of Kasra Taheri's transfer to Sepahan is not within its jurisdiction. Gol Gohar claims the player's transfer constitutes a 'bridge transfer' violation. The Appeals Committee stated that handling such violations is exclusively under FIFA's Disciplinary Committee, and Gol Gohar's appeal was rejected.",
         "time": "08:10",
         "ts": 1796112650
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A vehicle carrying Mohsen Sadeghi, the governor of Zanjan, collided with Zahra Saeedi, the representative of Mobarakeh in the parliament, on a street in Tehran and then left the scene. In a released video, one of the governor's companions apologizes to Saeedi, saying they did not notice her. Saeedi responds, \"So they didn't realize they hit a person?\"",
+        "time": "08:22",
+        "ts": 1796113340
       }
     ],
     "language": "en",
-    "packId": "20261201-24",
-    "sequence": 24,
+    "packId": "20261201-25",
+    "sequence": 25,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:11"
+    "updatedAt": "08:24"
   },
   "verified": true
 }
