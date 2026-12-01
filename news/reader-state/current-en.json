@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-40 seq=40 exp=1796209574",
+      "advancedStatus": "pack_id=20261201-41 seq=41 exp=1796209782",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:06",
+      "lastChecked": "11:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 11:06",
+    "expiresAt": "2026-12-02 11:09",
     "items": [
       {
         "channel": "Iran International",
@@ -833,14 +833,21 @@
         "text": "The mother of the late Ali Manouchehrabadi addressed her son's killers in a video, saying they will have to pay for his murder. This 21-year-old protester was killed on 18 Dey 1404 in Tehran.",
         "time": "11:03",
         "ts": 1796122991
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Amir Ghalenoei, head coach of Iran's national football team, reported that major Asian teams have ignored requests for friendly matches and said Iran's football has limited choices in scheduling due to restrictions. He described Iran's situation as \"neither war nor peace\" and highlighted structural problems in football. Ghalenoei also referred to the Basra tournament, saying playing in front of large Iraqi crowds and facing Palestine and North Korea helped the team's generational change process.",
+        "time": "11:05",
+        "ts": 1796123147
       }
     ],
     "language": "en",
-    "packId": "20261201-40",
-    "sequence": 40,
+    "packId": "20261201-41",
+    "sequence": 41,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:06"
+    "updatedAt": "11:09"
   },
   "verified": true
 }
