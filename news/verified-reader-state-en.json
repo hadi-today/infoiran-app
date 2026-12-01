@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-53 seq=53 exp=1796213925",
+      "advancedStatus": "pack_id=20261201-54 seq=54 exp=1796214543",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:18",
+      "lastChecked": "12:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 12:18",
+    "expiresAt": "2026-12-02 12:29",
     "items": [
       {
         "channel": "HRANA",
@@ -833,14 +833,21 @@
         "text": "The Football Federation denied reports about publishing two ads to recruit an Italian assistant with a monthly salary of 15,000 euros. Mehdi Mohammadi Nabi stated that any job advertisement for the national team on the FutbolJobs website is not from the federation. The ads on this job site mentioned conditions such as Italian nationality and a valid UEFA Pro License.",
         "time": "12:14",
         "ts": 1796127292
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The office of the Yashar party announced that Gadi Eizenkot, the head of the party who has been tasked with forming the new Israeli government, reached an agreement with Naftali Bennett and Yair Lapid on signing a coalition agreement between the two parties. Earlier, Gadi Eizenkot's office had announced that he spoke by phone with Donald Trump, the President of the United States. Sources from the Yashar party described the conversation as cordial and added that Trump and Eizenkot agreed to maintain their communication.",
+        "time": "12:28",
+        "ts": 1796128111
       }
     ],
     "language": "en",
-    "packId": "20261201-53",
-    "sequence": 53,
+    "packId": "20261201-54",
+    "sequence": 54,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:18"
+    "updatedAt": "12:29"
   },
   "verified": true
 }
