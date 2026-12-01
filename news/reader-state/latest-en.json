@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-25 seq=25 exp=1796199860",
+      "advancedStatus": "pack_id=20261201-26 seq=26 exp=1796200078",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:24",
+      "lastChecked": "08:27",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 08:24",
+    "expiresAt": "2026-12-02 08:27",
     "items": [
       {
         "channel": "HRANA",
@@ -910,14 +910,21 @@
         "text": "A vehicle carrying Mohsen Sadeghi, the governor of Zanjan, collided with Zahra Saeedi, the representative of Mobarakeh in the parliament, on a street in Tehran and then left the scene. In a released video, one of the governor's companions apologizes to Saeedi, saying they did not notice her. Saeedi responds, \"So they didn't realize they hit a person?\"",
         "time": "08:22",
         "ts": 1796113340
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Center for Communicable Disease Management of the Ministry of Health announced that 28 provinces in Iran are above the high alert threshold for influenza. The center also stated that due to the continued increasing trend and the significant circulation of the influenza virus, which is more than three times the high alert threshold, intensifying preventive and care measures is necessary. The provinces of South Khorasan, Kohgiluyeh and Boyer-Ahmad, Khuzestan, Bushehr, Kurdistan, Chaharmahal and Bakhtiari, Fars, Hormozgan, Kerman, Yazd, Gilan, Razavi Khorasan, Kermanshah, Lorestan, East Azerbaijan, Mazandaran, Hamedan, Isfahan, Semnan, Markazi, West Azerbaijan, Sistan and Baluchestan, Tehran, Qom, Alborz, Qazvin, Golestan, and Zanjan are above the high alert threshold with positive influenza cases.",
+        "time": "08:26",
+        "ts": 1796113565
       }
     ],
     "language": "en",
-    "packId": "20261201-25",
-    "sequence": 25,
+    "packId": "20261201-26",
+    "sequence": 26,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:24"
+    "updatedAt": "08:27"
   },
   "verified": true
 }
