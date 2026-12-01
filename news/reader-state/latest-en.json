@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-02 seq=2 exp=1796178339",
+      "advancedStatus": "pack_id=20261201-03 seq=3 exp=1796180580",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "02:25",
+      "lastChecked": "03:03",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 02:25",
+    "expiresAt": "2026-12-02 03:03",
     "items": [
       {
         "channel": "Iran International",
@@ -931,14 +931,21 @@
         "text": "The Israeli newspaper Haaretz wrote that Donald Trump knows that the renewed military operation by Israel against the Islamic Republic will drag the US into war, and Benjamin Netanyahu's actions are politically motivated and not necessarily aligned with Trump's interests. Haaretz reported that Trump opposes an Israeli attack on Iran before a stable government with clear authority is formed and has been forced to restrain the Israeli Prime Minister. The newspaper added that Netanyahu seeks to start a war that no imminent threat justifies, aiming to stay in power.",
         "time": "01:07",
         "ts": 1796087265
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Wall Street Journal reported, citing maritime experts, that Iran has expanded its attacks on shipping in the Strait of Hormuz amid ongoing war, targeting a vital network of tugboats that assist in transporting oil from the Persian Gulf. The number of active tugboats in the wider Strait of Hormuz area decreased by 15 percent to 172 vessels in November compared to February. This situation has caused a sharp increase in tug service rates from $18,000 per day last year to $120,000 per day currently.",
+        "time": "02:59",
+        "ts": 1796093973
       }
     ],
     "language": "en",
-    "packId": "20261201-02",
-    "sequence": 2,
+    "packId": "20261201-03",
+    "sequence": 3,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "02:25"
+    "updatedAt": "03:03"
   },
   "verified": true
 }
