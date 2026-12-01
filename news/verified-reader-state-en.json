@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-07 seq=7 exp=1796186613",
+      "advancedStatus": "pack_id=20261201-08 seq=8 exp=1796186811",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:43",
+      "lastChecked": "04:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 04:43",
+    "expiresAt": "2026-12-02 04:46",
     "items": [
       {
         "channel": "Iran International",
@@ -924,14 +924,21 @@
         "text": "Ali Dadpay, an economist, said that sanctions and the non-renewal of licenses for Iranian banks to operate in the UK have blocked one of the last communication channels of the Islamic Republic's banking system with the international financial network. According to him, Bank Sepah, despite having significant assets, is facing a crisis due to limited access to liquidity caused by sanctions, and the fate of its depositors is also uncertain.",
         "time": "04:40",
         "ts": 1796100054
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Shayan Samiei, a national security expert, said the US is seeking to limit the Islamic Republic's maneuvering power through a combination of military readiness and economic pressure. He considers Mohsen Rezaei's warnings about attacks on American companies' data centers in the region as a factor that could influence Washington's decision-making and turn the protection of American investors into a new reason for escalating confrontation with Tehran.",
+        "time": "04:46",
+        "ts": 1796100373
       }
     ],
     "language": "en",
-    "packId": "20261201-07",
-    "sequence": 7,
+    "packId": "20261201-08",
+    "sequence": 8,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:43"
+    "updatedAt": "04:46"
   },
   "verified": true
 }
