@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-125 seq=125 exp=1796243586",
+      "advancedStatus": "pack_id=20261201-126 seq=126 exp=1796245184",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:33",
+      "lastChecked": "20:59",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 20:33",
+    "expiresAt": "2026-12-02 20:59",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "In the 24 audio version with Fardad Farahzad, it was reported that the US army has received orders to be on alert for the start of attacks.",
-        "time": "20:51",
-        "ts": 1796071871
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -854,14 +847,21 @@
         "text": "Khalid bin Salman, Saudi Arabia's defense minister, announced the signing of a defense cooperation agreement between Saudi Arabia and Qatar. He stated that in a meeting with Sheikh Saud bin Abdulrahman bin Hassan Al Thani, Qatar's Deputy Prime Minister and Minister of State for Defense Affairs, the prospects for military and defense cooperation between the two countries were discussed. Both sides emphasized the importance of coordinating efforts and strengthening joint actions to support regional security and stability.",
         "time": "20:29",
         "ts": 1796156965
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Miad Maleki, former head of the US Treasury Department's sanctions targeting office, said the pressure campaign in the past 100 days has achieved results that the US did not reach in the first four years of Donald Trump's presidency. He added that the new sanctions target individuals who control the remaining financial resources of the Islamic Republic, and if war does not resume, the effects of the sanctions will become more apparent.",
+        "time": "20:58",
+        "ts": 1796158731
       }
     ],
     "language": "en",
-    "packId": "20261201-125",
-    "sequence": 125,
+    "packId": "20261201-126",
+    "sequence": 126,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:33"
+    "updatedAt": "20:59"
   },
   "verified": true
 }
