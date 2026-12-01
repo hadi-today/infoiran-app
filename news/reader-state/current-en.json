@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261201-23 seq=23 exp=1796198894",
+      "advancedStatus": "pack_id=20261201-24 seq=24 exp=1796199099",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:08",
+      "lastChecked": "08:11",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-01",
-    "expiresAt": "2026-12-02 08:08",
+    "expiresAt": "2026-12-02 08:11",
     "items": [
       {
         "channel": "HRANA",
@@ -896,14 +896,21 @@
         "text": "Mahmoud Rajabi, a member of the Supreme Council of the Seminaries, said the Iranian nation is ready to sincerely offer all its possessions to Mojtaba Khamenei, the deputy of Imam Mahdi, and to endure any sacrifice in defense of Islam and the revolution. He added that the Iranian nation is ready to defend the Islamic system and its leadership everywhere and does not hesitate to make sacrifices. Rajabi also said enemies should know that this nation will never retreat even a single step.",
         "time": "08:05",
         "ts": 1796112341
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Football Federation's Appeals Committee rejected Gol Gohar Sirjan club's protest and confirmed that reviewing the case of Kasra Taheri's transfer to Sepahan is not within its jurisdiction. Gol Gohar claims the player's transfer constitutes a 'bridge transfer' violation. The Appeals Committee stated that handling such violations is exclusively under FIFA's Disciplinary Committee, and Gol Gohar's appeal was rejected.",
+        "time": "08:10",
+        "ts": 1796112650
       }
     ],
     "language": "en",
-    "packId": "20261201-23",
-    "sequence": 23,
+    "packId": "20261201-24",
+    "sequence": 24,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:08"
+    "updatedAt": "08:11"
   },
   "verified": true
 }
