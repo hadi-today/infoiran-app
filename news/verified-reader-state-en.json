@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-74 seq=74 exp=1796301309",
+      "advancedStatus": "pack_id=20261202-75 seq=75 exp=1796302730",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:35",
+      "lastChecked": "12:58",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 12:35",
+    "expiresAt": "2026-12-03 12:58",
     "items": [
       {
         "channel": "Iran International",
@@ -917,14 +917,21 @@
         "text": "A citizen sent a video to Iran International saying he bought 10 small eggs at 23,000 tomans each. He criticized the high prices and ironically said, \"Let's be careful not to go headfirst down from the peak.\"",
         "time": "12:32",
         "ts": 1796214741
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohammad Jamalian, a member of the Parliament's Health Commission, said the issue of poisoning due to alcohol consumption has been raised in the commission and they are gathering information. He described the issue as suspicious and suggested it could be a kind of test for chemical terrorist attacks. Jamalian added that they are receiving information from security agencies and will announce the results after the investigations are complete.",
+        "time": "12:57",
+        "ts": 1796216230
       }
     ],
     "language": "en",
-    "packId": "20261202-74",
-    "sequence": 74,
+    "packId": "20261202-75",
+    "sequence": 75,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:35"
+    "updatedAt": "12:58"
   },
   "verified": true
 }
