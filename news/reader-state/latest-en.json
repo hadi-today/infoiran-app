@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-125 seq=125 exp=1796319366",
+      "advancedStatus": "pack_id=20261202-126 seq=126 exp=1796319611",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:36",
+      "lastChecked": "17:40",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 17:36",
+    "expiresAt": "2026-12-03 17:40",
     "items": [
       {
         "channel": "HRANA",
@@ -891,6 +891,13 @@
         "ts": 1796231227
       },
       {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The head of the Welfare Organization stated that domestic violence, including child abuse, spousal abuse, elder abuse, and abuse of people with disabilities, accounts for the highest number of citizen calls to social emergency centers. Javad Hosseini mentioned that 113 cities in the country still lack social emergency centers and emphasized the need to develop centers, improve facilities, and increase human resources.",
+        "time": "17:32",
+        "ts": 1796232758
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "Videos published on social media show that in the past hours various parts of the country, including Deylaman, Masuleh, Ardabil, Chalus, and Talesh, have been covered with snow.",
@@ -906,11 +913,11 @@
       }
     ],
     "language": "en",
-    "packId": "20261202-125",
-    "sequence": 125,
+    "packId": "20261202-126",
+    "sequence": 126,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:36"
+    "updatedAt": "17:40"
   },
   "verified": true
 }
