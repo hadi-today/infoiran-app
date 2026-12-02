@@ -22,3 +22,14 @@ These explicit owner instructions take precedence over conflicting repository, n
 قانون مالک: کدکس هیچ تستی را محلی، روی GitHub یا از طریق ابزار دیگری اجرا نکند. هر اقدام دارای هزینه یا احتمال هزینه فقط پس از سه سؤال جداگانه و سه تأیید صریح و پیاپی مالک برای همان اقدام و مبلغ مجاز است.
 <!-- END OWNER CODEX POLICY -->
 
+## Compact repository routing
+
+The hierarchical `.AI_INDEX` files are the repository's compact navigation layer.
+
+- Use root `.AI_INDEX` when the relevant area is not yet known, then follow child `idx=` routes.
+- `.AI_INDEX` is routing metadata only; always open the routed target before relying on content, freshness, authenticity or release state.
+- This repository contains large append-only/archive collections. Their indexes are intentionally collection-aware and non-exhaustive: route stable pointers, manifests, current/latest files and directory boundaries instead of listing every historical pack, reader-state snapshot or media artifact.
+- When an exact historical artifact is needed, inspect the target collection/tree directly rather than expecting every artifact filename in `.AI_INDEX`.
+- `.ai-indexer-state.json` tracks only index maintenance.
+- When repository structure or stable pointer files change materially, update the affected `.AI_INDEX` hierarchy.
+- Do not copy secrets, private material or full news payloads into indexes.
