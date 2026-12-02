@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-51 seq=51 exp=1796292270",
+      "advancedStatus": "pack_id=20261202-52 seq=52 exp=1796292536",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:04",
+      "lastChecked": "10:08",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 10:04",
+    "expiresAt": "2026-12-03 10:08",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mohammad Barzegar, a former football player who has been actively present in government gatherings in recent months, was appointed as the head of the Basij Football Board of the Seyyed al-Shohada Corps in Tehran province. Barzegar stated that his presence in these gatherings was in response to Mojtaba Khamenei's request. In these meetings, he carried the flag of the Islamic Republic and appeared with a weapon, repeatedly calling himself \"a devoted follower of Mojtaba Khamenei.\"",
-        "time": "10:05",
-        "ts": 1796119541
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -896,14 +889,21 @@
         "text": "A video shows smoke rising from a vessel near the Strait of Hormuz early on Wednesday, 11 Azar. The Islamic Republic has imposed restrictions on vessel passage through the Strait of Hormuz and targeted ships that Tehran says have violated these restrictions.",
         "time": "09:42",
         "ts": 1796204565
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Israel Katz, Israel's defense minister, wrote on X that a joint US-Israel attack on the Islamic Republic is \"necessary.\" He added that Netanyahu's opposition faction is trying to form a minority government with the support of Arab parties to prevent a joint US-Israel attack on Iran. Katz said such an attack is necessary and vital for Israel's security.",
+        "time": "10:06",
+        "ts": 1796205962
       }
     ],
     "language": "en",
-    "packId": "20261202-51",
-    "sequence": 51,
+    "packId": "20261202-52",
+    "sequence": 52,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:04"
+    "updatedAt": "10:08"
   },
   "verified": true
 }
