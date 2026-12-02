@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-31 seq=31 exp=1796282796",
+      "advancedStatus": "pack_id=20261202-33 seq=33 exp=1796283501",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:26",
+      "lastChecked": "07:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 07:26",
+    "expiresAt": "2026-12-03 07:38",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Representatives of the Islamic Consultative Assembly in the open session on Tuesday, 10 Azar, after hearing explanations from the Minister of Sports and Youth, were not convinced by his answers and gave him a yellow card. The question was raised by Fathollah Tousi, focusing on criticism of negligence in fulfilling legal duties and disregard for sports development in deprived areas. In the vote, out of 262 representatives present, 137 voted against the minister's answers, and Daniamali received a yellow card.",
-        "time": "07:28",
-        "ts": 1796110109
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -882,14 +875,28 @@
         "text": "Ilham Aliyev, President of Azerbaijan, declared opposition to the Islamic Republic obtaining nuclear weapons during a meeting with Donald Trump at the White House.",
         "time": "07:15",
         "ts": 1796195707
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Today, Wednesday, following the overturning of a minibus carrying workers from the Takht Gonbad mine on the Baft to Goughar route in Kerman province, 15 workers were injured and transferred to the hospital.",
+        "time": "07:23",
+        "ts": 1796196225
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Fars News Agency reported that a ship carrying 2,800 tons of imported corn from Russia sank at the Anzali port anchorage early on December 2, 2026, and 15 crew members went missing. Fars cited \"storm and ship malfunction\" as initial causes. The Gilan Red Crescent spokesperson stated the cause was a collision with a pilot vessel and reported 12 missing persons.",
+        "time": "07:34",
+        "ts": 1796196891
       }
     ],
     "language": "en",
-    "packId": "20261202-31",
-    "sequence": 31,
+    "packId": "20261202-33",
+    "sequence": 33,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:26"
+    "updatedAt": "07:38"
   },
   "verified": true
 }
