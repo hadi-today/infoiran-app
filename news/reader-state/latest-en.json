@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-83 seq=83 exp=1796305274",
+      "advancedStatus": "pack_id=20261202-84 seq=84 exp=1796305539",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:41",
+      "lastChecked": "13:45",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 13:41",
+    "expiresAt": "2026-12-03 13:45",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Several contract workers of the Agricultural Jihad Engineering System in Ilam province gathered in front of the governor's office on Tuesday. These individuals protested against their livelihood problems and job uncertainty.",
-        "time": "13:45",
-        "ts": 1796132719
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -931,14 +924,21 @@
         "text": "In Mashhad, a gas officer stated that the gas bill will be about 14 million tomans, and people with a 20 million toman salary cannot pay it. In Tabriz, the cost of blood tests with supplementary insurance reached 11 million tomans. Also, in Mashhad, electricity is cut off every day from 1 to 3 PM, and people complain about basic life shortages.",
         "time": "13:38",
         "ts": 1796218723
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Several truck drivers in the Esmaeili area of Jiroft County protested today against the shortage of diesel fuel, lack of oil, and high tire prices. One protesting driver stated that the allocated quota does not meet their needs. Also, an official present at the protest said: \"The government has no fuel.\"",
+        "time": "13:39",
+        "ts": 1796218779
       }
     ],
     "language": "en",
-    "packId": "20261202-83",
-    "sequence": 83,
+    "packId": "20261202-84",
+    "sequence": 84,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:41"
+    "updatedAt": "13:45"
   },
   "verified": true
 }
