@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-103 seq=103 exp=1796311968",
+      "advancedStatus": "pack_id=20261202-105 seq=105 exp=1796312235",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:32",
+      "lastChecked": "15:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 15:32",
+    "expiresAt": "2026-12-03 15:37",
     "items": [
       {
         "channel": "Iran International",
@@ -924,14 +924,28 @@
         "text": "A psychologist in Minab county reported that 283 students remain affected by the school incident in the county. He stated that psychological files have been created for only about 130 to 135 of these students, and the process of providing treatment services to them has shortcomings.",
         "time": "15:30",
         "ts": 1796225408
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The match between Foolad Khuzestan and Tractor Tabriz at the start of the 15th week of the Iranian Premier League ended in a goalless draw. The match was held at Foolad Arena in Ahvaz and neither team managed to score. Foolad remained third with 26 points and Tractor stayed fifth with 24 points.",
+        "time": "15:30",
+        "ts": 1796225410
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Videos received by Iran International show that a group of Iranians residing in Germany gathered on Tuesday evening in the city of Hanover as part of the \"No to Execution\" campaign and demanded the halt of this sentence in Iran. The attendees chanted the slogan \"If one person is killed, a thousand stand behind.\"",
+        "time": "15:32",
+        "ts": 1796225572
       }
     ],
     "language": "en",
-    "packId": "20261202-103",
-    "sequence": 103,
+    "packId": "20261202-105",
+    "sequence": 105,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:32"
+    "updatedAt": "15:37"
   },
   "verified": true
 }
