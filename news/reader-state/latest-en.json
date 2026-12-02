@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-32 seq=32 exp=1796283031",
+      "advancedStatus": "pack_id=20261202-33 seq=33 exp=1796283501",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:30",
+      "lastChecked": "07:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 07:30",
+    "expiresAt": "2026-12-03 07:38",
     "items": [
       {
         "channel": "HRANA",
@@ -882,14 +882,21 @@
         "text": "Today, Wednesday, following the overturning of a minibus carrying workers from the Takht Gonbad mine on the Baft to Goughar route in Kerman province, 15 workers were injured and transferred to the hospital.",
         "time": "07:23",
         "ts": 1796196225
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Fars News Agency reported that a ship carrying 2,800 tons of imported corn from Russia sank at the Anzali port anchorage early on December 2, 2026, and 15 crew members went missing. Fars cited \"storm and ship malfunction\" as initial causes. The Gilan Red Crescent spokesperson stated the cause was a collision with a pilot vessel and reported 12 missing persons.",
+        "time": "07:34",
+        "ts": 1796196891
       }
     ],
     "language": "en",
-    "packId": "20261202-32",
-    "sequence": 32,
+    "packId": "20261202-33",
+    "sequence": 33,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:30"
+    "updatedAt": "07:38"
   },
   "verified": true
 }
