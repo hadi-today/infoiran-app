@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-75 seq=75 exp=1796302730",
+      "advancedStatus": "pack_id=20261202-76 seq=76 exp=1796302993",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:58",
+      "lastChecked": "13:03",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 12:58",
+    "expiresAt": "2026-12-03 13:03",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The mother of the martyr Peyman Pourdavarani congratulated all Iranian mothers on Mother's Day in a video and dedicated the bouquet her son was supposed to give her to them. Peyman Pourdavarani, 31 years old, was killed in Kerman on 18 Dey 1404.",
-        "time": "13:01",
-        "ts": 1796130061
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -924,14 +917,21 @@
         "text": "Mohammad Jamalian, a member of the Parliament's Health Commission, said the issue of poisoning due to alcohol consumption has been raised in the commission and they are gathering information. He described the issue as suspicious and suggested it could be a kind of test for chemical terrorist attacks. Jamalian added that they are receiving information from security agencies and will announce the results after the investigations are complete.",
         "time": "12:57",
         "ts": 1796216230
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A US Treasury official stated that further actions against Iran's banking, cryptocurrency, trade, and transportation networks are forthcoming. These remarks were made amid expanding US economic pressures on the Islamic Republic. Arash Azarmi from Iran International reports on the details of this Treasury statement.",
+        "time": "13:01",
+        "ts": 1796216497
       }
     ],
     "language": "en",
-    "packId": "20261202-75",
-    "sequence": 75,
+    "packId": "20261202-76",
+    "sequence": 76,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:58"
+    "updatedAt": "13:03"
   },
   "verified": true
 }
