@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-56 seq=56 exp=1796293521",
+      "advancedStatus": "pack_id=20261202-58 seq=58 exp=1796293807",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:25",
+      "lastChecked": "10:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 10:25",
+    "expiresAt": "2026-12-03 10:30",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "The detention of Omid Ahmadi Nejad, a resident of Ahvaz, has continued for over 40 days, and he remains held in the Ahvaz Intelligence Department detention center. His family is worried about his uncertain status, and security and judicial authorities have not provided any clear explanation regarding the reason for his detention or the charges against him. This situation has increased the concerns of his family and close ones.",
-        "time": "10:28",
-        "ts": 1796120910
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -903,14 +896,28 @@
         "text": "Gilan Red Crescent reported the sinking of the cargo ship \"Morvarid Darya\" after colliding with a pilot vessel near Bandar Anzali. The ship was carrying over 2,800 tons of imported corn from Russia, and some of its crew members are missing.",
         "time": "10:22",
         "ts": 1796206949
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Student Union Council of Kermanshah University of Technology reported that on Tuesday evening, several individuals armed with cold weapons entered the Fatemieh girls' dormitory and caused fear and panic through violent actions and property damage. This incident caused psychological fear and shock among some students and concern among their families. The Student Union Council has called for immediate and transparent investigation into the incident.",
+        "time": "10:25",
+        "ts": 1796207157
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Sho Sekihara, a 33-year-old Japanese mixed martial arts athlete, died after suffering a heavy blow and severe brain injury in the Rizin competition, after weeks of struggling with death in the hospital. This incident occurred during his fight against Takumi Hamada on November 8. The Rizin organization announced that a comprehensive investigation into the incident has begun.",
+        "time": "10:28",
+        "ts": 1796207300
       }
     ],
     "language": "en",
-    "packId": "20261202-56",
-    "sequence": 56,
+    "packId": "20261202-58",
+    "sequence": 58,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:25"
+    "updatedAt": "10:30"
   },
   "verified": true
 }
