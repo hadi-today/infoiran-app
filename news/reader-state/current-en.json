@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-67 seq=67 exp=1796297918",
+      "advancedStatus": "pack_id=20261202-68 seq=68 exp=1796298410",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:38",
+      "lastChecked": "11:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 11:38",
+    "expiresAt": "2026-12-03 11:46",
     "items": [
       {
         "channel": "HRANA",
@@ -917,14 +917,21 @@
         "text": "A citizen sent a video to Iran International showing a nighttime gathering of supporters of the Islamic Republic with government flags and a banner of the \"Islamic Warriors Board of Isfahan Province.\" He criticized the one-sided platforms and said, \"If you dare, let us opponents of the regime come out as well.\" He ended by chanting \"Long live the Shah.\"",
         "time": "11:34",
         "ts": 1796211246
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Zeinab Mastan, the 22-year-old head coach of the amateur men's football team Turgutlu Spor, defeated Manisa Başakşehir four to one in her first official game on the team's bench. A report by Farzia Sabti covers the reactions and responses to this news.",
+        "time": "11:42",
+        "ts": 1796211762
       }
     ],
     "language": "en",
-    "packId": "20261202-67",
-    "sequence": 67,
+    "packId": "20261202-68",
+    "sequence": 68,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:38"
+    "updatedAt": "11:46"
   },
   "verified": true
 }
