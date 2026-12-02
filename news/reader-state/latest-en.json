@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-84 seq=84 exp=1796305539",
+      "advancedStatus": "pack_id=20261202-85 seq=85 exp=1796305812",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:45",
+      "lastChecked": "13:50",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 13:45",
+    "expiresAt": "2026-12-03 13:50",
     "items": [
       {
         "channel": "HRANA",
@@ -931,14 +931,21 @@
         "text": "Several truck drivers in the Esmaeili area of Jiroft County protested today against the shortage of diesel fuel, lack of oil, and high tire prices. One protesting driver stated that the allocated quota does not meet their needs. Also, an official present at the protest said: \"The government has no fuel.\"",
         "time": "13:39",
         "ts": 1796218779
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "The Intelligence Organization of the Sepah in Isfahan province announced on Wednesday, 11 Azar, that a group of Bahá'ís were arrested on charges of network-building in kindergartens and educational centers. The statement did not mention the number of detainees, the time of arrest, or their place of detention. The Sepah claims that this network infiltrated educational institutions with the aim of advancing Bahá'í anti-security goals and influencing the thoughts of children and their families.",
+        "time": "13:48",
+        "ts": 1796219296
       }
     ],
     "language": "en",
-    "packId": "20261202-84",
-    "sequence": 84,
+    "packId": "20261202-85",
+    "sequence": 85,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:45"
+    "updatedAt": "13:50"
   },
   "verified": true
 }
