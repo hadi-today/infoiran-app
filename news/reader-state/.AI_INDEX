@@ -1,0 +1,9 @@
+v=1
+scope=news/reader-state
+indexed=2026-12-02
+policy=route_only;verify_target
+f:current-en.json|role=current-reader-state-pointer|kw=current,reader,state
+f:current.json|role=current-reader-state-pointer|kw=current,reader,state
+f:enhanced-access-latest.json|role=latest-reader-state-pointer|kw=latest,reader,state
+f:latest-en.json|role=latest-reader-state-pointer|kw=latest,reader,state
+f:latest.json|role=latest-reader-state-pointer|kw=latest,reader,state

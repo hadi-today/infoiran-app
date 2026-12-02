@@ -1,0 +1,17 @@
+v=1
+scope=news
+indexed=2026-12-02
+policy=route_only;verify_target
+d:media|aliases=media,images|idx=news/media/.AI_INDEX
+d:packs|aliases=signed-packs,pack-archive,history|idx=news/packs/.AI_INDEX
+d:reader-state|aliases=reader-state,state-archive,current|idx=news/reader-state/.AI_INDEX
+d:scoped|aliases=language-scoped,packs,locales|idx=news/scoped/.AI_INDEX
+d:transport-profiles|aliases=transport,profiles,access-modes|idx=news/transport-profiles/.AI_INDEX
+d:web|aliases=web,language-feeds,json|idx=news/web/.AI_INDEX
+f:_headers|role=hosting-headers-config|kw=hosting,headers,cache
+f:hosting-manifest.json|role=hosting-manifest|kw=hosting,manifest,news
+f:latest.meta.json|role=latest-pack-metadata|kw=latest,reader,state
+f:latest.pack|role=latest-signed-pack|kw=latest,pack,signed
+f:reader-config.json|role=public-reader-config|kw=reader,config,public
+f:verified-reader-state-en.json|role=verified-reader-state-en|kw=reader,state,verified
+f:verified-reader-state.json|role=verified-reader-state|kw=reader,state,verified

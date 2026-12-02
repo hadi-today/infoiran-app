@@ -1,0 +1,5 @@
+v=1
+scope=news/web/ru
+indexed=2026-12-02
+policy=route_only;verify_target
+f:latest.json|role=latest-reader-state-pointer|kw=latest,reader,state

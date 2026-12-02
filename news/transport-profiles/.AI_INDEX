@@ -1,0 +1,6 @@
+v=1
+scope=news/transport-profiles
+indexed=2026-12-02
+policy=route_only;verify_target
+d:emergency-text|aliases=emergency,text-only,fallback|idx=news/transport-profiles/emergency-text/.AI_INDEX
+d:enhanced-access|aliases=enhanced,rich-media,access|idx=news/transport-profiles/enhanced-access/.AI_INDEX
