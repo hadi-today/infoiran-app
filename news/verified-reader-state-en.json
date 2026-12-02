@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-82 seq=82 exp=1796305026",
+      "advancedStatus": "pack_id=20261202-83 seq=83 exp=1796305274",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:37",
+      "lastChecked": "13:41",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 13:37",
+    "expiresAt": "2026-12-03 13:41",
     "items": [
       {
         "channel": "HRANA",
@@ -924,14 +924,21 @@
         "text": "The newspaper \"Corriere della Sera\" wrote that the continuation of tensions between Tehran and Washington, developments in Israel-US relations, and the possibility of a change of government in Israel could bring political and economic pressures on the Islamic Republic to a new stage.",
         "time": "13:34",
         "ts": 1796218457
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "In Mashhad, a gas officer stated that the gas bill will be about 14 million tomans, and people with a 20 million toman salary cannot pay it. In Tabriz, the cost of blood tests with supplementary insurance reached 11 million tomans. Also, in Mashhad, electricity is cut off every day from 1 to 3 PM, and people complain about basic life shortages.",
+        "time": "13:38",
+        "ts": 1796218723
       }
     ],
     "language": "en",
-    "packId": "20261202-82",
-    "sequence": 82,
+    "packId": "20261202-83",
+    "sequence": 83,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:37"
+    "updatedAt": "13:41"
   },
   "verified": true
 }
