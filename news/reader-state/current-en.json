@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261202-06 seq=6 exp=1796268621",
+      "advancedStatus": "pack_id=20261202-07 seq=7 exp=1796271668",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "03:30",
+      "lastChecked": "04:21",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-02",
-    "expiresAt": "2026-12-03 03:30",
+    "expiresAt": "2026-12-03 04:21",
     "items": [
       {
         "channel": "Iran International",
@@ -833,14 +833,21 @@
         "text": "Reza Talebi, a journalist, referring to statements by Mohammad Bagher Ghalibaf, Speaker of the Islamic Consultative Assembly, said Ghalibaf's threat is conditional and the Islamic Republic tries to use it for bargaining and deterrence. Talebi said Iran still sells oil, but the quantity and conditions of its sale differ with regional countries.",
         "time": "00:43",
         "ts": 1796172219
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Antonio Guterres, UN Secretary-General, called the US attack on Iran a \"clear miscalculation\" and criticized the Islamic Republic's actions in the Strait of Hormuz and attacks on regional countries, proposing a solution to end the war.",
+        "time": "04:18",
+        "ts": 1796185117
       }
     ],
     "language": "en",
-    "packId": "20261202-06",
-    "sequence": 6,
+    "packId": "20261202-07",
+    "sequence": 7,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "03:30"
+    "updatedAt": "04:21"
   },
   "verified": true
 }
