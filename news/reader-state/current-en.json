@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261203-02 seq=2 exp=1796342722",
+      "advancedStatus": "pack_id=20261203-03 seq=3 exp=1796343487",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:05",
+      "lastChecked": "00:18",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-03",
-    "expiresAt": "2026-12-04 00:05",
+    "expiresAt": "2026-12-04 00:18",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Lebanese government referred the case of 13 suspects accused of smuggling explosives for Hezbollah to the Judicial Council. Hezbollah accused the government of a \"great betrayal\" and its supporters blocked streets in Beirut. Security forces used tear gas to disperse protesters and one soldier was killed.",
-        "time": "00:06",
-        "ts": 1796169991
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Donald Trump said the Islamic Republic has killed at least 80,000 protesters in Iran over the past eight months and the actual number could be higher. He added that a large part of the military, naval, and air forces of the Islamic Republic have been destroyed and the national currency has become worthless due to 300% inflation. Trump emphasized that Washington can end the war but the goal is to achieve a lasting outcome.",
-        "time": "00:12",
-        "ts": 1796170337
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -959,14 +945,21 @@
         "text": "The disclosure of an assassination plot in Denmark has escalated diplomatic tensions between Copenhagen and Moscow. This case has highlighted concerns about the use of criminal networks by governments such as Russia and the Islamic Republic to carry out violent operations on European soil.",
         "time": "00:02",
         "ts": 1796256160
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A coalition led by Saudi Arabia announced that air defenses intercepted and destroyed a Houthi cruise missile en route to Riyadh. The missile debris fell on an office tower after interception, and responsible authorities are handling the incident. Earlier, Reuters reported a loud explosion was heard in Riyadh and smoke rose near a building in the Al-Olaya district, in the center of the Saudi capital.",
+        "time": "00:17",
+        "ts": 1796257028
       }
     ],
     "language": "en",
-    "packId": "20261203-02",
-    "sequence": 2,
+    "packId": "20261203-03",
+    "sequence": 3,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:05"
+    "updatedAt": "00:18"
   },
   "verified": true
 }
