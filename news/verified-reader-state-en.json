@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261203-84 seq=84 exp=1796397561",
+      "advancedStatus": "pack_id=20261203-85 seq=85 exp=1796397868",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:19",
+      "lastChecked": "15:24",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-03",
-    "expiresAt": "2026-12-04 15:19",
+    "expiresAt": "2026-12-04 15:24",
     "items": [
       {
         "channel": "HRANA",
@@ -875,14 +875,21 @@
         "text": "Jamshid Barzegar, journalist and political analyst, said that the continuation of the blockade and intensification of economic pressure is Washington's current strategy to force the Islamic Republic to negotiate and make concessions. He added that the threats by Iranian government officials to break the naval blockade and attack the infrastructure of regional countries indicate the severity of this pressure.",
         "time": "15:17",
         "ts": 1796311058
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "On Thursday, 13 Azar, a truck carrying a shipment of solid oil overturned on the old Qazvin-Rasht road and its cargo spilled across the road. No further details about the cause of the overturning or possible damages have been announced yet.",
+        "time": "15:19",
+        "ts": 1796311191
       }
     ],
     "language": "en",
-    "packId": "20261203-84",
-    "sequence": 84,
+    "packId": "20261203-85",
+    "sequence": 85,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:19"
+    "updatedAt": "15:24"
   },
   "verified": true
 }
