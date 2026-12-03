@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261203-120 seq=120 exp=1796417723",
+      "advancedStatus": "pack_id=20261203-121 seq=121 exp=1796418034",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:55",
+      "lastChecked": "21:00",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-03",
-    "expiresAt": "2026-12-04 20:55",
+    "expiresAt": "2026-12-04 21:00",
     "items": [
       {
         "channel": "Iran International",
@@ -805,14 +805,21 @@
         "text": "Mohammad Mashinchian said in the program \"Chortkeh\" that distrust in officials' promises about reducing the dollar rate has caused statements like Hemmati's promises to encourage buyers to purchase dollars earlier instead of calming the market. He added that since previous promises have not been fulfilled, people receive signals of further price increases from these statements.",
         "time": "20:54",
         "ts": 1796331286
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Ports and Maritime Organization reported the continuation of search and rescue operations for the crew of the cargo ship Morvarid Darya, which sank on Wednesday night due to a severe storm and technical failure in Anzali port. After this incident, many conflicting statistics about the number of dead and survivors were published.",
+        "time": "20:56",
+        "ts": 1796331364
       }
     ],
     "language": "en",
-    "packId": "20261203-120",
-    "sequence": 120,
+    "packId": "20261203-121",
+    "sequence": 121,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:55"
+    "updatedAt": "21:00"
   },
   "verified": true
 }
