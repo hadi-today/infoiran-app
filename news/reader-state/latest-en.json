@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261203-73 seq=73 exp=1796393736",
+      "advancedStatus": "pack_id=20261203-74 seq=74 exp=1796394043",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:15",
+      "lastChecked": "14:20",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-03",
-    "expiresAt": "2026-12-04 14:15",
+    "expiresAt": "2026-12-04 14:20",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Tabassom Haj Abdollah and Saman Fadaei, a couple residing in Gorgan, have been detained by security forces in this city for more than two weeks and are currently held in Amirabad Prison in Gorgan in legal limbo. The couple was arrested by IRGC intelligence agents in late Aban and were held for about 10 days in a detention center of this security agency. They were transferred to Amirabad Prison on Thursday, 5 Azar, and remain in judicial uncertainty.",
-        "time": "14:18",
-        "ts": 1796221090
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -875,14 +868,21 @@
         "text": "The UK Charity Commission announced that a court in the country confirmed the disqualification of Ahmad Vaezi, Khamenei's representative for Iranian students in Europe, and Hashem Mousavi, the Imam of the Islamic Center of Britain in London, from managing charities in England and Wales. Vaezi and Mousavi have been disqualified for 12 and 4 years respectively. The commission cited mismanagement, attempts to mislead inspectors, and obstruction in investigations as reasons for these disqualifications.",
         "time": "14:12",
         "ts": 1796307137
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Simultaneously with reports about the issuance and confirmation of death sentences for several detainees of the National Revolution, a wave of reactions has emerged on social networks. Users, by sharing images and stories of these prisoners and launching Twitter storms, have called for the immediate intervention of international human rights organizations to stop the execution of these sentences.",
+        "time": "14:17",
+        "ts": 1796307467
       }
     ],
     "language": "en",
-    "packId": "20261203-73",
-    "sequence": 73,
+    "packId": "20261203-74",
+    "sequence": 74,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:15"
+    "updatedAt": "14:20"
   },
   "verified": true
 }
