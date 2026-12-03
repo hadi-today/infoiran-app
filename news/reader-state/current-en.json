@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261203-23 seq=23 exp=1796370003",
+      "advancedStatus": "pack_id=20261203-24 seq=24 exp=1796370268",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:40",
+      "lastChecked": "07:44",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-03",
-    "expiresAt": "2026-12-04 07:40",
+    "expiresAt": "2026-12-04 07:44",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "The director general of the Welfare Organization of Qazvin province reported that about 1,800 people with disabilities are deprived of receiving home care assistance. Zahra Gholamrezaei said the amount of this assistance has increased from four to eight million tomans. Currently, 286 families benefit from this support, and 550 more people have the possibility to benefit.",
-        "time": "07:40",
-        "ts": 1796197251
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video to Iran International, showing the price on the product packaging and protesting its high cost, saying: \"I bought a tree almond, its price is 400,000 tomans. 27 grams of almond; where are we really going?\"",
-        "time": "07:43",
-        "ts": 1796197381
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -903,14 +889,21 @@
         "text": "The conference \"Free Iran and Europe's Strategic Interests\" was held in Brussels at the initiative of the Iranian Lion and Sun Front with the presence of several members of the European Parliament and European politicians. Attendees emphasized the necessity of Europe's support for the freedom struggles of the Iranian people and respect for their right to determine their country's political future.",
         "time": "07:36",
         "ts": 1796283384
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The CEO of Iran Railways announced the halt of the plan to restart the Tehran–Ankara train. Jabbarali Zakari stated that the reason for this decision is the wartime conditions and the priority of cargo transportation on the rail network. This railway line has been suspended since 1398.",
+        "time": "07:43",
+        "ts": 1796283815
       }
     ],
     "language": "en",
-    "packId": "20261203-23",
-    "sequence": 23,
+    "packId": "20261203-24",
+    "sequence": 24,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:40"
+    "updatedAt": "07:44"
   },
   "verified": true
 }
