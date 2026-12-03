@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261203-71 seq=71 exp=1796393179",
+      "advancedStatus": "pack_id=20261203-73 seq=73 exp=1796393736",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:06",
+      "lastChecked": "14:15",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-03",
-    "expiresAt": "2026-12-04 14:06",
+    "expiresAt": "2026-12-04 14:15",
     "items": [
       {
         "channel": "HRANA",
@@ -861,14 +861,28 @@
         "text": "Habibollah Sayyari, Chief of Staff and Deputy Coordinator of the Army, said on Wednesday, 11 Azar: \"The armed forces are ready for war.\" He added: \"Any enemy who thinks they can violate the sovereignty and territorial integrity of the Islamic Republic is gravely mistaken.\"",
         "time": "14:02",
         "ts": 1796306545
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "On the evening of Wednesday, 11 Azar, Cheragh Mohammadi, a citizen from Rigan County, was arrested by intelligence agency officers in this county and transferred to an unknown location.",
+        "time": "14:07",
+        "ts": 1796306871
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The UK Charity Commission announced that a court in the country confirmed the disqualification of Ahmad Vaezi, Khamenei's representative for Iranian students in Europe, and Hashem Mousavi, the Imam of the Islamic Center of Britain in London, from managing charities in England and Wales. Vaezi and Mousavi have been disqualified for 12 and 4 years respectively. The commission cited mismanagement, attempts to mislead inspectors, and obstruction in investigations as reasons for these disqualifications.",
+        "time": "14:12",
+        "ts": 1796307137
       }
     ],
     "language": "en",
-    "packId": "20261203-71",
-    "sequence": 71,
+    "packId": "20261203-73",
+    "sequence": 73,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:06"
+    "updatedAt": "14:15"
   },
   "verified": true
 }
