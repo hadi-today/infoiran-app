@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261203-105 seq=105 exp=1796411608",
+      "advancedStatus": "pack_id=20261203-106 seq=106 exp=1796412151",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:13",
+      "lastChecked": "19:22",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-03",
-    "expiresAt": "2026-12-04 19:13",
+    "expiresAt": "2026-12-04 19:22",
     "items": [
       {
         "channel": "HRANA",
@@ -819,14 +819,21 @@
         "text": "The Intelligence Organization of the Isfahan Province reported the arrest of several Baha'i citizens in this province. This security agency claimed that the arrested individuals were active in kindergartens and educational centers in Isfahan. Harana reported on Monday, 9 Azar, the arrest of six Baha'i women in Isfahan.",
         "time": "19:08",
         "ts": 1796324938
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Today, Thursday 12 Azar, tanker drivers in Tehran went on strike in protest against rising costs and their poor living conditions.",
+        "time": "19:18",
+        "ts": 1796325497
       }
     ],
     "language": "en",
-    "packId": "20261203-105",
-    "sequence": 105,
+    "packId": "20261203-106",
+    "sequence": 106,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:13"
+    "updatedAt": "19:22"
   },
   "verified": true
 }
