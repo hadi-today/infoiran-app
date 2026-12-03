@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261203-43 seq=43 exp=1796378911",
+      "advancedStatus": "pack_id=20261203-44 seq=44 exp=1796379445",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:08",
+      "lastChecked": "10:17",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-03",
-    "expiresAt": "2026-12-04 10:08",
+    "expiresAt": "2026-12-04 10:17",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Ali Ghamsari's concert in Estahban was canceled despite having an official permit, by the county's security council.",
-        "time": "10:10",
-        "ts": 1796206248
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -924,14 +917,21 @@
         "text": "Ettelaat newspaper reported that the waiting time to buy a 50-square-meter house in Iran has reached 92 and a half years. The average price per square meter of housing in Tehran, Karaj, and Mashhad is 200 million tomans, and buying a 50-square-meter house requires an investment of 10 billion tomans. Rising living costs and rent have taken away the ability to save for housing from a large portion of wage earners and retirees.",
         "time": "10:07",
         "ts": 1796292432
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Neymar, the Brazilian star of Santos, is reportedly on the verge of extending his contract with the club until the end of 2027, contrary to recent speculations about his retirement from football. His current contract ends in late December 2026, and the extension depends on the outcome of the Santos club presidential election on December 12. Additionally, the appointment of Neymar's father as Santos CEO has increased the likelihood of continued cooperation.",
+        "time": "10:14",
+        "ts": 1796292883
       }
     ],
     "language": "en",
-    "packId": "20261203-43",
-    "sequence": 43,
+    "packId": "20261203-44",
+    "sequence": 44,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:08"
+    "updatedAt": "10:17"
   },
   "verified": true
 }
