@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261203-107 seq=107 exp=1796412435",
+      "advancedStatus": "pack_id=20261203-108 seq=108 exp=1796412747",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:27",
+      "lastChecked": "19:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-03",
-    "expiresAt": "2026-12-04 19:27",
+    "expiresAt": "2026-12-04 19:32",
     "items": [
       {
         "channel": "Iran International",
@@ -812,14 +812,21 @@
         "text": "Several messages from Qeshm report missile launches at 22:35, 22:43, 22:50, and 22:51. Some reports mention hearing the sound of missiles or fighter jets, describing the situation as frightening.",
         "time": "19:22",
         "ts": 1796325766
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Majid Shia'ali reported severe criticisms of mandatory military service. He mentioned that these criticisms include economic impacts, psychological crises, and human rights issues. It was also stated that Iran's military views conscription as a security issue, and its rationale for maintaining the current conditions has been criticized.",
+        "time": "19:24",
+        "ts": 1796325890
       }
     ],
     "language": "en",
-    "packId": "20261203-107",
-    "sequence": 107,
+    "packId": "20261203-108",
+    "sequence": 108,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:27"
+    "updatedAt": "19:32"
   },
   "verified": true
 }
