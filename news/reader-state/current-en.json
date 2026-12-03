@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261203-92 seq=92 exp=1796402857",
+      "advancedStatus": "pack_id=20261203-93 seq=93 exp=1796403900",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:47",
+      "lastChecked": "17:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-03",
-    "expiresAt": "2026-12-04 16:47",
+    "expiresAt": "2026-12-04 17:05",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video to Iran International showing mazut burning and air pollution at the Shazand power plant in Arak on Wednesday, 11 Azar.",
-        "time": "17:01",
-        "ts": 1796230902
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -840,14 +833,21 @@
         "text": "Centcom announced that US forces have forced 163 commercial ships to change course and return as part of the naval blockade of Iran. According to Centcom, two US destroyers, Donald Cook and Wayne E. Meyer, are also patrolling in Middle Eastern waters and the blockade of Iranian ports and coastal areas continues.",
         "time": "16:45",
         "ts": 1796316334
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "At least four people were killed and 29 injured in a Russian attack on Kyiv. The US and Ukraine emphasized the need to strengthen air defenses and increase pressure on Moscow.",
+        "time": "17:01",
+        "ts": 1796317287
       }
     ],
     "language": "en",
-    "packId": "20261203-92",
-    "sequence": 92,
+    "packId": "20261203-93",
+    "sequence": 93,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:47"
+    "updatedAt": "17:05"
   },
   "verified": true
 }
