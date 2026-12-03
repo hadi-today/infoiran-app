@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261203-51 seq=51 exp=1796382171",
+      "advancedStatus": "pack_id=20261203-52 seq=52 exp=1796383228",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:02",
+      "lastChecked": "11:20",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-03",
-    "expiresAt": "2026-12-04 11:02",
+    "expiresAt": "2026-12-04 11:20",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "A six-month-old infant in Ilam suffered severe poisoning after accidental methadone consumption. The infant was transferred to Razi Hospital in Ilam and survived after medical treatment.",
-        "time": "11:10",
-        "ts": 1796209840
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -910,14 +903,21 @@
         "text": "Shervin Asbaghian, Deputy Minister of Sports, stated that Azadi Stadium will return to the competition cycle by the end of the year and will host football matches from next year. He said the grass work is done and will be hybrid, and the stadium renovation will be effective for 50 years. He also mentioned that the 12,000-seat hall in the Azadi complex will be rebuilt better than before with government support.",
         "time": "11:00",
         "ts": 1796295607
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Karim Bagheri, Persepolis coach, responded to recent criticisms from some veterans ahead of the team's crucial match against Sepahan, stating that his presence in the coaching staff was at the request of the club and the head coach. He emphasized that he will step down whenever he feels the fans do not want him. Bagheri also spoke about the importance of the match against Sepahan and the readiness of Persepolis players.",
+        "time": "11:17",
+        "ts": 1796296638
       }
     ],
     "language": "en",
-    "packId": "20261203-51",
-    "sequence": 51,
+    "packId": "20261203-52",
+    "sequence": 52,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:02"
+    "updatedAt": "11:20"
   },
   "verified": true
 }
