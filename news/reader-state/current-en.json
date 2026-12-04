@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-15 seq=15 exp=1796451141",
+      "advancedStatus": "pack_id=20261204-16 seq=16 exp=1796453406",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "06:12",
+      "lastChecked": "06:50",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 06:12",
+    "expiresAt": "2026-12-05 06:50",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Financial Times reported that shipping companies have resorted to multi-stage transfers of oil cargoes between ships in the Strait of Hormuz to reduce the risk of attacks by the Islamic Republic on oil tankers. Around 11% of crude oil passing through the Strait of Hormuz was transferred in two stages between tankers in Mehr and Aban 1405. The use of this method increased after the Islamic Republic published a list of \"non-compliant\" vessels and threatened ships on this list with fines, detention, or seizure.",
-        "time": "06:28",
-        "ts": 1796279330
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -840,14 +833,21 @@
         "text": "A Civil Rights Museum opened in the Harlem neighborhood of New York with eight exhibition halls. The museum uses archival materials, interactive art, and music to narrate nearly 400 years of civil rights struggles and cultural flourishing of African Americans.",
         "time": "05:14",
         "ts": 1796361243
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Araz Salimian was killed on 18 Dey in the Chalus protests by a war bullet shot to his throat by Khamenei's forces. His name remains in the memory of this land and his memory is a guiding light for freedom seekers.",
+        "time": "06:47",
+        "ts": 1796366862
       }
     ],
     "language": "en",
-    "packId": "20261204-15",
-    "sequence": 15,
+    "packId": "20261204-16",
+    "sequence": 16,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "06:12"
+    "updatedAt": "06:50"
   },
   "verified": true
 }
