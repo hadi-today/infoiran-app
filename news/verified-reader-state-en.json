@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-29 seq=29 exp=1796459130",
+      "advancedStatus": "pack_id=20261204-30 seq=30 exp=1796459672",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:25",
+      "lastChecked": "08:34",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 08:25",
+    "expiresAt": "2026-12-05 08:34",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Ali and Faramarz Sohrabi, two brothers arrested in connection with the nationwide protests of Dey 1404, were sentenced to a total of 17 years in prison by Branch 26 of Tehran Revolutionary Court. Ali Sohrabi was sentenced to 11 years and Faramarz Sohrabi to 6 years in prison. Their charge was \"acting against national security.\"",
-        "time": "08:28",
-        "ts": 1796286485
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Videos sent by a citizen to Iran International show anti-government graffiti in central and eastern Tehran; \"Long live the king\" and \"Death to the dictator.\"",
-        "time": "08:33",
-        "ts": 1796286784
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -826,14 +812,21 @@
         "text": "The Chief Justice of West Azerbaijan ordered judicial follow-up and action against those involved in the Women's Day ceremony. He described the event as \"deviant and immoral behavior\" and said it hurt public and religious sentiments. The provincial prosecutor's office has started investigations, but it is not yet clear who will face legal action.",
         "time": "08:21",
         "ts": 1796372490
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Videos published on social media show flooding in the streets of Firuzabad and Jam counties after heavy rain. The governor of Fars said the rainfall reached about 50 millimeters in a three-hour period and caused floods in the waterways.",
+        "time": "08:29",
+        "ts": 1796372997
       }
     ],
     "language": "en",
-    "packId": "20261204-29",
-    "sequence": 29,
+    "packId": "20261204-30",
+    "sequence": 30,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:25"
+    "updatedAt": "08:34"
   },
   "verified": true
 }
