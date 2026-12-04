@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-41 seq=41 exp=1796465015",
+      "advancedStatus": "pack_id=20261204-42 seq=42 exp=1796465292",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:03",
+      "lastChecked": "10:08",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 10:03",
+    "expiresAt": "2026-12-05 10:08",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Ettelaat newspaper reported that the waiting time to buy a 50-square-meter house in Iran has reached 92 and a half years. The average price per square meter of housing in Tehran, Karaj, and Mashhad is 200 million tomans, and buying a 50-square-meter house requires an investment of 10 billion tomans. Rising living costs and rent have taken away the ability to save for housing from a large portion of wage earners and retirees.",
-        "time": "10:07",
-        "ts": 1796292432
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -840,14 +833,21 @@
         "text": "A group of Iranians living in the Netherlands have been protesting the policies of the Islamic Republic for nearly 11 months through continuous day-and-night gatherings, demanding the attention of Dutch politicians and public opinion and more effective support from the international community for the people of Iran.",
         "time": "10:02",
         "ts": 1796378568
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A video shows that after the end of a government gathering next to the 'Defenders of the Shrine' booth, a Basiji says: \"If Trump knows that at 4:30 AM we have Haj Khanom and omelet, he will not fight us.\"",
+        "time": "10:04",
+        "ts": 1796378661
       }
     ],
     "language": "en",
-    "packId": "20261204-41",
-    "sequence": 41,
+    "packId": "20261204-42",
+    "sequence": 42,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:03"
+    "updatedAt": "10:08"
   },
   "verified": true
 }
