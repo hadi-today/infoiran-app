@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-101 seq=101 exp=1796493100",
+      "advancedStatus": "pack_id=20261204-103 seq=103 exp=1796494816",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:51",
+      "lastChecked": "18:20",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 17:51",
+    "expiresAt": "2026-12-05 18:20",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Security workers of Ahvaz urban train complain about unpaid wages from Mordad to Aban and insurance premiums calculated based on wages lower than their actual salaries. The CEO of Ahvaz urban train stated that workers' wages have been included in the latest contractor's invoice and are in the process of payment.",
-        "time": "18:06",
-        "ts": 1796321201
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Jensen Huang, CEO of Nvidia, confirmed in the US Senate Banking Committee that he had a sexual relationship with Alice Huang, a former executive at Megasped in Singapore, from late 2024 to early 2026. He said he met Alice Huang at the end of 2023 and learned through a New York Times report that she might be a Chinese intelligence agent. Huang also confirmed having a sexual relationship with a senior executive at Nvidia and said that person is still active in the company.",
-        "time": "18:14",
-        "ts": 1796321668
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -868,14 +854,28 @@
         "text": "The Iranian Writers' Association announced on Friday, 13 Azar, that security forces, with a large presence at the cemetery where Mohammad Mokhtari and Mohammad-Jafar Pouyandeh are buried, prevented the memorial ceremony for these two writers killed in the 1377 chain murders. Security forces surrounded attendees, threatened to confiscate vehicles, and took photos of people and their license plates, preventing the continuation of the ceremony and dispersing the crowd. The Iranian Writers' Association considered the annual presence of its members at the graves of these two writers as a sign of ongoing demands for justice and the fight against censorship and repression.",
         "time": "17:47",
         "ts": 1796406457
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "In the past week, reports covered illegal hunting and wood smuggling, air pollution in metropolises and Khuzestan cities, illegal groundwater extraction, forest fires in Ashkourat forests of Gilan, and waste and sewage management issues. According to Harana News Agency, these reports include the death of a brown bear on the Shiraz–Isfahan highway, arrests of illegal hunters, discovery of smuggled wood shipments, unhealthy air quality in several cities, and closure of illegal wells. Also, about four hectares of Chametokesh Ashkourat forests burned, sewage entered Anzali wetland, and waste accumulation occurred in Sistan and Baluchestan.",
+        "time": "18:06",
+        "ts": 1796407569
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "US Central Command (CENTCOM) attacked another Iranian maritime drone on December 3 that was attempting to lay mines in the Strait of Hormuz. The drone was destroyed by a US military aircraft after the Islamic Revolutionary Guard Corps launched it from Iran's central coastal area into the water. This is the second time this week that US forces have neutralized an Iranian mine-laying threat.",
+        "time": "18:15",
+        "ts": 1796408120
       }
     ],
     "language": "en",
-    "packId": "20261204-101",
-    "sequence": 101,
+    "packId": "20261204-103",
+    "sequence": 103,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:51"
+    "updatedAt": "18:20"
   },
   "verified": true
 }
