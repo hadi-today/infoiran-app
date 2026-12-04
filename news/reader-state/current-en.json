@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-120 seq=120 exp=1796502327",
+      "advancedStatus": "pack_id=20261204-121 seq=121 exp=1796502612",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:25",
+      "lastChecked": "20:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 20:25",
+    "expiresAt": "2026-12-05 20:30",
     "items": [
       {
         "channel": "Iran International",
@@ -854,14 +854,21 @@
         "text": "Tens of thousands of Iraqi citizens gathered in Baghdad at the call of Muqtada al-Sadr to support the Prime Minister's actions against corruption, oil smuggling, and the monopoly of weapons by the government. Meanwhile, proxy groups of the Islamic Republic in Iraq opposed disarmament and accused the Iraqi government of following the United States.",
         "time": "20:23",
         "ts": 1796415798
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Telegraph reported that the Islamic Republic has asked Britain to mediate to break the deadlock in negotiations with the US and reach an agreement to end the war. Jonathan Powell, Britain's national security advisor, has recently held several talks with Mohsen Rezaei, his counterpart in the Islamic Republic. The British Prime Minister's office denied this request and stated that London is working with the US and regional allies to reduce tensions.",
+        "time": "20:26",
+        "ts": 1796415971
       }
     ],
     "language": "en",
-    "packId": "20261204-120",
-    "sequence": 120,
+    "packId": "20261204-121",
+    "sequence": 121,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:25"
+    "updatedAt": "20:30"
   },
   "verified": true
 }
