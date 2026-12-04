@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-54 seq=54 exp=1796473298",
+      "advancedStatus": "pack_id=20261204-56 seq=56 exp=1796473578",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:21",
+      "lastChecked": "12:26",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 12:21",
+    "expiresAt": "2026-12-05 12:26",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "On Tuesday, 10 Azar, during a police operation to arrest a suspect in the Goldasht area of Khorramabad, the suspect's mother was killed and several others were injured. The published report did not specify who shot the woman.",
-        "time": "12:21",
-        "ts": 1796300510
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -826,14 +819,28 @@
         "text": "Mohammad Javad Akbarin, a member of Iran International's editorial team, said that the performance of the Islamic Republic has led to an unprecedented harmony between Shia and Sunni Muslims in Baghdad. He considered this cooperation as support for Ali Al-Zaidi's government against the pressure from armed groups affiliated with the Islamic Republic.",
         "time": "12:16",
         "ts": 1796386596
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Hossein Ahmadi, a detainee from the December 1404 protests and imprisoned in Dastgerd prison in Isfahan, was sentenced to death and five years in prison by the second branch of the Revolutionary Court of Isfahan. The verdict issued on 7 Azar includes charges of waging war through arson of public property and conspiracy against national security.",
+        "time": "12:17",
+        "ts": 1796386661
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohammad Khakpour, former national team captain, reposted a poem titled \"Saving Iran\" by Mehzad Razi along with an image of Mount Damavand. The poem, published in Mehr 1405, speaks about saving Iran from the sorrow of captivity and the darkness of deceitful markets. It refers to hope for light and freedom.",
+        "time": "12:19",
+        "ts": 1796386798
       }
     ],
     "language": "en",
-    "packId": "20261204-54",
-    "sequence": 54,
+    "packId": "20261204-56",
+    "sequence": 56,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:21"
+    "updatedAt": "12:26"
   },
   "verified": true
 }
