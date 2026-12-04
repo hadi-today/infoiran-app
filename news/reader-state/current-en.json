@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-79 seq=79 exp=1796483081",
+      "advancedStatus": "pack_id=20261204-80 seq=80 exp=1796483380",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:04",
+      "lastChecked": "15:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 15:04",
+    "expiresAt": "2026-12-05 15:09",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Nima, an environmental researcher and volunteer, said in an interview with the Human Rights Activists Collective that war multiplies the existing water crisis several times. Years of mismanagement of water resources and military attacks on water, electricity, and fuel facilities have endangered access to safe water. This narrative is part of the Human Rights Activists Collective's ten-day campaign for World Human Rights Day 2026.",
-        "time": "15:05",
-        "ts": 1796310335
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -826,14 +819,21 @@
         "text": "China unveiled a humanoid military robot for the first time at Norinco's test field. This robot is designed for autonomous navigation and patrol and can be remotely controlled. Its prototypes have been developed for military engineering and countering chemical, biological, radiological, and nuclear threats, but decision-making remains with the human operator.",
         "time": "15:00",
         "ts": 1796396441
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Workers and teachers in Iran face the risk of dismissal, summons, and legal prosecution for pursuing labor demands, protesting delayed wages, unsafe working conditions, and defending the right to form associations. Maryam, a teacher at a public school, says that continuing collective activity itself is a form of resistance. This narrative is part of a ten-day campaign by human rights activists on the occasion of World Human Rights Day 2026.",
+        "time": "15:03",
+        "ts": 1796396624
       }
     ],
     "language": "en",
-    "packId": "20261204-79",
-    "sequence": 79,
+    "packId": "20261204-80",
+    "sequence": 80,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:04"
+    "updatedAt": "15:09"
   },
   "verified": true
 }
