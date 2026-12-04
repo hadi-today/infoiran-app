@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-43 seq=43 exp=1796466417",
+      "advancedStatus": "pack_id=20261204-44 seq=44 exp=1796466710",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:26",
+      "lastChecked": "10:31",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 10:26",
+    "expiresAt": "2026-12-05 10:31",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video to Iran International showing flooding in the streets of Ahvaz on the evening of 12 Azar and said he did not think it had rained even 10 minutes but the city center had turned into a river.",
-        "time": "10:28",
-        "ts": 1796293681
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -833,14 +826,21 @@
         "text": "Representatives of several countries at the United Nations Security Council accused the Islamic Republic of threatening mariners and disrupting the supply of energy and essential goods worldwide, and called for guarantees of freedom of navigation in the Strait of Hormuz.",
         "time": "10:24",
         "ts": 1796379898
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "According to a message from the city of Arak, a citizen who intended to reserve a hall for the anniversary ceremony of one of the victims of the December 1404 protests faced obstruction by the hall officials. The hall managers said they were instructed not to rent the venue for ceremonies of the immortalized protesters. Security forces' threats to prevent holding any ceremonies at the gravesite, in the hall, or even at private homes have also started.",
+        "time": "10:28",
+        "ts": 1796380113
       }
     ],
     "language": "en",
-    "packId": "20261204-43",
-    "sequence": 43,
+    "packId": "20261204-44",
+    "sequence": 44,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:26"
+    "updatedAt": "10:31"
   },
   "verified": true
 }
