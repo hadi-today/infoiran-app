@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-100 seq=100 exp=1796492776",
+      "advancedStatus": "pack_id=20261204-101 seq=101 exp=1796493100",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:46",
+      "lastChecked": "17:51",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 17:46",
+    "expiresAt": "2026-12-05 17:51",
     "items": [
       {
         "channel": "HRANA",
@@ -861,14 +861,21 @@
         "text": "The public and revolutionary prosecutor of Masjed Soleyman announced that following reports of physical punishment of several students in one of the schools in this county, a judicial case has been formed.",
         "time": "17:44",
         "ts": 1796406291
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Iranian Writers' Association announced on Friday, 13 Azar, that security forces, with a large presence at the cemetery where Mohammad Mokhtari and Mohammad-Jafar Pouyandeh are buried, prevented the memorial ceremony for these two writers killed in the 1377 chain murders. Security forces surrounded attendees, threatened to confiscate vehicles, and took photos of people and their license plates, preventing the continuation of the ceremony and dispersing the crowd. The Iranian Writers' Association considered the annual presence of its members at the graves of these two writers as a sign of ongoing demands for justice and the fight against censorship and repression.",
+        "time": "17:47",
+        "ts": 1796406457
       }
     ],
     "language": "en",
-    "packId": "20261204-100",
-    "sequence": 100,
+    "packId": "20261204-101",
+    "sequence": 101,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:46"
+    "updatedAt": "17:51"
   },
   "verified": true
 }
