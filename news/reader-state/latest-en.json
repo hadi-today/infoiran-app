@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-09 seq=9 exp=1796445261",
+      "advancedStatus": "pack_id=20261204-10 seq=10 exp=1796445539",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:34",
+      "lastChecked": "04:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 04:34",
+    "expiresAt": "2026-12-05 04:38",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Shahyr Shahidthales, an international relations analyst, said the likelihood of a military attack on the Islamic Republic in the next month is very low. He added that the Islamic Republic has no way out of the economic deadlock except to increase the level of conflict. Gulf Arab countries are also preparing for the possibility of an attack on their energy infrastructure.",
-        "time": "04:35",
-        "ts": 1796272519
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -847,14 +840,21 @@
         "text": "Mohammad Qaedi, an international relations lecturer, said the main disagreement between China and Russia and the US is over the legitimacy of Washington's military actions in the region. He referred to the veto of the draft resolution on the security of the Strait of Hormuz by China and Russia. He also mentioned the possibility of creating a humanitarian corridor for the evacuation of sailors trapped in the Persian Gulf.",
         "time": "04:31",
         "ts": 1796358673
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Thousands of Hezbollah supporters gathered in Beirut on Thursday night, December 3, for the third consecutive night to protest the Lebanese government's decision to refer the explosives smuggling case to the Judicial Council, clashing with security forces. Protesters blocked main streets and clashed with security forces. Nawaf Salam insisted on his government's decision, and the US and the EU have supported his government.",
+        "time": "04:34",
+        "ts": 1796358876
       }
     ],
     "language": "en",
-    "packId": "20261204-09",
-    "sequence": 9,
+    "packId": "20261204-10",
+    "sequence": 10,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:34"
+    "updatedAt": "04:38"
   },
   "verified": true
 }
