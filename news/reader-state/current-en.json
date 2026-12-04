@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-28 seq=28 exp=1796458852",
+      "advancedStatus": "pack_id=20261204-29 seq=29 exp=1796459130",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:20",
+      "lastChecked": "08:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 08:20",
+    "expiresAt": "2026-12-05 08:25",
     "items": [
       {
         "channel": "HRANA",
@@ -819,14 +819,21 @@
         "text": "According to FIFA's transfer system announcement, Esteghlal club has been banned from signing players in the next three transfer windows. Mostafa Motadin, CEO of Esteghlal club, had previously said there was a 99% chance the window would open. The team, which started the new season with a closed window, now faces more difficulties for the coaching staff to continue the season due to this decision.",
         "time": "08:01",
         "ts": 1796371314
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Chief Justice of West Azerbaijan ordered judicial follow-up and action against those involved in the Women's Day ceremony. He described the event as \"deviant and immoral behavior\" and said it hurt public and religious sentiments. The provincial prosecutor's office has started investigations, but it is not yet clear who will face legal action.",
+        "time": "08:21",
+        "ts": 1796372490
       }
     ],
     "language": "en",
-    "packId": "20261204-28",
-    "sequence": 28,
+    "packId": "20261204-29",
+    "sequence": 29,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:20"
+    "updatedAt": "08:25"
   },
   "verified": true
 }
