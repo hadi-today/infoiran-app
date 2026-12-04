@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-71 seq=71 exp=1796481219",
+      "advancedStatus": "pack_id=20261204-72 seq=72 exp=1796481554",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:33",
+      "lastChecked": "14:39",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 14:33",
+    "expiresAt": "2026-12-05 14:39",
     "items": [
       {
         "channel": "HRANA",
@@ -819,14 +819,21 @@
         "text": "A video released on social media shows the commemoration ceremony of the late Mubin Ghanbari's birthday on 12 Azar. Mubin, a 20-year-old footballer from Khoy and a player of the Paykan youth team, was shot dead by suppressors on Thursday, 18 Dey in Afsariyeh, Tehran.",
         "time": "14:29",
         "ts": 1796394597
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Hassan Javaheri, a scholar from Najaf seminary, denied his support for Mojtaba Khamenei's religious authority in an audio message. He said he did not approve Mojtaba Khamenei's ijtihad or leadership and called the news attributed to him \"pure lies.\" Mehr news agency had previously listed him among clerics who commented on Mojtaba Khamenei's religious authority.",
+        "time": "14:37",
+        "ts": 1796395045
       }
     ],
     "language": "en",
-    "packId": "20261204-71",
-    "sequence": 71,
+    "packId": "20261204-72",
+    "sequence": 72,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:33"
+    "updatedAt": "14:39"
   },
   "verified": true
 }
