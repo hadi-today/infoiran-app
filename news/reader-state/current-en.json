@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-131 seq=131 exp=1796510043",
+      "advancedStatus": "pack_id=20261204-132 seq=132 exp=1796510596",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:34",
+      "lastChecked": "22:43",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 22:34",
+    "expiresAt": "2026-12-05 22:43",
     "items": [
       {
         "channel": "Iran International",
@@ -861,14 +861,21 @@
         "text": "Reuters reported that the hacking group Hanzala, linked to the Islamic Republic, infiltrated tablets of prisoners in several US states and stole and published about 130 gigabytes of data, including text messages and videos from inside the cells.",
         "time": "22:32",
         "ts": 1796423532
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Shahram Khaledi said that judicial follow-up on accusations related to Hezbollah in Lebanon could pave the way for implementing UN Security Council resolutions to disarm the group. He added that the Lebanese army now has more tools to advance the disarmament process of Hezbollah. He also referred to the previous conviction of a Hezbollah member in the Rafic Hariri assassination case.",
+        "time": "22:38",
+        "ts": 1796423916
       }
     ],
     "language": "en",
-    "packId": "20261204-131",
-    "sequence": 131,
+    "packId": "20261204-132",
+    "sequence": 132,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "22:34"
+    "updatedAt": "22:43"
   },
   "verified": true
 }
