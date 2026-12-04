@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-55 seq=55 exp=1796473320",
+      "advancedStatus": "pack_id=20261204-56 seq=56 exp=1796473578",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:22",
+      "lastChecked": "12:26",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 12:22",
+    "expiresAt": "2026-12-05 12:26",
     "items": [
       {
         "channel": "Iran International",
@@ -821,6 +821,13 @@
         "ts": 1796386596
       },
       {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Hossein Ahmadi, a detainee from the December 1404 protests and imprisoned in Dastgerd prison in Isfahan, was sentenced to death and five years in prison by the second branch of the Revolutionary Court of Isfahan. The verdict issued on 7 Azar includes charges of waging war through arson of public property and conspiracy against national security.",
+        "time": "12:17",
+        "ts": 1796386661
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "Mohammad Khakpour, former national team captain, reposted a poem titled \"Saving Iran\" by Mehzad Razi along with an image of Mount Damavand. The poem, published in Mehr 1405, speaks about saving Iran from the sorrow of captivity and the darkness of deceitful markets. It refers to hope for light and freedom.",
@@ -829,11 +836,11 @@
       }
     ],
     "language": "en",
-    "packId": "20261204-55",
-    "sequence": 55,
+    "packId": "20261204-56",
+    "sequence": 56,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:22"
+    "updatedAt": "12:26"
   },
   "verified": true
 }
