@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-44 seq=44 exp=1796466710",
+      "advancedStatus": "pack_id=20261204-45 seq=45 exp=1796466731",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:31",
+      "lastChecked": "10:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 10:31",
+    "expiresAt": "2026-12-05 10:32",
     "items": [
       {
         "channel": "HRANA",
@@ -833,14 +833,21 @@
         "text": "According to a message from the city of Arak, a citizen who intended to reserve a hall for the anniversary ceremony of one of the victims of the December 1404 protests faced obstruction by the hall officials. The hall managers said they were instructed not to rent the venue for ceremonies of the immortalized protesters. Security forces' threats to prevent holding any ceremonies at the gravesite, in the hall, or even at private homes have also started.",
         "time": "10:28",
         "ts": 1796380113
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International protesting the repeated power outages in Gonabad county and, cursing the Islamic Republic, chants the slogan \"Long live the Shah.\"",
+        "time": "10:29",
+        "ts": 1796380197
       }
     ],
     "language": "en",
-    "packId": "20261204-44",
-    "sequence": 44,
+    "packId": "20261204-45",
+    "sequence": 45,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:31"
+    "updatedAt": "10:32"
   },
   "verified": true
 }
