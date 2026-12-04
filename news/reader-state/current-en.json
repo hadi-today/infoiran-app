@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-132 seq=132 exp=1796510596",
+      "advancedStatus": "pack_id=20261204-133 seq=133 exp=1796511152",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:43",
+      "lastChecked": "22:52",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-04",
-    "expiresAt": "2026-12-05 22:43",
+    "expiresAt": "2026-12-05 22:52",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Donald Trump, the President of the United States, called the naval blockade of the Islamic Republic the most successful operation of its kind in the history of the world's navy and said Washington has dealt heavy blows to Iran's economy without the need for extensive military operations.",
-        "time": "22:51",
-        "ts": 1796338263
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -868,14 +861,21 @@
         "text": "Shahram Khaledi said that judicial follow-up on accusations related to Hezbollah in Lebanon could pave the way for implementing UN Security Council resolutions to disarm the group. He added that the Lebanese army now has more tools to advance the disarmament process of Hezbollah. He also referred to the previous conviction of a Hezbollah member in the Rafic Hariri assassination case.",
         "time": "22:38",
         "ts": 1796423916
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The US National Security Agency on Wednesday, 11 Azar, urged national security system officials to adopt new encryption methods as soon as possible, and eight major technology companies including Google, Apple, Microsoft, Anthropic, and OpenAI supported this request. The main concern is that future quantum computers could break current encryptions like RSA, and attackers might store encrypted information today to decrypt it in the future. AI companies have shared findings with the US government that affect some encryption methods but are not an immediate threat.",
+        "time": "22:50",
+        "ts": 1796424626
       }
     ],
     "language": "en",
-    "packId": "20261204-132",
-    "sequence": 132,
+    "packId": "20261204-133",
+    "sequence": 133,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "22:43"
+    "updatedAt": "22:52"
   },
   "verified": true
 }
