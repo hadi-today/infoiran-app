@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261205-14 seq=14 exp=1796532116",
+      "advancedStatus": "pack_id=20261205-15 seq=15 exp=1796532136",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:41",
+      "lastChecked": "04:42",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-05",
-    "expiresAt": "2026-12-06 04:41",
+    "expiresAt": "2026-12-06 04:42",
     "items": [
       {
         "channel": "Iran International",
@@ -847,14 +847,21 @@
         "text": "Donald Trump announced that Michael Waltz will serve as the new White House spokesperson starting January 1. Trump praised Waltz's performance at the United Nations, saying he cut billions of dollars from the organization's budget. Waltz's successor at the United Nations will be announced at the appropriate time.",
         "time": "04:40",
         "ts": 1796445622
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Sadegh Beigdeli, a lawyer and political activist, referred to the Wall Street Journal report about the protests on 18 and 19 Dey and said that unlike previous uprisings, the Dey protests had no reformist demands and with a clear discourse centered on Prince Reza Pahlavi, they became an existential threat to the Islamic Republic.",
+        "time": "04:41",
+        "ts": 1796445672
       }
     ],
     "language": "en",
-    "packId": "20261205-14",
-    "sequence": 14,
+    "packId": "20261205-15",
+    "sequence": 15,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:41"
+    "updatedAt": "04:42"
   },
   "verified": true
 }
