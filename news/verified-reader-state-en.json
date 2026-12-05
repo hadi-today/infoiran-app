@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261205-91 seq=91 exp=1796574361",
+      "advancedStatus": "pack_id=20261205-92 seq=92 exp=1796576103",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:26",
+      "lastChecked": "16:55",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-05",
-    "expiresAt": "2026-12-06 16:26",
+    "expiresAt": "2026-12-06 16:55",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A video published on social media shows a pastry chef criticizing the damage caused by an unannounced power outage by displaying trays of prepared dough inside the workshop's turned-off oven.",
-        "time": "16:29",
-        "ts": 1796401797
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Israeli public radio and television, Kan, reported citing senior security sources that the Israeli army prevented a much larger attack by targeting an armed group in southern Syria. According to these sources, the armed individuals were likely operating under the guidance of the Islamic Republic. Kan News reported on Friday, December 4, that six armed individuals were killed in the clash and the Israeli army is simultaneously investigating the possibility of their affiliation with Sunni jihadist groups such as ISIS.",
-        "time": "16:47",
-        "ts": 1796402829
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -847,14 +833,21 @@
         "text": "Iran International has obtained exclusive information indicating that Colonel Mahmoud Mohagheghpour, under the cover of a military attaché at the embassies in Zagreb and Sarajevo, was organizing terrorist activities in Europe. The French magazine L'Obs reported the expulsion of a member of the IRGC from Croatian territory.",
         "time": "16:24",
         "ts": 1796487869
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Manchester United's bus was delayed by over two hours on Saturday, 14 Azar, after about 80 protesting fans besieged the Carrington training complex, causing the start of the match against Coventry City to be postponed by 95 minutes. Mauricio Pochettino negotiated with a protest representative but his request was rejected. Protesters chanted against the Glazer family and demanded the removal of CEO Omar Brada.",
+        "time": "16:52",
+        "ts": 1796489543
       }
     ],
     "language": "en",
-    "packId": "20261205-91",
-    "sequence": 91,
+    "packId": "20261205-92",
+    "sequence": 92,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:26"
+    "updatedAt": "16:55"
   },
   "verified": true
 }
