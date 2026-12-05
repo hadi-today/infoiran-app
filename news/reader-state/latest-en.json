@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261205-06 seq=6 exp=1796530112",
+      "advancedStatus": "pack_id=20261205-07 seq=7 exp=1796530382",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:08",
+      "lastChecked": "04:13",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-05",
-    "expiresAt": "2026-12-06 04:08",
+    "expiresAt": "2026-12-06 04:13",
     "items": [
       {
         "channel": "Iran International",
@@ -847,14 +847,21 @@
         "text": "Yadollah Javani, the political deputy of the IRGC, said any renewed military action by the US against the Islamic Republic will face \"harder and more crushing\" responses. He added that the war developments have strengthened the capabilities of the Islamic Republic's armed forces, especially in the Strait of Hormuz region. Javani also said the US and its allies are seeking to increase pressure on Iran using economic tools, including naval, air, and land blockades.",
         "time": "04:07",
         "ts": 1796443666
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Reports indicate that a US F-16 fighter jet crashed during a patrol mission near the Strait of Hormuz. Donald Trump stated that the pilot was rescued and is in good physical condition. This incident occurred simultaneously with ongoing US military operations in the area.",
+        "time": "04:10",
+        "ts": 1796443815
       }
     ],
     "language": "en",
-    "packId": "20261205-06",
-    "sequence": 6,
+    "packId": "20261205-07",
+    "sequence": 7,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:08"
+    "updatedAt": "04:13"
   },
   "verified": true
 }
