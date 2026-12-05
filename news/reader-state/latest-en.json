@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261205-99 seq=99 exp=1796579564",
+      "advancedStatus": "pack_id=20261205-100 seq=100 exp=1796579842",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:52",
+      "lastChecked": "17:57",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-05",
-    "expiresAt": "2026-12-06 17:52",
+    "expiresAt": "2026-12-06 17:57",
     "items": [
       {
         "channel": "HRANA",
@@ -819,14 +819,21 @@
         "text": "Ali Azmaei, commander of the IRGC Navy, responded to Donald Trump's remarks about the Strait of Hormuz being open, saying if he is truthful, he should come and see if the strait is open or not. Azmaei also threatened that if the US fleet approaches, their ships will be sunk. He said the number of ships passing through the Strait of Hormuz has decreased from 130 daily to five or six.",
         "time": "17:47",
         "ts": 1796492857
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "There is suspicion from the Pentagon that an F-16 fighter jet was shot down by the IRGC. It has also been reported that Israel is on military alert. This was mentioned in the audio version of Titrawal with Niusha Saremi.",
+        "time": "17:53",
+        "ts": 1796493206
       }
     ],
     "language": "en",
-    "packId": "20261205-99",
-    "sequence": 99,
+    "packId": "20261205-100",
+    "sequence": 100,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:52"
+    "updatedAt": "17:57"
   },
   "verified": true
 }
