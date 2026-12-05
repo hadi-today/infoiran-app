@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261205-53 seq=53 exp=1796559425",
+      "advancedStatus": "pack_id=20261205-54 seq=54 exp=1796559707",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:17",
+      "lastChecked": "12:21",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-05",
-    "expiresAt": "2026-12-06 12:17",
+    "expiresAt": "2026-12-06 12:21",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Hossein Ahmadi, a detainee from the December 1404 protests and imprisoned in Dastgerd prison in Isfahan, was sentenced to death and five years in prison by the second branch of the Revolutionary Court of Isfahan. The verdict issued on 7 Azar includes charges of waging war through arson of public property and conspiracy against national security.",
-        "time": "12:17",
-        "ts": 1796386661
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mohammad Khakpour, former national team captain, reposted a poem titled \"Saving Iran\" by Mehzad Razi along with an image of Mount Damavand. The poem, published in Mehr 1405, speaks about saving Iran from the sorrow of captivity and the darkness of deceitful markets. It refers to hope for light and freedom.",
-        "time": "12:19",
-        "ts": 1796386798
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -812,14 +798,21 @@
         "text": "The 14th week of the English Premier League football competition will start today, Saturday, with seven matches. In the most important game, Chelsea will host Liverpool at Stamford Bridge stadium. Manchester United will also face Coventry City at Old Trafford.",
         "time": "12:15",
         "ts": 1796472943
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Mohammad Javad Hosseinabadi Farahani, head of the Nursing Scientific Committee, said the country faces a shortage of nearly 100,000 nurses, and uneven distribution of staff, migration, and poor working conditions are among the main challenges in this field. He also pointed to high work pressure and lack of proper valuation and insurance coverage for some specialized nursing services; problems that could affect the quality of healthcare services and patients' access to appropriate care.",
+        "time": "12:17",
+        "ts": 1796473054
       }
     ],
     "language": "en",
-    "packId": "20261205-53",
-    "sequence": 53,
+    "packId": "20261205-54",
+    "sequence": 54,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:17"
+    "updatedAt": "12:21"
   },
   "verified": true
 }
