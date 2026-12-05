@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261205-64 seq=64 exp=1796564091",
+      "advancedStatus": "pack_id=20261205-65 seq=65 exp=1796564110",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:34",
+      "lastChecked": "13:35",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-05",
-    "expiresAt": "2026-12-06 13:34",
+    "expiresAt": "2026-12-06 13:35",
     "items": [
       {
         "channel": "Iran International",
@@ -819,14 +819,21 @@
         "text": "A citizen reported in a video buying some potatoes, onions, and beans for 860,000 tomans and sarcastically said that if they protest, they will be considered a traitor and executed.",
         "time": "13:31",
         "ts": 1796477516
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Dozens of Manchester United fans protested outside the Carrington training camp on Saturday ahead of the team's match against Coventry City, expressing dissatisfaction with the owners and poor team results. About 80 protesters blocked the team's bus from leaving the camp. Mauricio Pochettino tried to speak with the protesters but was not allowed by police and eventually spoke with a representative behind the gates.",
+        "time": "13:34",
+        "ts": 1796477640
       }
     ],
     "language": "en",
-    "packId": "20261205-64",
-    "sequence": 64,
+    "packId": "20261205-65",
+    "sequence": 65,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:34"
+    "updatedAt": "13:35"
   },
   "verified": true
 }
