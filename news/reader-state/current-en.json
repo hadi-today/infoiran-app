@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261205-103 seq=103 exp=1796581146",
+      "advancedStatus": "pack_id=20261205-104 seq=104 exp=1796582170",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:19",
+      "lastChecked": "18:36",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-05",
-    "expiresAt": "2026-12-06 18:19",
+    "expiresAt": "2026-12-06 18:36",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A fisherman in Bandar Anzali said on Friday, 13 Azar, that parliamentary representatives and the governorate did not even send a helicopter to find the victims, and fishermen came to help. The cargo ship Morvarid sank on Wednesday, 11 Azar, due to a severe storm and technical failure.",
-        "time": "18:34",
-        "ts": 1796409250
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -833,14 +826,21 @@
         "text": "It was reported that a minibus carrying workers of Shahid Rajaee dock in Bandar Abbas collided with a trailer, resulting in one worker's death and four other workers injured.",
         "time": "18:16",
         "ts": 1796494576
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Simultaneous with the renewed increase in dairy prices and the price of each tray of eggs reaching about 700,000 tomans, point-to-point inflation in at least 12 provinces of Iran has exceeded 100 percent. The speed of price growth in one year has almost doubled, and the significant gap between food and non-food inflation indicates increased livelihood pressure and reduced household purchasing power.",
+        "time": "18:33",
+        "ts": 1796495589
       }
     ],
     "language": "en",
-    "packId": "20261205-103",
-    "sequence": 103,
+    "packId": "20261205-104",
+    "sequence": 104,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:19"
+    "updatedAt": "18:36"
   },
   "verified": true
 }
