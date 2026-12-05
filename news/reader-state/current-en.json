@@ -1,19 +1,19 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261204-136 seq=136 exp=1796514433",
+      "advancedStatus": "pack_id=20261205-01 seq=1 exp=1796516613",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:47",
+      "lastChecked": "00:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
     }
   ],
   "pack": {
-    "date": "2026-12-04",
-    "expiresAt": "2026-12-05 23:47",
+    "date": "2026-12-05",
+    "expiresAt": "2026-12-06 00:23",
     "items": [
       {
         "channel": "Iran International",
@@ -833,14 +833,21 @@
         "text": "President Trump said the American fighter pilot who was rescued after an F-16 crashed near the Strait of Hormuz is in very good physical condition. Trump confirmed the pilot's rescue and acknowledged that there are still uncertainties about the cause of the fighter jet crash.",
         "time": "23:44",
         "ts": 1796427898
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Donald Trump, the President of the United States, said in an interview with Fox News that he expects the war with the Islamic Republic to end before the end of his second presidential term and warned that if a stable agreement is not reached, the US will attack the Islamic Republic again. He referred to the destruction of the Islamic Republic's naval and air forces, saying all 159 naval vessels have been sunk and its missile and drone production capabilities have been severely damaged. Trump also said inflation in Iran has reached 301 percent and the Islamic Republic lacks the financial resources to pay the salaries of military forces.",
+        "time": "00:20",
+        "ts": 1796430001
       }
     ],
     "language": "en",
-    "packId": "20261204-136",
-    "sequence": 136,
+    "packId": "20261205-01",
+    "sequence": 1,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:47"
+    "updatedAt": "00:23"
   },
   "verified": true
 }
