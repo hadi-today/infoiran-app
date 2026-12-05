@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261205-08 seq=8 exp=1796530656",
+      "advancedStatus": "pack_id=20261205-09 seq=9 exp=1796530939",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:17",
+      "lastChecked": "04:22",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-05",
-    "expiresAt": "2026-12-06 04:17",
+    "expiresAt": "2026-12-06 04:22",
     "items": [
       {
         "channel": "Iran International",
@@ -840,14 +840,21 @@
         "text": "Reports indicate that a US F-16 fighter jet crashed during a patrol mission near the Strait of Hormuz. Donald Trump stated that the pilot was rescued and is in good physical condition. This incident occurred simultaneously with ongoing US military operations in the area.",
         "time": "04:10",
         "ts": 1796443815
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Donald Trump, the President of the United States, evaluated Washington's economic pressure campaign against Tehran as successful and said the naval blockade has brought Iran's economy to a disastrous state. He added that the Islamic Republic has lost the financial resources necessary to fund its military programs.",
+        "time": "04:19",
+        "ts": 1796444370
       }
     ],
     "language": "en",
-    "packId": "20261205-08",
-    "sequence": 8,
+    "packId": "20261205-09",
+    "sequence": 9,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:17"
+    "updatedAt": "04:22"
   },
   "verified": true
 }
