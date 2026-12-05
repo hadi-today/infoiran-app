@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261205-115 seq=115 exp=1796585878",
+      "advancedStatus": "pack_id=20261205-116 seq=116 exp=1796586403",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:37",
+      "lastChecked": "19:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-05",
-    "expiresAt": "2026-12-06 19:37",
+    "expiresAt": "2026-12-06 19:46",
     "items": [
       {
         "channel": "HRANA",
@@ -861,14 +861,21 @@
         "text": "An American F-16 fighter jet crashed near the Strait of Hormuz, and conflicting accounts about the cause of the crash have increased speculation about an escalation of military confrontation between Tehran and Washington. The Islamic Republic denies responsibility for shooting down the fighter jet. The Washington Post, citing American officials, reported that the Pentagon suspects Iranian forces' role in the crash of this fighter jet.",
         "time": "19:36",
         "ts": 1796499373
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A new artificial intelligence tool has successfully identified kidney cancer tumors at early stages. Researchers at the University of Cambridge reported that after training with 1,300 images, the model was tested on scans of nearly 4,000 asymptomatic individuals and was able to detect all 13 cancer cases without the need for contrast injection. According to the researchers, this method paves the way for inexpensive, fast, and early screening.",
+        "time": "19:42",
+        "ts": 1796499731
       }
     ],
     "language": "en",
-    "packId": "20261205-115",
-    "sequence": 115,
+    "packId": "20261205-116",
+    "sequence": 116,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:37"
+    "updatedAt": "19:46"
   },
   "verified": true
 }
