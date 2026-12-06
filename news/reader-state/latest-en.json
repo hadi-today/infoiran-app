@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261206-90 seq=90 exp=1796664170",
+      "advancedStatus": "pack_id=20261206-91 seq=91 exp=1796664416",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:22",
+      "lastChecked": "17:26",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-06",
-    "expiresAt": "2026-12-07 17:22",
+    "expiresAt": "2026-12-07 17:26",
     "items": [
       {
         "channel": "HRANA",
@@ -840,14 +840,21 @@
         "text": "On Sunday, 15 Azar, coinciding with the launch of the motorcycle license issuance plan for women, Ahmadreza Radan, the national police commander, stated that mandatory hijab is a condition for women motorcyclists. He also announced a 70cc engine capacity limit for motorcycles permitted for women.",
         "time": "17:20",
         "ts": 1796577602
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Masoud Pezeshkian, head of the Islamic Republic government, said that the participation of regional countries in the ECO summit in Tehran thwarted many of the US plans to create division and confrontation among regional countries. He added that expanding cooperation with neighbors can reduce the impact of sanctions and economic pressures and emphasized the need to strengthen internal cohesion. The government approved issuing a permit to negotiate a treaty with Russia to counter unilateral aggressive actions in the judicial field.",
+        "time": "17:24",
+        "ts": 1796577896
       }
     ],
     "language": "en",
-    "packId": "20261206-90",
-    "sequence": 90,
+    "packId": "20261206-91",
+    "sequence": 91,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:22"
+    "updatedAt": "17:26"
   },
   "verified": true
 }
