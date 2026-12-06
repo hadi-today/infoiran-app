@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261206-01 seq=1 exp=1796603124",
+      "advancedStatus": "pack_id=20261206-02 seq=2 exp=1796603389",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:25",
+      "lastChecked": "00:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-06",
-    "expiresAt": "2026-12-07 00:25",
+    "expiresAt": "2026-12-07 00:29",
     "items": [
       {
         "channel": "Iran International",
@@ -847,14 +847,21 @@
         "text": "Morad Vaisi, a senior analyst at Iran International, said that commanders of the IRGC talk about breaking the siege and sinking US ships, but the Islamic Republic does not have the operational capability for such actions. He added that there is no powerful navy or air force available and ground forces cannot break the naval blockade. He also said that US ships are stationed outside the Strait of Hormuz and their mission is to prevent oil exports and blockade Iranian ports.",
         "time": "00:24",
         "ts": 1796516682
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Lian Pollak-David, foreign policy advisor to Gadi Eisenkot, said the main goal is to prevent Iran from obtaining a nuclear bomb and that weakening and isolating Iran should continue but not solely through military means. He added that Israel should expand the Abraham Accords with the cooperation of the US and its allies and increase diplomatic pressure on the Islamic Republic. Eisenkot has also pledged that Hamas will no longer control the Gaza Strip within 18 months and has not ruled out the possibility of a large-scale military operation in Gaza.",
+        "time": "00:26",
+        "ts": 1796516798
       }
     ],
     "language": "en",
-    "packId": "20261206-01",
-    "sequence": 1,
+    "packId": "20261206-02",
+    "sequence": 2,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:25"
+    "updatedAt": "00:29"
   },
   "verified": true
 }
