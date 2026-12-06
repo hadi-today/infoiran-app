@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261206-108 seq=108 exp=1796673886",
+      "advancedStatus": "pack_id=20261206-110 seq=110 exp=1796674121",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:04",
+      "lastChecked": "20:08",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-06",
-    "expiresAt": "2026-12-07 20:04",
+    "expiresAt": "2026-12-07 20:08",
     "items": [
       {
         "channel": "Iran International",
@@ -805,14 +805,28 @@
         "text": "The US Central Command (CENTCOM) announced that US forces disabled an Angolan-flagged commercial tanker in the Sea of Oman for attempting to breach Iran's naval blockade. CENTCOM stated the tanker \"Fugas\" ignored US forces' orders multiple times after leaving an Iranian port and tried to escape. It also announced that the naval blockade of Iran in 2026 has so far prevented exports of over $35 billion of Iranian crude oil.",
         "time": "20:01",
         "ts": 1796587311
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Videos received by Iran International show that a group of Iranians residing in the UK protested against the Islamic Republic on Sunday, 15 Azar, in the cities of Glasgow, Scotland, and Sheffield and Birmingham in England.",
+        "time": "20:02",
+        "ts": 1796587371
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Dalgha Khatinoglu, an energy expert, pointed to the worsening gas and electricity shortages in Iran and said the industrial sector, including steel, faces serious energy supply limitations. She emphasized that even with a several-fold increase in electricity and gas production, compensating for the energy deficit in industries is not possible in the short term.",
+        "time": "20:06",
+        "ts": 1796587589
       }
     ],
     "language": "en",
-    "packId": "20261206-108",
-    "sequence": 108,
+    "packId": "20261206-110",
+    "sequence": 110,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:04"
+    "updatedAt": "20:08"
   },
   "verified": true
 }
