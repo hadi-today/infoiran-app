@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261206-72 seq=72 exp=1796655640",
+      "advancedStatus": "pack_id=20261206-73 seq=73 exp=1796655893",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:00",
+      "lastChecked": "15:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-06",
-    "expiresAt": "2026-12-07 15:00",
+    "expiresAt": "2026-12-07 15:04",
     "items": [
       {
         "channel": "Vahid Online",
@@ -784,14 +784,21 @@
         "text": "An urban bus on Sunday, 15 Azar, in the Cigli district of Izmir, Turkey, after veering off the road, collided with several parked cars, a wall, and some trees, then fell down a slope. Two people were injured in this incident.",
         "time": "14:59",
         "ts": 1796569149
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International showing tap water in Nurabad Delfan that foams after being cut off for one hour.",
+        "time": "15:03",
+        "ts": 1796569388
       }
     ],
     "language": "en",
-    "packId": "20261206-72",
-    "sequence": 72,
+    "packId": "20261206-73",
+    "sequence": 73,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:00"
+    "updatedAt": "15:04"
   },
   "verified": true
 }
