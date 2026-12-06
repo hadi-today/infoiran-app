@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261206-09 seq=9 exp=1796620859",
+      "advancedStatus": "pack_id=20261206-10 seq=10 exp=1796621596",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "05:20",
+      "lastChecked": "05:33",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-06",
-    "expiresAt": "2026-12-07 05:20",
+    "expiresAt": "2026-12-07 05:33",
     "items": [
       {
         "channel": "Iran International",
@@ -798,14 +798,21 @@
         "text": "Fars news agency reported that a demolition member of the Fifth Naval Region of the IRGC, who suffered severe burns last week while clearing unexploded munitions from the recent war, died last night due to the severity of his injuries. The agency did not provide details about the location of the injury or the death of this IRGC member.",
         "time": "05:17",
         "ts": 1796534266
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Tasnim News Agency reported that the storage room of the Minister of Sports and Youth's office in the ministry building on Seoul Street caught fire, and firefighters controlled the fire after arriving at the scene. The fire had spread to the passage of electrical wires and computer cables. The electricity in the Ministry of Sports building was cut off, and employees were asked to leave the building.",
+        "time": "05:30",
+        "ts": 1796535023
       }
     ],
     "language": "en",
-    "packId": "20261206-09",
-    "sequence": 9,
+    "packId": "20261206-10",
+    "sequence": 10,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "05:20"
+    "updatedAt": "05:33"
   },
   "verified": true
 }
