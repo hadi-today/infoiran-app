@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-05 seq=5 exp=1796700289",
+      "advancedStatus": "pack_id=20261207-06 seq=6 exp=1796703415",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "03:24",
+      "lastChecked": "04:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 03:24",
+    "expiresAt": "2026-12-08 04:16",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Reza Arab, a political analyst, said that the support of senior Israeli military and security officials for a joint attack with the US on the Islamic Republic does not seem to have much impact on Donald Trump's decision, but a possible suicidal action by the Islamic Republic could drastically change decisions. He added that focusing on internal political issues and Israeli elections had delayed the discussion of resuming war, but with the progress of the political process, the issue of military action has been raised again.",
-        "time": "04:13",
-        "ts": 1796530433
-      },
       {
         "channel": "Vahid Online",
         "language": "en",
@@ -784,14 +777,21 @@
         "text": "Mostafa Taheri, a member of the Iranian parliament, said that before the war, Iran's industries faced electricity shortages in summer and gas shortages in winter, but after the war they struggle with both problems simultaneously. He warned that the energy shortage could seriously harm production and exports and called for consumption restrictions on electricity and gas to be applied first in the household sector and then in the industrial sector if the shortage continues.",
         "time": "02:32",
         "ts": 1796610723
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Bloomberg reported, citing informed sources, that the US has rejected Japan's request to increase production of Patriot missiles and, after consuming hundreds of interceptors in the war with the Islamic Republic, has prioritized increasing domestic production and replenishing its reserves. Washington and Tokyo have not reached an agreement after several rounds of negotiations. Volodymyr Zelensky said that deliveries of Patriot missiles have stopped in recent weeks.",
+        "time": "04:15",
+        "ts": 1796616948
       }
     ],
     "language": "en",
-    "packId": "20261207-05",
-    "sequence": 5,
+    "packId": "20261207-06",
+    "sequence": 6,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "03:24"
+    "updatedAt": "04:16"
   },
   "verified": true
 }
