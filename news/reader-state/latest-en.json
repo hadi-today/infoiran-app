@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-122 seq=122 exp=1796753786",
+      "advancedStatus": "pack_id=20261207-124 seq=124 exp=1796754241",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:16",
+      "lastChecked": "18:24",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 18:16",
+    "expiresAt": "2026-12-08 18:24",
     "items": [
       {
         "channel": "HRANA",
@@ -903,14 +903,28 @@
         "text": "Military service in Iran, despite a uniform legal obligation, reproduces social inequalities. Some soldiers serve in urban bases and administrative posts, while others are sent to dangerous and remote areas. Studies indicate that besides official criteria, social class and family networks influence the assignment of service location and risk level.",
         "time": "18:13",
         "ts": 1796667203
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Manshe Amir, a Middle East expert, said Gadi Eisenkot is not against war but emphasizes the simultaneous use of military and diplomatic tools. He added that if Eisenkot forms a government, it will probably take several weeks for him to prepare for war by assessing Israel's military capabilities and consulting with Arab countries and the US.",
+        "time": "18:15",
+        "ts": 1796667300
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A 30-year-old woman named Shirin Panju was killed by her romantic partner in Amol County. The accused is currently in custody.",
+        "time": "18:20",
+        "ts": 1796667655
       }
     ],
     "language": "en",
-    "packId": "20261207-122",
-    "sequence": 122,
+    "packId": "20261207-124",
+    "sequence": 124,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:16"
+    "updatedAt": "18:24"
   },
   "verified": true
 }
