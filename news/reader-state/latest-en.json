@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-84 seq=84 exp=1796739608",
+      "advancedStatus": "pack_id=20261207-85 seq=85 exp=1796739853",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:20",
+      "lastChecked": "14:24",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 14:20",
+    "expiresAt": "2026-12-08 14:24",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "According to information received by Iran International, Rasoul Akbari, a labor activist and former political prisoner, was arrested on Sunday, 15 Azar, in front of his home by a group of armed plainclothes forces. No information has been released about the detaining authority, place of detention, or reasons for his arrest. Akbari is 39 years old and the cousin of Amirhossein Safari Goldasteh, a victim of the Iranian National Revolution.",
-        "time": "14:20",
-        "ts": 1796566840
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The English Premier League published a 958-page independent commission ruling document regarding Manchester City's financial violations. The club is accused of making sham contracts to conceal confidential financing worth over £830 million across 9 seasons. Manchester City responded by stating the ruling contains clear legal and factual errors and that part of the funding came from the Abu Dhabi government.",
-        "time": "14:21",
-        "ts": 1796566862
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -868,14 +854,21 @@
         "text": "The Royal Navy of the United Kingdom announced that it intends to launch a jet-powered combat drone from one of its aircraft carriers in 2027. The purpose of this test is to explore the possibility of using combat drones alongside F-35B fighters and helicopters. This test is scheduled to take place in late 2027 in British waters.",
         "time": "14:17",
         "ts": 1796653029
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "On Tuesday, 10 Azar, the home of Pouyan Shalavar, a film editor and vice chairman of the board of the Iranian Short Film Association, was searched by security forces and some of his personal belongings were confiscated. A case has been filed against him at the Culture and Media Prosecutor's Office. He has also been banned from leaving the country.",
+        "time": "14:21",
+        "ts": 1796653311
       }
     ],
     "language": "en",
-    "packId": "20261207-84",
-    "sequence": 84,
+    "packId": "20261207-85",
+    "sequence": 85,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:20"
+    "updatedAt": "14:24"
   },
   "verified": true
 }
