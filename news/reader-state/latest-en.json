@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-72 seq=72 exp=1796735114",
+      "advancedStatus": "pack_id=20261207-73 seq=73 exp=1796735374",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:05",
+      "lastChecked": "13:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 13:05",
+    "expiresAt": "2026-12-08 13:09",
     "items": [
       {
         "channel": "Iran International",
@@ -812,14 +812,21 @@
         "text": "Today, continuing the gatherings of telecommunications retirees; some of these retirees in the cities of Tehran and Ilam also held a protest gathering demanding attention to their demands.",
         "time": "13:01",
         "ts": 1796648497
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "In Sanandaj, following a confrontation between police officers and a mixed-gender party, several young girls and boys were arrested. During a subsequent clash between officers and the family members of one detainee, a citizen was injured and after being transferred to the hospital, was declared brain dead. Five people were arrested in connection with the incident.",
+        "time": "13:05",
+        "ts": 1796648747
       }
     ],
     "language": "en",
-    "packId": "20261207-72",
-    "sequence": 72,
+    "packId": "20261207-73",
+    "sequence": 73,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:05"
+    "updatedAt": "13:09"
   },
   "verified": true
 }
