@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-35 seq=35 exp=1796718689",
+      "advancedStatus": "pack_id=20261207-37 seq=37 exp=1796719895",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:31",
+      "lastChecked": "08:51",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 08:31",
+    "expiresAt": "2026-12-08 08:51",
     "items": [
       {
         "channel": "Iran International",
@@ -826,14 +826,28 @@
         "text": "Gadi Eisenkot announced after weeks of consultations the formation of a coalition consisting of centrist, right-wing, and left-wing parties and officially informed the President of Israel about this matter.",
         "time": "08:30",
         "ts": 1796632227
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The public relations officer of Isfahan Emergency announced that yesterday, female emergency operational forces clashed with a family member of an injured woman while attending to her on Kaveh Street in the city. According to the initial report, the individual, who was the patient's child, engaged in verbal conflict with the female emergency experts after causing tension. Subsequently, a male expert was also assaulted while intervening to prevent escalation, and his glasses were broken.",
+        "time": "08:35",
+        "ts": 1796632511
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A meeting focused on the human rights situation in Iran was held concurrently with the Oslo Peace Week. The meeting covered executions, torture, and legal strategies to hold perpetrators of human rights violations accountable and achieve justice for victims.",
+        "time": "08:49",
+        "ts": 1796633390
       }
     ],
     "language": "en",
-    "packId": "20261207-35",
-    "sequence": 35,
+    "packId": "20261207-37",
+    "sequence": 37,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:31"
+    "updatedAt": "08:51"
   },
   "verified": true
 }
