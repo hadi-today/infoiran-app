@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-146 seq=146 exp=1796763052",
+      "advancedStatus": "pack_id=20261207-147 seq=147 exp=1796763897",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:50",
+      "lastChecked": "21:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 20:50",
+    "expiresAt": "2026-12-08 21:04",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video to Iran International, referring to rising prices and saying: \"With this situation, if we protest, they say we are connected to Israel.\"",
-        "time": "21:01",
-        "ts": 1796590908
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -931,14 +924,21 @@
         "text": "Several student organizations and a group of university students in Iran issued a statement on December 7, Student Day, calling for organizing protests to overthrow the Islamic Republic and form a broad political alternative based on the ideals of the Women, Life, Freedom revolution. The signatories of this statement, referring to the spread of popular and labor protests in Iran, emphasized that the issue of society is not reforming the policies of the Islamic Republic, or changing officials or demanding accountability from them, but the overthrow of the entire regime.",
         "time": "20:48",
         "ts": 1796676487
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Sam Altman, CEO of OpenAI, said humans are not yet creative and ambitious enough in using the capacities of artificial intelligence. These remarks come as the expansion of AI use has intensified concerns about the loss of job opportunities.",
+        "time": "21:01",
+        "ts": 1796677274
       }
     ],
     "language": "en",
-    "packId": "20261207-146",
-    "sequence": 146,
+    "packId": "20261207-147",
+    "sequence": 147,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:50"
+    "updatedAt": "21:04"
   },
   "verified": true
 }
