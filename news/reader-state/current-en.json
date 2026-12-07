@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-06 seq=6 exp=1796703415",
+      "advancedStatus": "pack_id=20261207-07 seq=7 exp=1796704106",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:16",
+      "lastChecked": "04:28",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 04:16",
+    "expiresAt": "2026-12-08 04:28",
     "items": [
-      {
-        "channel": "Vahid Online",
-        "language": "en",
-        "text": "John Ratcliffe, director of the CIA, said Donald Trump no longer needs a deal with Iran and added that there are commanders in the IRGC with whom deals can be made. He also emphasized that Iran will have no oil revenue by the end of December and that its economic collapse is only a matter of time. Ratcliffe said Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until next spring and described the war situation as a strategic stalemate.",
-        "time": "04:20",
-        "ts": 1796530855
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Ardeshir Zarehzadeh, a lawyer and human rights activist, said that after the December protests, the Islamic Republic has increased the use of jamming devices in Iranian prisons. He added that prisons have become centers of political struggle against the regime, and the dissemination of news about repression from prisons imposes costs on the Islamic Republic. He also said the regime is trying to block all ways of transmitting news from prisons and uses devices that endanger the health of political prisoners to prevent information leaks.",
-        "time": "04:27",
-        "ts": 1796531260
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -784,14 +770,21 @@
         "text": "Bloomberg reported, citing informed sources, that the US has rejected Japan's request to increase production of Patriot missiles and, after consuming hundreds of interceptors in the war with the Islamic Republic, has prioritized increasing domestic production and replenishing its reserves. Washington and Tokyo have not reached an agreement after several rounds of negotiations. Volodymyr Zelensky said that deliveries of Patriot missiles have stopped in recent weeks.",
         "time": "04:15",
         "ts": 1796616948
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Reuters reported that the US National Security Agency is considering restrictions that could require researchers to obtain security clearance and submit research results. Google, OpenAI, and Anthropic have also halted some sensitive research at the agency's request.",
+        "time": "04:27",
+        "ts": 1796617656
       }
     ],
     "language": "en",
-    "packId": "20261207-06",
-    "sequence": 6,
+    "packId": "20261207-07",
+    "sequence": 7,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:16"
+    "updatedAt": "04:28"
   },
   "verified": true
 }
