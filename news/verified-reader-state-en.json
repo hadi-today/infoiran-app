@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-102 seq=102 exp=1796747212",
+      "advancedStatus": "pack_id=20261207-103 seq=103 exp=1796747229",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:26",
+      "lastChecked": "16:27",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 16:26",
+    "expiresAt": "2026-12-08 16:27",
     "items": [
       {
         "channel": "Iran International",
@@ -868,14 +868,21 @@
         "text": "Supporters of Muqtada al-Sadr, a powerful Shia cleric, took to the streets in support of the Iraqi Prime Minister's actions to disarm militias affiliated with the Islamic Republic and close the Iraq-Iran borders. At the same time, the Iraqi government discovered several smuggled Iranian oil pipelines worth hundreds of millions of dollars.",
         "time": "16:25",
         "ts": 1796660711
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A ranger was injured in a clash with poachers in Dorud County. A ranger in the Oshtorankuh protected area of Dorud County was injured following a clash with four illegal hunters and shooting by one of them. One of the suspects has been arrested in this regard.",
+        "time": "16:25",
+        "ts": 1796660740
       }
     ],
     "language": "en",
-    "packId": "20261207-102",
-    "sequence": 102,
+    "packId": "20261207-103",
+    "sequence": 103,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:26"
+    "updatedAt": "16:27"
   },
   "verified": true
 }
