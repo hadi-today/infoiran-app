@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-132 seq=132 exp=1796756757",
+      "advancedStatus": "pack_id=20261207-133 seq=133 exp=1796757407",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:05",
+      "lastChecked": "19:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 19:05",
+    "expiresAt": "2026-12-08 19:16",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Haider Al-Aboudi, spokesperson for the Iraqi government, reported on Sunday, December 6, the identification of oil smuggling routes on Iraq's borders with Iran, Turkey, and Syria, stating that combating oil smuggling requires securing the borders. He added that any oil exports outside the framework of the Iraqi Oil Marketing Company (SOMO) are considered smuggling. Al-Aboudi also said that officials in the Kurdistan Region have exploited oil wells belonging to the North Oil Company, with the value of this exploitation reaching $122 billion.",
-        "time": "19:13",
-        "ts": 1796584436
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -945,14 +938,21 @@
         "text": "Sam Altman, CEO of OpenAI, depicted a future where many of today's diseases may become a memory. Altman said future generations will look back in disbelief at a time when people died from cancer or were sick for a few days due to influenza.",
         "time": "18:53",
         "ts": 1796669615
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A citizen was arrested in Qazvin province for attempting to blow up a gas pipeline. A video of his forced confession was released, but the conditions under which it was recorded are unclear.",
+        "time": "19:15",
+        "ts": 1796670949
       }
     ],
     "language": "en",
-    "packId": "20261207-132",
-    "sequence": 132,
+    "packId": "20261207-133",
+    "sequence": 133,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:05"
+    "updatedAt": "19:16"
   },
   "verified": true
 }
