@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-103 seq=103 exp=1796747229",
+      "advancedStatus": "pack_id=20261207-104 seq=104 exp=1796747686",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:27",
+      "lastChecked": "16:34",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 16:27",
+    "expiresAt": "2026-12-08 16:34",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Ghassan Hasbani, former deputy prime minister and Lebanese parliament member, accused Hezbollah of a coup against the government and threatening internal peace, calling for stronger government and security measures to secure Beirut. He said Hezbollah's current actions are not ordinary protests, but supporters attack the army and security forces. Hasbani added Hezbollah has had freedom to import weapons and operate outside the law for 40 years.",
-        "time": "16:27",
-        "ts": 1796574469
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The CIA chief praised Trump's strategic patience and said that in three weeks, Iran's oil revenue will reach zero for the first time in 47 years. Meanwhile, Israel's Channel 12 reported that the Israeli army chief of staff has changed his position and now supports a joint attack on Iran.",
-        "time": "16:29",
-        "ts": 1796574557
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -875,14 +861,21 @@
         "text": "A ranger was injured in a clash with poachers in Dorud County. A ranger in the Oshtorankuh protected area of Dorud County was injured following a clash with four illegal hunters and shooting by one of them. One of the suspects has been arrested in this regard.",
         "time": "16:25",
         "ts": 1796660740
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Yashar party reacted to Yisrael Katz's statements by announcing that Gadi Eisenkot supports a joint military attack by the US and Israel on the Islamic Republic. Katz said Eisenkot's public and private positions on an attack on Iran differ.",
+        "time": "16:31",
+        "ts": 1796661096
       }
     ],
     "language": "en",
-    "packId": "20261207-103",
-    "sequence": 103,
+    "packId": "20261207-104",
+    "sequence": 104,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:27"
+    "updatedAt": "16:34"
   },
   "verified": true
 }
