@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-75 seq=75 exp=1796736323",
+      "advancedStatus": "pack_id=20261207-76 seq=76 exp=1796736776",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:25",
+      "lastChecked": "13:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 13:25",
+    "expiresAt": "2026-12-08 13:32",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Ali Shirazi, a member of the Iran International editorial team, says that regarding the contradictory statements of Islamic Republic officials about the number of deaths in the Dey protests, three officials have provided different statistics, and these contradictions indicate data fabrication by the Islamic Republic.",
-        "time": "13:27",
-        "ts": 1796563637
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -833,14 +826,21 @@
         "text": "Mai Sato, the UN special rapporteur on human rights in Iran, called on the Islamic Republic authorities to stop the executions of six political prisoners. She added that none of the death sentences in the Islamic Republic comply with human rights standards.",
         "time": "13:24",
         "ts": 1796649863
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Six months after his arrest, Parsa Najafi, a Bahá'í citizen residing in Isfahan, remains in limbo in Dastgerd prison and is deprived of visits and phone contact with his family. According to HRANA news agency, his relatives are unaware of the status of his case and officials have not provided clear answers. This situation has increased the family's concern.",
+        "time": "13:30",
+        "ts": 1796650256
       }
     ],
     "language": "en",
-    "packId": "20261207-75",
-    "sequence": 75,
+    "packId": "20261207-76",
+    "sequence": 76,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:25"
+    "updatedAt": "13:32"
   },
   "verified": true
 }
