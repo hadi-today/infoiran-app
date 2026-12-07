@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-104 seq=104 exp=1796747686",
+      "advancedStatus": "pack_id=20261207-105 seq=105 exp=1796747922",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:34",
+      "lastChecked": "16:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 16:34",
+    "expiresAt": "2026-12-08 16:38",
     "items": [
       {
         "channel": "HRANA",
@@ -868,14 +868,21 @@
         "text": "The Yashar party reacted to Yisrael Katz's statements by announcing that Gadi Eisenkot supports a joint military attack by the US and Israel on the Islamic Republic. Katz said Eisenkot's public and private positions on an attack on Iran differ.",
         "time": "16:31",
         "ts": 1796661096
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Coordination Council of Iranian Cultural Teachers' Unions reported the arrest of Aziz Ghasemzadeh, a teacher and cultural union activist in Gilan, by intelligence agency officers on the afternoon of Monday, 16 Azar. The officers entered his home without legal permission and arrested Ghasemzadeh in the presence of his family. The council condemned the arrest and the manner of entry by security agents and demanded the immediate release of him and other political and ideological prisoners.",
+        "time": "16:35",
+        "ts": 1796661306
       }
     ],
     "language": "en",
-    "packId": "20261207-104",
-    "sequence": 104,
+    "packId": "20261207-105",
+    "sequence": 105,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:34"
+    "updatedAt": "16:38"
   },
   "verified": true
 }
