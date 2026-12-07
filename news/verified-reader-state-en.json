@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-07 seq=7 exp=1796704106",
+      "advancedStatus": "pack_id=20261207-08 seq=8 exp=1796704357",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:28",
+      "lastChecked": "04:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 04:28",
+    "expiresAt": "2026-12-08 04:32",
     "items": [
       {
         "channel": "Iran International",
@@ -777,14 +777,21 @@
         "text": "Reuters reported that the US National Security Agency is considering restrictions that could require researchers to obtain security clearance and submit research results. Google, OpenAI, and Anthropic have also halted some sensitive research at the agency's request.",
         "time": "04:27",
         "ts": 1796617656
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Shahram Khaledi said the Islamic Republic feels relieved about the possible end of Netanyahu's premiership and the rise of Eisenkot. He added that unlike Netanyahu, Eisenkot does not believe in all-out war and may pursue covert operations against the Islamic Republic's infrastructure without taking responsibility.",
+        "time": "04:28",
+        "ts": 1796617735
       }
     ],
     "language": "en",
-    "packId": "20261207-07",
-    "sequence": 7,
+    "packId": "20261207-08",
+    "sequence": 8,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:28"
+    "updatedAt": "04:32"
   },
   "verified": true
 }
