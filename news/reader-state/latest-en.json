@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-01 seq=1 exp=1796688096",
+      "advancedStatus": "pack_id=20261207-02 seq=2 exp=1796690741",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:01",
+      "lastChecked": "00:45",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 00:01",
+    "expiresAt": "2026-12-08 00:45",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Morad Vaisi, a senior analyst at Iran International, said that commanders of the IRGC talk about breaking the siege and sinking US ships, but the Islamic Republic does not have the operational capability for such actions. He added that there is no powerful navy or air force available and ground forces cannot break the naval blockade. He also said that US ships are stationed outside the Strait of Hormuz and their mission is to prevent oil exports and blockade Iranian ports.",
-        "time": "00:24",
-        "ts": 1796516682
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Lian Pollak-David, foreign policy advisor to Gadi Eisenkot, said the main goal is to prevent Iran from obtaining a nuclear bomb and that weakening and isolating Iran should continue but not solely through military means. He added that Israel should expand the Abraham Accords with the cooperation of the US and its allies and increase diplomatic pressure on the Islamic Republic. Eisenkot has also pledged that Hamas will no longer control the Gaza Strip within 18 months and has not ruled out the possibility of a large-scale military operation in Gaza.",
-        "time": "00:26",
-        "ts": 1796516798
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -784,14 +770,21 @@
         "text": "Mahmoud Nabavian, a member of the National Security Commission of the Parliament, said he has no information about the Islamic Republic having an atomic bomb and apparently it does not. He said that the US strategy involves severe attacks on infrastructure and that the Islamic Republic has warned them. Nabavian also stated that the armed forces of the Islamic Republic are at 100% readiness.",
         "time": "23:58",
         "ts": 1796601486
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Lebanese army has removed the earthworks and obstacles set up by Hezbollah supporters to block the road to Beirut International Airport. Nawaf Salam, the Prime Minister of Lebanon, emphasized the government's determination to extend its sovereignty following the continued blocking of main roads in Beirut by Hezbollah supporters. The protests by Hezbollah supporters began on December 1 after the Lebanese government referred the case of 13 suspects accused of smuggling explosives for the group to the Lebanese Judicial Council.",
+        "time": "00:43",
+        "ts": 1796604193
       }
     ],
     "language": "en",
-    "packId": "20261207-01",
-    "sequence": 1,
+    "packId": "20261207-02",
+    "sequence": 2,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:01"
+    "updatedAt": "00:45"
   },
   "verified": true
 }
