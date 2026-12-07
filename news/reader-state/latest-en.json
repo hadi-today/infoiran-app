@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-111 seq=111 exp=1796750901",
+      "advancedStatus": "pack_id=20261207-112 seq=112 exp=1796751127",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:28",
+      "lastChecked": "17:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 17:28",
+    "expiresAt": "2026-12-08 17:32",
     "items": [
       {
         "channel": "Iran International",
@@ -875,14 +875,21 @@
         "text": "Three political defendants named Mohammadreza Habibian, Reza Badavi, and Hossein Shaban have been sentenced to death by the Revolutionary Court. These individuals were arrested on charges of membership in one of the opposition groups. This news was reported by the HRANA news agency.",
         "time": "17:22",
         "ts": 1796664145
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Masoud Pezeshkian, the head of the Islamic Republic government, said that the people are right and if the government is at fault, it must correct its mistakes because it has failed to provide for people's lives. He added that they were neither seeking position nor rank and said they might be martyred. Pezeshkian also said that personal issues must be set aside to preserve unity and cohesion, and if there is a need to fight, then they should fight.",
+        "time": "17:30",
+        "ts": 1796664606
       }
     ],
     "language": "en",
-    "packId": "20261207-111",
-    "sequence": 111,
+    "packId": "20261207-112",
+    "sequence": 112,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:28"
+    "updatedAt": "17:32"
   },
   "verified": true
 }
