@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-95 seq=95 exp=1796743994",
+      "advancedStatus": "pack_id=20261207-96 seq=96 exp=1796744226",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:33",
+      "lastChecked": "15:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 15:33",
+    "expiresAt": "2026-12-08 15:37",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -752,13 +752,19 @@
         "text": "اقتصاد و بازار: اعتراض دانشجویان به وضعیت وخیم اقتصادی ایران گزارش شده است. همچنین هشدار کاهش فشار گاز خانگی داده شده است.",
         "time": "15:30",
         "ts": 1796657443
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "یک دانش‌آموز با ارسال ویدیویی به ایران‌اینترنشنال در دوشنبه ۱۶ آذر، بخار خاموش مدرسه‌ای را در استان گیلان نشان می‌دهد و می‌گوید گاز قطع شده است و برق هم به زودی قطع خواهد شد.",
+        "time": "15:33",
+        "ts": 1796657638
       }
     ],
-    "packId": "20261207-95",
-    "sequence": 95,
+    "packId": "20261207-96",
+    "sequence": 96,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "15:33"
+    "updatedAt": "15:37"
   },
   "verified": true
 }
