@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-106 seq=106 exp=1796748164",
+      "advancedStatus": "pack_id=20261207-107 seq=107 exp=1796748420",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:42",
+      "lastChecked": "16:47",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 16:42",
+    "expiresAt": "2026-12-08 16:47",
     "items": [
       {
         "channel": "HRANA",
@@ -868,14 +868,21 @@
         "text": "The Coordination Council of Iranian Cultural Teachers' Unions reported the arrest of Aziz Ghasemzadeh, a teacher and cultural union activist in Gilan, by intelligence agency officers on the afternoon of Monday, 16 Azar. The officers entered his home without legal permission and arrested Ghasemzadeh in the presence of his family. The council condemned the arrest and the manner of entry by security agents and demanded the immediate release of him and other political and ideological prisoners.",
         "time": "16:35",
         "ts": 1796661306
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Aziz Ghasemzadeh, a cultural activists' union member from Gilan province, was arrested by intelligence agents in Kalachay and transferred to an unknown location. During the arrest, his family home was searched and personal and electronic belongings were confiscated. The agents carried out the arrest without a judicial warrant and with sudden illegal entry.",
+        "time": "16:38",
+        "ts": 1796661493
       }
     ],
     "language": "en",
-    "packId": "20261207-106",
-    "sequence": 106,
+    "packId": "20261207-107",
+    "sequence": 107,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:42"
+    "updatedAt": "16:47"
   },
   "verified": true
 }
