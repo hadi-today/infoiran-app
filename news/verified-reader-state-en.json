@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-86 seq=86 exp=1796740088",
+      "advancedStatus": "pack_id=20261207-87 seq=87 exp=1796740336",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:28",
+      "lastChecked": "14:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 14:28",
+    "expiresAt": "2026-12-08 14:32",
     "items": [
       {
         "channel": "HRANA",
@@ -868,14 +868,21 @@
         "text": "Nechirvan Barzani, President of the Kurdistan Region of Iraq, is visiting Paris to meet with Emmanuel Macron, President of France, and Gérard Larcher, President of the French Senate. Barzani is scheduled to receive the Legion of Honor, the highest national honor of France, during this trip. This news was reported by Iran International.",
         "time": "14:26",
         "ts": 1796653604
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Videos received by Iran International show that a group of Iranians residing in the US gathered on Sunday, 15 Azar, in Austin, Texas, in memory of the immortal figures of the national revolution.",
+        "time": "14:30",
+        "ts": 1796653856
       }
     ],
     "language": "en",
-    "packId": "20261207-86",
-    "sequence": 86,
+    "packId": "20261207-87",
+    "sequence": 87,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:28"
+    "updatedAt": "14:32"
   },
   "verified": true
 }
