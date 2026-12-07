@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-13 seq=13 exp=1796705997",
+      "advancedStatus": "pack_id=20261207-14 seq=14 exp=1796706013",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:59",
+      "lastChecked": "05:00",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 04:59",
+    "expiresAt": "2026-12-08 05:00",
     "items": [
       {
         "channel": "Iran International",
@@ -805,14 +805,21 @@
         "text": "Mehdi Sarami-Far, a science and technology journalist, mentioned the US National Security Agency's concern about advances in artificial intelligence in cryptography and said that the development of quantum computers could threaten the security of current cryptographic methods. He added that the necessity of developing post-quantum cryptography standards and restrictions on AI research could affect the technology competition between the US and China.",
         "time": "04:55",
         "ts": 1796619359
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Asia Times reported that the technological competition between the US and China and North Korea's nuclear development indicate the start of a second Cold War in Asia.",
+        "time": "04:59",
+        "ts": 1796619562
       }
     ],
     "language": "en",
-    "packId": "20261207-13",
-    "sequence": 13,
+    "packId": "20261207-14",
+    "sequence": 14,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:59"
+    "updatedAt": "05:00"
   },
   "verified": true
 }
