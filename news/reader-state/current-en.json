@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261207-110 seq=110 exp=1796750407",
+      "advancedStatus": "pack_id=20261207-111 seq=111 exp=1796750901",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:20",
+      "lastChecked": "17:28",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-07",
-    "expiresAt": "2026-12-08 17:20",
+    "expiresAt": "2026-12-08 17:28",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Masoud Pezeshkian, head of the Islamic Republic government, said that the participation of regional countries in the ECO summit in Tehran thwarted many of the US plans to create division and confrontation among regional countries. He added that expanding cooperation with neighbors can reduce the impact of sanctions and economic pressures and emphasized the need to strengthen internal cohesion. The government approved issuing a permit to negotiate a treaty with Russia to counter unilateral aggressive actions in the judicial field.",
-        "time": "17:24",
-        "ts": 1796577896
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -875,14 +868,21 @@
         "text": "Hossein Taeb, head of the Basij Organization, said at the Rahian-e Noor meeting on December 7 that the Strait of Hormuz will remain closed until Iran's rights are granted. He added that killing scientists and attacking nuclear sites have not destroyed the Islamic Republic's nuclear knowledge. Taeb also said the opposing side seeks to have the Islamic Republic give up nuclear technology within an agreement framework, but popular resistance demands preserving the country's independence.",
         "time": "17:16",
         "ts": 1796663782
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Three political defendants named Mohammadreza Habibian, Reza Badavi, and Hossein Shaban have been sentenced to death by the Revolutionary Court. These individuals were arrested on charges of membership in one of the opposition groups. This news was reported by the HRANA news agency.",
+        "time": "17:22",
+        "ts": 1796664145
       }
     ],
     "language": "en",
-    "packId": "20261207-110",
-    "sequence": 110,
+    "packId": "20261207-111",
+    "sequence": 111,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:20"
+    "updatedAt": "17:28"
   },
   "verified": true
 }
