@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-45 seq=45 exp=1796811358",
+      "advancedStatus": "pack_id=20261208-46 seq=46 exp=1796811815",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:15",
+      "lastChecked": "10:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 10:15",
+    "expiresAt": "2026-12-09 10:23",
     "items": [
       {
         "channel": "Iran International",
@@ -917,14 +917,21 @@
         "text": "Seyed Habib Mousavi, head of the Zanjan province traffic police, stated that the number of fatalities in urban traffic accidents in the province has increased by 40 percent this year compared to last year. He said that over 70 percent of these deaths are related to the city of Zanjan, with the cities of Abhar, Mahneshan, and Tarom following.",
         "time": "09:59",
         "ts": 1796723944
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The execution sentence of a prisoner previously convicted of murder was carried out on 4 Azar in Vakilabad Prison in Mashhad. The number of executions in this prison reached two on 20 Aban and seven on 5 Aban. Additionally, a defendant in Tehran was sentenced to death for murder by the Criminal Court One of the province.",
+        "time": "10:21",
+        "ts": 1796725279
       }
     ],
     "language": "en",
-    "packId": "20261208-45",
-    "sequence": 45,
+    "packId": "20261208-46",
+    "sequence": 46,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:15"
+    "updatedAt": "10:23"
   },
   "verified": true
 }
