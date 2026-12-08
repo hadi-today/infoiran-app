@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-142 seq=142 exp=1796857801",
+      "advancedStatus": "pack_id=20261208-143 seq=143 exp=1796858478",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:10",
+      "lastChecked": "23:21",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 23:10",
+    "expiresAt": "2026-12-09 23:21",
     "items": [
       {
         "channel": "Iran International",
@@ -861,14 +861,21 @@
         "text": "The UN High Commissioner for Human Rights stated that the Islamic Republic has severely increased the suppression of citizens across Iran after the December uprising. Volker Türk expressed serious concern about the death sentences for more than 200 people, including several children, on vague security charges. He said that over the past year, people have continued to face severe human rights violations, economic pressure, and the risk of renewed war.",
         "time": "23:08",
         "ts": 1796771327
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "BBC reported that Dana White, CEO of UFC and a longtime friend of Donald Trump, apologized in a phone call to former US President Barack Obama for the misogynistic and vulgar remarks made by UFC fighter Josh Hawkey about Michelle Obama. Hawkey refused to apologize, and White had previously called his remarks \"disgusting\" and \"inappropriate.\" White said on a podcast that Obama mildly reprimanded him but was dignified and kind.",
+        "time": "23:19",
+        "ts": 1796771989
       }
     ],
     "language": "en",
-    "packId": "20261208-142",
-    "sequence": 142,
+    "packId": "20261208-143",
+    "sequence": 143,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:10"
+    "updatedAt": "23:21"
   },
   "verified": true
 }
