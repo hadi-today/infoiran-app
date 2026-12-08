@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-97 seq=97 exp=1796833593",
+      "advancedStatus": "pack_id=20261208-98 seq=98 exp=1796833820",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:26",
+      "lastChecked": "16:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 16:26",
+    "expiresAt": "2026-12-09 16:30",
     "items": [
       {
         "channel": "HRANA",
@@ -910,14 +910,21 @@
         "text": "A report states that Hatef Keshavarz, a teachers' union activist and teacher residing in Nurabad Mamasani, was arrested on 16 Aban by forces from the IRGC Intelligence Organization. It is reported that he remains in indefinite detention in Nurabad Mamasani prison.",
         "time": "16:23",
         "ts": 1796747021
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A senior advisor to the Syrian Foreign Ministry said the country is not willing to repay even one dollar of its 30 billion dollar debt to Iran because it was spent on killing the Syrian people. It was also reported that with the release of new documents, the involvement of the Quds Force and Qassem Soleimani in the production of chemical weapons in Syria has been seen.",
+        "time": "16:28",
+        "ts": 1796747283
       }
     ],
     "language": "en",
-    "packId": "20261208-97",
-    "sequence": 97,
+    "packId": "20261208-98",
+    "sequence": 98,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:26"
+    "updatedAt": "16:30"
   },
   "verified": true
 }
