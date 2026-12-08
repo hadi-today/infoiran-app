@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-63 seq=63 exp=1796821919",
+      "advancedStatus": "pack_id=20261208-64 seq=64 exp=1796822377",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:11",
+      "lastChecked": "13:19",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 13:11",
+    "expiresAt": "2026-12-09 13:19",
     "items": [
       {
         "channel": "Iran International",
@@ -882,14 +882,21 @@
         "text": "According to information received by Iran International, on the eve of the first anniversary of the killing of protesters on 18 and 19 Dey, the security institutions of the Islamic Republic have intensified pressure on the families of the missing persons.",
         "time": "13:10",
         "ts": 1796735450
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohammad Eslami, head of the Atomic Energy Organization, said the issue of nuclear ambiguity is not fabricated and has a specific resolution. He added that the reason for not building a nuclear bomb is unwillingness, not inability. Eslami also said Ali Khamenei previously stated that the reason for not moving towards building nuclear weapons is Islamic principles.",
+        "time": "13:15",
+        "ts": 1796735754
       }
     ],
     "language": "en",
-    "packId": "20261208-63",
-    "sequence": 63,
+    "packId": "20261208-64",
+    "sequence": 64,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:11"
+    "updatedAt": "13:19"
   },
   "verified": true
 }
