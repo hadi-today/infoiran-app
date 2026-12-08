@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-59 seq=59 exp=1796818652",
+      "advancedStatus": "pack_id=20261208-60 seq=60 exp=1796818882",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:17",
+      "lastChecked": "12:21",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 12:17",
+    "expiresAt": "2026-12-09 12:21",
     "items": [
       {
         "channel": "Iran International",
@@ -917,14 +917,21 @@
         "text": "The German federal government announced that since the ban on the activities of the Hamburg Islamic Center in July 2024, it has spent about 590,000 euros on the maintenance and protection of the center's properties, including the Blue Mosque.",
         "time": "12:14",
         "ts": 1796732064
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Michael Jordan has established a special fund with a $20 million donation to provide financial and medical support for former NBA and ABA players. The fund aims to strengthen support for retired players facing financial crises or medical issues. Jordan said he feels responsible to ensure former players have access to the resources they need.",
+        "time": "12:17",
+        "ts": 1796732274
       }
     ],
     "language": "en",
-    "packId": "20261208-59",
-    "sequence": 59,
+    "packId": "20261208-60",
+    "sequence": 60,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:17"
+    "updatedAt": "12:21"
   },
   "verified": true
 }
