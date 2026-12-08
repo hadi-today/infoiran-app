@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-106 seq=106 exp=1796836907",
+      "advancedStatus": "pack_id=20261208-107 seq=107 exp=1796837349",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:21",
+      "lastChecked": "17:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 17:21",
+    "expiresAt": "2026-12-09 17:29",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Three political defendants named Mohammadreza Habibian, Reza Badavi, and Hossein Shaban have been sentenced to death by the Revolutionary Court. These individuals were arrested on charges of membership in one of the opposition groups. This news was reported by the HRANA news agency.",
-        "time": "17:22",
-        "ts": 1796664145
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -917,14 +910,21 @@
         "text": "In two incidents in Khuzestan province and Tehran city, a lineman from the Abadan and Khorramshahr electricity distribution company died due to electrocution, and three firefighters were injured while extinguishing a fire at a shoe workshop in Tehran.",
         "time": "17:19",
         "ts": 1796750365
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A number of daily wage workers of Iranshahr Municipality reported that their wages have not been paid since Khordad and that they lack social security insurance. They demanded attention to their situation.",
+        "time": "17:26",
+        "ts": 1796750793
       }
     ],
     "language": "en",
-    "packId": "20261208-106",
-    "sequence": 106,
+    "packId": "20261208-107",
+    "sequence": 107,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:21"
+    "updatedAt": "17:29"
   },
   "verified": true
 }
