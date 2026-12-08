@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-02 seq=2 exp=1796774821",
+      "advancedStatus": "pack_id=20261208-03 seq=3 exp=1796775647",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:07",
+      "lastChecked": "00:20",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 00:07",
+    "expiresAt": "2026-12-09 00:20",
     "items": [
       {
         "channel": "Iran International",
@@ -966,14 +966,21 @@
         "text": "The film \"Oppenheimer\" directed by Christopher Nolan leads the 84th Golden Globe Awards nominations with 9 nominations. The films \"The Invitation\" and \"La Bola Negra\" each received 7 nominations. In the television category, the series \"Beef\" leads with 5 nominations.",
         "time": "00:04",
         "ts": 1796688270
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Chuck Schumer, the Democratic leader in the US Senate, announced that ending the war with Iran will be a priority for the Democrats in the first 100 days after the new majority takes office. He also emphasized the need to stop funding the war with Iran and to reduce gasoline prices. Democrats will take control of the Senate with 56 seats starting January 2027.",
+        "time": "00:18",
+        "ts": 1796689136
       }
     ],
     "language": "en",
-    "packId": "20261208-02",
-    "sequence": 2,
+    "packId": "20261208-03",
+    "sequence": 3,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:07"
+    "updatedAt": "00:20"
   },
   "verified": true
 }
