@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-37 seq=37 exp=1796808031",
+      "advancedStatus": "pack_id=20261208-38 seq=38 exp=1796808468",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:20",
+      "lastChecked": "09:27",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 09:20",
+    "expiresAt": "2026-12-09 09:27",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Saudi Civil Defense announced that a drone hit the Al Faisaliah Tower on the evening of Sunday, December 6, causing limited damage. No one was injured in the incident. The Yemeni Houthis claimed responsibility for the attack.",
-        "time": "09:26",
-        "ts": 1796635602
-      },
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Mobin Hosseini, a Baháʼí citizen residing in Sari, was released on Saturday, 14 Azar 1405, by posting a bail of two billion tomans from the IRGC intelligence detention center in that city. He was held in solitary confinement during his detention. This was reported by the HRANA news agency.",
-        "time": "09:27",
-        "ts": 1796635635
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -938,14 +924,21 @@
         "text": "The UK representative at the UN Security Council stated that the International Atomic Energy Agency has not had continuous access to monitor Iran's enriched uranium stockpiles for over 18 months. The UK called on the Islamic Republic to provide the necessary information to the agency and allow inspections of nuclear facilities.",
         "time": "09:15",
         "ts": 1796721351
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Volodymyr Zelensky, President of Ukraine, announced that Britain is sending long-range Storm Shadow cruise missiles to Ukraine and the Netherlands has allocated 350 million euros to purchase interceptor missiles.",
+        "time": "09:26",
+        "ts": 1796722018
       }
     ],
     "language": "en",
-    "packId": "20261208-37",
-    "sequence": 37,
+    "packId": "20261208-38",
+    "sequence": 38,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:20"
+    "updatedAt": "09:27"
   },
   "verified": true
 }
