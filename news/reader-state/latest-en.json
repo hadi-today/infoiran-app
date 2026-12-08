@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-85 seq=85 exp=1796829357",
+      "advancedStatus": "pack_id=20261208-86 seq=86 exp=1796829599",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:15",
+      "lastChecked": "15:19",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 15:15",
+    "expiresAt": "2026-12-09 15:19",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The UN Security Council will review the nuclear file of the Islamic Republic and the status of international sanctions against Iran again on Monday, 16 Azar, amid growing concerns about Tehran's nuclear activities and regional security.",
-        "time": "15:16",
-        "ts": 1796656602
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Telegram channel of United Students reported that students of the Polytechnic University gathered in protest against the presence of Fatemeh Mohajerani, the spokesperson of the Islamic Republic government, at the university on Student Day. The students also commemorated Zahra Mahmoudpour, a master's student in electrical engineering at the university, who was killed on 18 Dey in Najafabad, Isfahan province.",
-        "time": "15:17",
-        "ts": 1796656671
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -903,14 +889,21 @@
         "text": "The Pentagon has prepared a draft to stop military aid to Ukraine and begin withdrawing U.S. troops from Europe if congressional budget negotiations fail; an action that could weaken NATO's deterrence capability.",
         "time": "15:11",
         "ts": 1796742712
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The director of inspection and supervision of Khorasan Razavi guilds reported the closure of a men's barbershop in Mashhad due to reasons including providing services to female customers.",
+        "time": "15:13",
+        "ts": 1796742810
       }
     ],
     "language": "en",
-    "packId": "20261208-85",
-    "sequence": 85,
+    "packId": "20261208-86",
+    "sequence": 86,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:15"
+    "updatedAt": "15:19"
   },
   "verified": true
 }
