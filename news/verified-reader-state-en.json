@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-62 seq=62 exp=1796821468",
+      "advancedStatus": "pack_id=20261208-63 seq=63 exp=1796821919",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:04",
+      "lastChecked": "13:11",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 13:04",
+    "expiresAt": "2026-12-09 13:11",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "In Sanandaj, following a confrontation between police officers and a mixed-gender party, several young girls and boys were arrested. During a subsequent clash between officers and the family members of one detainee, a citizen was injured and after being transferred to the hospital, was declared brain dead. Five people were arrested in connection with the incident.",
-        "time": "13:05",
-        "ts": 1796648747
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mohammad Jabbari, the head of the Kurdistan Province Judiciary, announced that a young man who was severely injured during transfer to a detention center at a police station in Sanandaj has suffered brain death. Five individuals present at the scene of the clash have been arrested by judicial order, and the case has been assigned to a special investigator. Ahura Mahmoudi, a 27-year-old, died on the evening of Sunday, 15 Azar due to severe injuries and brain death.",
-        "time": "13:07",
-        "ts": 1796648876
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -889,14 +875,21 @@
         "text": "Robinho, former Real Madrid and Brazil national team forward sentenced to 9 years in prison, was approved by the court for sentence reduction and transfer to a semi-open prison system. The 42-year-old player's lawyer said the court agreed to change his sentence status considering good behavior and his educational and work activities in prison. The exact start time of this new status is not yet determined.",
         "time": "13:01",
         "ts": 1796734895
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "According to information received by Iran International, on the eve of the first anniversary of the killing of protesters on 18 and 19 Dey, the security institutions of the Islamic Republic have intensified pressure on the families of the missing persons.",
+        "time": "13:10",
+        "ts": 1796735450
       }
     ],
     "language": "en",
-    "packId": "20261208-62",
-    "sequence": 62,
+    "packId": "20261208-63",
+    "sequence": 63,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:04"
+    "updatedAt": "13:11"
   },
   "verified": true
 }
