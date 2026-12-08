@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-122 seq=122 exp=1796843256",
+      "advancedStatus": "pack_id=20261208-124 seq=124 exp=1796844166",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:07",
+      "lastChecked": "19:22",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 19:07",
+    "expiresAt": "2026-12-09 19:22",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "A citizen was arrested in Qazvin province for attempting to blow up a gas pipeline. A video of his forced confession was released, but the conditions under which it was recorded are unclear.",
-        "time": "19:15",
-        "ts": 1796670949
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Advisor to Ahmad al-Sharaa, head of the Syrian government, said the Islamic Republic supported groups affiliated with Bashar al-Assad and should reclaim its debts from them. The Syrian finance minister had earlier stated that the government does not recognize debts left by Bashar al-Assad's regime to the Islamic Republic and Russia. The Islamic Republic's foreign ministry also said that changes in governments do not eliminate countries' debts.",
-        "time": "19:21",
-        "ts": 1796671312
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -896,14 +882,21 @@
         "text": "A group of Iranians residing in the UK gathered on Tuesday, 17 Azar, in front of the UK Prime Minister's office in London and protested against executions and repression in Iran, demanding to bring the voice of the Iranian people to the world.",
         "time": "19:02",
         "ts": 1796756545
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "It has been reported that children facing poverty, family instability, or war may be more vulnerable to recruitment and exploitation. Armed groups may recruit children and adolescents by promising income or a sense of belonging and use them in propaganda or military activities. The government is obligated to take action to prevent the recruitment and use of children in armed conflicts and to provide access to education, psychological support, and necessary services for children exiting this situation.",
+        "time": "19:15",
+        "ts": 1796757315
       }
     ],
     "language": "en",
-    "packId": "20261208-122",
-    "sequence": 122,
+    "packId": "20261208-124",
+    "sequence": 124,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:07"
+    "updatedAt": "19:22"
   },
   "verified": true
 }
