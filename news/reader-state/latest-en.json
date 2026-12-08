@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-68 seq=68 exp=1796823116",
+      "advancedStatus": "pack_id=20261208-69 seq=69 exp=1796823138",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:31",
+      "lastChecked": "13:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 13:31",
+    "expiresAt": "2026-12-09 13:32",
     "items": [
       {
         "channel": "Iran International",
@@ -903,14 +903,21 @@
         "text": "Fatemeh Mohajerani, spokesperson for Masoud Pezeshkian's government, announced on Tuesday, December 8, that by decision of the cabinet, all schools and government offices in Iran will be closed on Wednesday, December 9. Mohajerani stated that the reason for this decision is the spread of influenza and fuel saving. Many schools in various provinces of Iran had been closed since last week due to the spread of influenza.",
         "time": "13:27",
         "ts": 1796736426
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International saying they live near Park Shahr in Tehran and the water outage has disrupted their lives. They said it is impossible to feed and wash the baby, and the dishes have piled up.",
+        "time": "13:31",
+        "ts": 1796736666
       }
     ],
     "language": "en",
-    "packId": "20261208-68",
-    "sequence": 68,
+    "packId": "20261208-69",
+    "sequence": 69,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:31"
+    "updatedAt": "13:32"
   },
   "verified": true
 }
