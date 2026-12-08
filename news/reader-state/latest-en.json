@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-102 seq=102 exp=1796834584",
+      "advancedStatus": "pack_id=20261208-104 seq=104 exp=1796836407",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:43",
+      "lastChecked": "17:13",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 16:43",
+    "expiresAt": "2026-12-09 17:13",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Masoud Pezeshkian, head of the Islamic Republic government, said at a Student Day ceremony that Iran will not bow and at most will be killed. He referred to the importance of relations with neighboring countries and said that without these relations, they could not import goods. Pezeshkian also said that the US and Israel have fallen into the trap of the Iran war and do not know how to get out of it.",
-        "time": "17:04",
-        "ts": 1796663073
-      },
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Two municipal workers in Zanjan died today after being hit by a car while working, and two other workers were injured. Yesterday in Tehran, two workers were trapped under soil after a well wall collapsed and were rescued by firefighters.",
-        "time": "17:08",
-        "ts": 1796663327
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -910,14 +896,28 @@
         "text": "Reuters reported exclusively that five Chinese experts traveled to Iran in January 2026, about one month before the start of the Esfand war, to install advanced equipment at a factory of an aerospace company linked to the Islamic Republic's military industries. According to informed sources, the purpose of this cooperation was to restore production capacity damaged in the 12-day war. China's Foreign Ministry responded to the report by stating it has no knowledge of the matter.",
         "time": "16:38",
         "ts": 1796747936
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Lionel Messi said four months after his father's death that he has not been able to overcome his grief and that the second half of the year was very difficult for him. He admitted that frequent trips to Argentina to be with his father also affected him physically. Messi, who has a contract with Inter Miami until 2028, declined to answer about the possibility of extending his contract and emphasized his need for rest and evaluating his future.",
+        "time": "16:52",
+        "ts": 1796748723
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A prisoner sentenced to death in Golestan province was spared from execution due to the forgiveness of the victim's family.",
+        "time": "17:10",
+        "ts": 1796749838
       }
     ],
     "language": "en",
-    "packId": "20261208-102",
-    "sequence": 102,
+    "packId": "20261208-104",
+    "sequence": 104,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:43"
+    "updatedAt": "17:13"
   },
   "verified": true
 }
