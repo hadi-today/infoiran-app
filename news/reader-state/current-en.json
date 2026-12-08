@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261208-120 seq=120 exp=1796842966",
+      "advancedStatus": "pack_id=20261208-122 seq=122 exp=1796843256",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:02",
+      "lastChecked": "19:07",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-08",
-    "expiresAt": "2026-12-09 19:02",
+    "expiresAt": "2026-12-09 19:07",
     "items": [
       {
         "channel": "HRANA",
@@ -882,14 +882,28 @@
         "text": "Children face insecurity and disruption in education during war, with school closures interrupting their daily contact with teachers and classmates. Insecurity and disruption of life routines can lead to anxiety, sleep disorders, and reduced concentration. The government is obliged to ensure the continuity of education and access to psychological and social support for children without discrimination during wartime.",
         "time": "18:55",
         "ts": 1796756119
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Roy Kais, an Israeli journalist, reported that financial aid from the Islamic Republic to Hezbollah in Lebanon is less than the amount expected by the group. The shortage of financial resources has led to increased debts, reduced welfare benefits, and slowed military projects for Hezbollah. Despite repeated requests for more financial aid from Tehran, Hezbollah continues to face a shortage of funds.",
+        "time": "18:59",
+        "ts": 1796756394
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A group of Iranians residing in the UK gathered on Tuesday, 17 Azar, in front of the UK Prime Minister's office in London and protested against executions and repression in Iran, demanding to bring the voice of the Iranian people to the world.",
+        "time": "19:02",
+        "ts": 1796756545
       }
     ],
     "language": "en",
-    "packId": "20261208-120",
-    "sequence": 120,
+    "packId": "20261208-122",
+    "sequence": 122,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:02"
+    "updatedAt": "19:07"
   },
   "verified": true
 }
