@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-04 seq=4 exp=1796866164",
+      "advancedStatus": "pack_id=20261209-05 seq=5 exp=1796866402",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:29",
+      "lastChecked": "01:33",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 01:29",
+    "expiresAt": "2026-12-10 01:33",
     "items": [
       {
         "channel": "Iran International",
@@ -854,14 +854,21 @@
         "text": "Reuters reported that five Chinese specialists have traveled to Iran to install and commission advanced equipment at the aerospace company factory producing and designing aircraft engines. The equipment is intended for manufacturing precise metal parts and small jet engines, and the project aims to compensate for some of the production capacity damaged in Israeli and US attacks in Khordad 1404.",
         "time": "00:52",
         "ts": 1796777528
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Scott Bassett, the US Treasury Secretary, wrote on X that with new sanctions, Iran's options are running out. He said the US will continue identifying government networks in the \"economic expulsion\" operation to ensure Tehran cannot sell oil.",
+        "time": "01:29",
+        "ts": 1796779748
       }
     ],
     "language": "en",
-    "packId": "20261209-04",
-    "sequence": 4,
+    "packId": "20261209-05",
+    "sequence": 5,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "01:29"
+    "updatedAt": "01:33"
   },
   "verified": true
 }
