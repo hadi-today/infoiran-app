@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-95 seq=95 exp=1796915551",
+      "advancedStatus": "pack_id=20261209-96 seq=96 exp=1796915837",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:12",
+      "lastChecked": "15:17",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 15:12",
+    "expiresAt": "2026-12-10 15:17",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "The director of inspection and supervision of Khorasan Razavi guilds reported the closure of a men's barbershop in Mashhad due to reasons including providing services to female customers.",
-        "time": "15:13",
-        "ts": 1796742810
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Jake Clayton, the US Director of National Intelligence, said that countries around the world treat Iran like a bankrupt country and refuse to grant credit and supply goods to it. He added that Iran can no longer continue the cycle of financing terrorism, extortion, and oil revenues. Clayton emphasized that they will not allow any country within the global economy to finance terrorism and extortion.",
-        "time": "15:16",
-        "ts": 1796742968
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -917,14 +903,21 @@
         "text": "Monitoring of online activities, phone inspections, and use of personal information for arresting citizens in Iran have limited the right to privacy and freedom of expression. Fear of government surveillance leads citizens to self-censorship, and its psychological effects continue even after release from detention. Amir, a citizen journalist, says censorship has become permanent self-censorship.",
         "time": "15:05",
         "ts": 1796828744
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Yemeni army announced in a statement that within the framework of the \"Dawn of Yemen\" operation, 675 attacks were carried out against Houthi positions in recent hours. According to the Yemeni army, during clashes on various fronts in the Taiz axis, 25 Houthi members were killed and 38 were wounded. The Yemeni army also reported the destruction or damage of 54 combat vehicles and the downing of 10 Houthi drones on various fronts.",
+        "time": "15:11",
+        "ts": 1796829119
       }
     ],
     "language": "en",
-    "packId": "20261209-95",
-    "sequence": 95,
+    "packId": "20261209-96",
+    "sequence": 96,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:12"
+    "updatedAt": "15:17"
   },
   "verified": true
 }
