@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-145 seq=145 exp=1796934935",
+      "advancedStatus": "pack_id=20261209-146 seq=146 exp=1796935451",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:35",
+      "lastChecked": "20:44",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 20:35",
+    "expiresAt": "2026-12-10 20:44",
     "items": [
       {
         "channel": "Iran International",
@@ -896,14 +896,21 @@
         "text": "A citizen sent a video to Iran International showing contaminated tap water in the city of Ahvaz and sarcastically said: \"They take money from us for water and deliver chocolate milk.\"",
         "time": "20:33",
         "ts": 1796848424
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mehr news agency reported that the commander of the Basij Resistance District of Sepah Sib and Soran in Sistan and Baluchestan province died after an accident during a mission and enduring its consequences for several days. This member of the Revolutionary Guards was injured in an accident during the mission and died after several days. Iranian media did not provide details about the type of mission or the accident.",
+        "time": "20:41",
+        "ts": 1796848914
       }
     ],
     "language": "en",
-    "packId": "20261209-145",
-    "sequence": 145,
+    "packId": "20261209-146",
+    "sequence": 146,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:35"
+    "updatedAt": "20:44"
   },
   "verified": true
 }
