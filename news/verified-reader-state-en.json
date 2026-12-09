@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-32 seq=32 exp=1796889685",
+      "advancedStatus": "pack_id=20261209-33 seq=33 exp=1796890163",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:01",
+      "lastChecked": "08:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 08:01",
+    "expiresAt": "2026-12-10 08:09",
     "items": [
       {
         "channel": "HRANA",
@@ -889,14 +889,21 @@
         "text": "The Central Bank announced that the production and distribution of gold plaques shaped like coins and called \"coins\" is illegal, and the minting of Bahar Azadi gold coins is exclusively controlled by this bank. According to the gold coin minting law, the production and distribution of gold artifacts and plaques with names such as \"Parsian Coin,\" \"Pasargad,\" and \"Achaemenid,\" which are similar in shape, weight, and 900 purity to Bahar Azadi coins, is prohibited. These plaques are not considered official coins of the country and have no affiliation with Parsian and Pasargad banks.",
         "time": "07:59",
         "ts": 1796803157
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohammad Kaab Amir, deputy head of the Energy Commission of the Islamic Consultative Assembly, considered gas shortage as one of the major challenges in the country during winter. He said a daily deficit of 130 million cubic meters of gas will remain. Kaab Amir added that with the reconstruction of facilities damaged in the war, 100 million cubic meters of gas production capacity has returned to the network.",
+        "time": "08:06",
+        "ts": 1796803588
       }
     ],
     "language": "en",
-    "packId": "20261209-32",
-    "sequence": 32,
+    "packId": "20261209-33",
+    "sequence": 33,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:01"
+    "updatedAt": "08:09"
   },
   "verified": true
 }
