@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-06 seq=6 exp=1796866848",
+      "advancedStatus": "pack_id=20261209-07 seq=7 exp=1796873565",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:40",
+      "lastChecked": "03:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 01:40",
+    "expiresAt": "2026-12-10 03:32",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "In the latest case of cyber intrusion into US government institutions, the US State Department took its global payment system offline after hackers infiltrated it. The intrusion reportedly occurred about two weeks ago, and the system called 'SHIFTS' remained inactive until Monday. During this time, the State Department has been working to fix vulnerabilities and find alternative ways to pay American staff abroad.",
-        "time": "02:28",
-        "ts": 1796696896
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -854,14 +847,21 @@
         "text": "Scott Bassett, the US Treasury Secretary, wrote on X that with new sanctions, Iran's options are running out. He said the US will continue identifying government networks in the \"economic expulsion\" operation to ensure Tehran cannot sell oil.",
         "time": "01:29",
         "ts": 1796779748
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Barry Rosen, a former American hostage diplomat in Iran, wrote that the Islamic Republic's repression does not end with the killing of protesters and follows their families to morgues, cemeteries, and places where they should be able to mourn. He added that Mai Sato, the UN special rapporteur, and the UN fact-finding mission, along with Amnesty International and Human Rights Watch, have documented how Islamic Republic officials refuse to deliver the bodies of the killed, demand money from grieving families, decide on burial methods, and pressure relatives to sign false statements about how their loved ones died. Rosen said these actions are not new and similar violations of families' rights were documented after the 2019 protests and the \"Woman, Life, Freedom\" uprising in 2022.",
+        "time": "03:30",
+        "ts": 1796787038
       }
     ],
     "language": "en",
-    "packId": "20261209-06",
-    "sequence": 6,
+    "packId": "20261209-07",
+    "sequence": 7,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "01:40"
+    "updatedAt": "03:32"
   },
   "verified": true
 }
