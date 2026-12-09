@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-11 seq=11 exp=1796878887",
+      "advancedStatus": "pack_id=20261209-12 seq=12 exp=1796879351",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "05:01",
+      "lastChecked": "05:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 05:01",
+    "expiresAt": "2026-12-10 05:09",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The ongoing war in Iran and the Strait of Hormuz crisis have brought new developments to Asia's energy and shipping markets. Qatar's liquefied natural gas exports to Asia have decreased by more than 90%. Regional countries are seeking to reduce their dependence on Middle Eastern energy.",
-        "time": "05:04",
-        "ts": 1796706284
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The UN Security Council meeting on the Islamic Republic's nuclear program has started, and the US, UK, France, and the European Union accused Tehran of violating nuclear commitments and called for continued monitoring and enforcement of sanctions.",
-        "time": "05:05",
-        "ts": 1796706314
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -847,14 +833,21 @@
         "text": "The Iran Human Rights Center reported the worsening health and medical conditions in Ward 3 of Qezel Hesar Prison in Karaj. According to this report, about 800 prisoners in this ward are facing outbreaks of scabies and influenza and a shortage of medical facilities.",
         "time": "04:59",
         "ts": 1796792396
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Two Australian senators at the inauguration ceremony of the 'Friends of Iranian Liberal Party of New South Wales' committee in the state parliament emphasized support for the struggles of the Iranian people, international pressure on the Islamic Republic, and engagement with Prince Reza Pahlavi.",
+        "time": "05:05",
+        "ts": 1796792759
       }
     ],
     "language": "en",
-    "packId": "20261209-11",
-    "sequence": 11,
+    "packId": "20261209-12",
+    "sequence": 12,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "05:01"
+    "updatedAt": "05:09"
   },
   "verified": true
 }
