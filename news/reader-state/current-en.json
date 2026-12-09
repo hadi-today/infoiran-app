@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-52 seq=52 exp=1796898419",
+      "advancedStatus": "pack_id=20261209-53 seq=53 exp=1796898440",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:26",
+      "lastChecked": "10:27",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 10:26",
+    "expiresAt": "2026-12-10 10:27",
     "items": [
       {
         "channel": "Iran International",
@@ -910,14 +910,21 @@
         "text": "Reuters, citing the International Air Transport Association, reported that airlines worldwide have flown over 73 million extra kilometers this year to avoid restricted Middle Eastern airspace. These changes occurred following intensified military conflicts related to the Iran war.",
         "time": "10:22",
         "ts": 1796811776
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Abbas Araghchi, the Foreign Minister of the Islamic Republic, met with Fuad Hussein, his Iraqi counterpart, during a trip to Iraq. In a joint press conference, he emphasized regional security continuity and said that the state of neither war nor peace benefits any country and must end.",
+        "time": "10:24",
+        "ts": 1796811866
       }
     ],
     "language": "en",
-    "packId": "20261209-52",
-    "sequence": 52,
+    "packId": "20261209-53",
+    "sequence": 53,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:26"
+    "updatedAt": "10:27"
   },
   "verified": true
 }
