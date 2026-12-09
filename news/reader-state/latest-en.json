@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-02 seq=2 exp=1796863767",
+      "advancedStatus": "pack_id=20261209-03 seq=3 exp=1796864005",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:49",
+      "lastChecked": "00:53",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 00:49",
+    "expiresAt": "2026-12-10 00:53",
     "items": [
       {
         "channel": "Iran International",
@@ -861,14 +861,21 @@
         "text": "Fatemeh Mohajerani, government spokesperson, announced a nationwide closure in Iran on Wednesday, 18 Azar due to the flu outbreak and the necessity of managing fuel consumption. Simultaneously, Bloomberg reported that the Islamic Republic declared a public shutdown due to the worsening energy crisis and severe fuel shortage.",
         "time": "00:46",
         "ts": 1796777167
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Reuters reported that five Chinese specialists have traveled to Iran to install and commission advanced equipment at the aerospace company factory producing and designing aircraft engines. The equipment is intended for manufacturing precise metal parts and small jet engines, and the project aims to compensate for some of the production capacity damaged in Israeli and US attacks in Khordad 1404.",
+        "time": "00:52",
+        "ts": 1796777528
       }
     ],
     "language": "en",
-    "packId": "20261209-02",
-    "sequence": 2,
+    "packId": "20261209-03",
+    "sequence": 3,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:49"
+    "updatedAt": "00:53"
   },
   "verified": true
 }
