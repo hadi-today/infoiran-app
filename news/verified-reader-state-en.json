@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-106 seq=106 exp=1796920402",
+      "advancedStatus": "pack_id=20261209-107 seq=107 exp=1796920656",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:33",
+      "lastChecked": "16:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 16:33",
+    "expiresAt": "2026-12-10 16:37",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A teacher, sending a video to Iran International, says about the poor condition of online teaching: \"We have no electricity, water, or gas, and the internet is weak, so students cannot send voice messages.\"",
-        "time": "16:34",
-        "ts": 1796747683
-      },
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "A conscript soldier had finished his military service and went to the front line to get the final signatures. On the way back, a mortar hit the truck carrying him and several other soldiers, killing them all instantly. His death deeply affected his family, friends, and the surrounding community.",
-        "time": "16:34",
-        "ts": 1796747686
-      },
       {
         "channel": "Vahid Online",
         "language": "en",
@@ -882,14 +868,21 @@
         "text": "Zahra Behrouz Azar, deputy to Masoud Pezeshkian in women's and family affairs, announced that about 200,000 malnourished children have been identified in Iran and are supported through the Child Food Basket plan. She added that data review showed growth trends of some children were disrupted, and specialized groups were sent to various cities and villages in Iran to assess the children's conditions.",
         "time": "16:29",
         "ts": 1796833771
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International showing six trees about 100 years old cut near the gas station alley on the route from Zamanabad to Ashrafabad. He said the trees were uprooted under the pretext of pruning to use their wood, and soil was poured over them to prevent detection.",
+        "time": "16:32",
+        "ts": 1796833972
       }
     ],
     "language": "en",
-    "packId": "20261209-106",
-    "sequence": 106,
+    "packId": "20261209-107",
+    "sequence": 107,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:33"
+    "updatedAt": "16:37"
   },
   "verified": true
 }
