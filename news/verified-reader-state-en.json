@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-25 seq=25 exp=1796887057",
+      "advancedStatus": "pack_id=20261209-26 seq=26 exp=1796887318",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:17",
+      "lastChecked": "07:21",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 07:17",
+    "expiresAt": "2026-12-10 07:21",
     "items": [
       {
         "channel": "Iran International",
@@ -861,14 +861,21 @@
         "text": "The Taliban Ministry of Defense announced that in response to a Pakistani airstrike on Nimroz province in Afghanistan, it targeted a Pakistan Army intelligence center in the Nushki area of Balochistan province. The Taliban acknowledged that 24 Pakistani military and intelligence officers were killed and injured in this attack. Pakistan has not yet confirmed or denied the attack.",
         "time": "07:15",
         "ts": 1796800521
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Reports from Iran describe economic and living difficulties including high medical expenses, reduced salaries and benefits in companies, air pollution, and power outages in various cities. People report hardships in daily life, power cuts affecting patients, and job-related problems. These reports are from Wednesday, 18 Azar.",
+        "time": "07:19",
+        "ts": 1796800772
       }
     ],
     "language": "en",
-    "packId": "20261209-25",
-    "sequence": 25,
+    "packId": "20261209-26",
+    "sequence": 26,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:17"
+    "updatedAt": "07:21"
   },
   "verified": true
 }
