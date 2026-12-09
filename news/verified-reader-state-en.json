@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-26 seq=26 exp=1796887318",
+      "advancedStatus": "pack_id=20261209-28 seq=28 exp=1796887814",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:21",
+      "lastChecked": "07:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 07:21",
+    "expiresAt": "2026-12-10 07:30",
     "items": [
       {
         "channel": "Iran International",
@@ -868,14 +868,28 @@
         "text": "Reports from Iran describe economic and living difficulties including high medical expenses, reduced salaries and benefits in companies, air pollution, and power outages in various cities. People report hardships in daily life, power cuts affecting patients, and job-related problems. These reports are from Wednesday, 18 Azar.",
         "time": "07:19",
         "ts": 1796800772
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Shahram Irani, commander of the Navy of the Islamic Republic Army, announced on Wednesday, 18 Azar, that the Navy \"will never allow the enemy to advance even one meter at sea.\" He said that in every war there are damages and the Islamic Republic has also suffered losses, but the enemy has also been harmed. Irani added that the Islamic Republic's assessments indicate that the enemy has been defeated militarily.",
+        "time": "07:19",
+        "ts": 1796800780
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Arsenal and Real Madrid will face each other on Wednesday, 18 Azar 1405, in the sixth week of the UEFA Champions League. The match is scheduled for 18 Azar 1405. To participate in the poll about the match result, visit Iran International Sports' Instagram page.",
+        "time": "07:29",
+        "ts": 1796801358
       }
     ],
     "language": "en",
-    "packId": "20261209-26",
-    "sequence": 26,
+    "packId": "20261209-28",
+    "sequence": 28,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:21"
+    "updatedAt": "07:30"
   },
   "verified": true
 }
