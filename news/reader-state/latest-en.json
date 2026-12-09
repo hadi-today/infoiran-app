@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-09 seq=9 exp=1796877506",
+      "advancedStatus": "pack_id=20261209-10 seq=10 exp=1796878204",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:38",
+      "lastChecked": "04:50",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 04:38",
+    "expiresAt": "2026-12-10 04:50",
     "items": [
       {
         "channel": "Iran International",
@@ -833,14 +833,21 @@
         "text": "Mohammad Oliaifard, a lawyer and member of the One Word Lawyers Network, considered the executions in Iran to lack legal basis and to be examples of state killings. He said the Islamic Republic uses the death penalty as a tool to create fear and terror in order to confront societal problems and ensure its survival.",
         "time": "04:37",
         "ts": 1796791036
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Scott Busent, the US Treasury Secretary, said the success of Washington's economic campaign against the Islamic Republic was the result of six weeks of extensive military operations, a naval blockade, and then economic pressures on Tehran. These remarks were made in response to an Iran International reporter.",
+        "time": "04:48",
+        "ts": 1796791712
       }
     ],
     "language": "en",
-    "packId": "20261209-09",
-    "sequence": 9,
+    "packId": "20261209-10",
+    "sequence": 10,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:38"
+    "updatedAt": "04:50"
   },
   "verified": true
 }
