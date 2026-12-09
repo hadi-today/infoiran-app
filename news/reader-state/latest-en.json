@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-144 seq=144 exp=1796933975",
+      "advancedStatus": "pack_id=20261209-145 seq=145 exp=1796934935",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:19",
+      "lastChecked": "20:35",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 20:19",
+    "expiresAt": "2026-12-10 20:35",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Harana reported that Esmail Dowlatabadi-Nejad and an individual with the last name Ramazanipour, detainees of the National Revolution of Dey 1404, have been sentenced to death by the First Branch of the Mashhad Revolutionary Court. These two prisoners were sentenced to death on charges including acting against national security and destruction of public property. Their death sentences were previously issued and communicated to them.",
-        "time": "20:30",
-        "ts": 1796761802
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -896,14 +889,21 @@
         "text": "The head of the Red Crescent Society in Bandar Anzali announced that the body of Iman Rouzkhoush, a rescue worker of the rescue vessel of the Ports and Maritime Administration of Gilan Province and one of the missing persons from the vessel \"Morvarid Darya,\" was found on the Khorsandi beach in Bandar Anzali. He added that the search operation for seven other missing persons is still ongoing.",
         "time": "20:10",
         "ts": 1796847047
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International showing contaminated tap water in the city of Ahvaz and sarcastically said: \"They take money from us for water and deliver chocolate milk.\"",
+        "time": "20:33",
+        "ts": 1796848424
       }
     ],
     "language": "en",
-    "packId": "20261209-144",
-    "sequence": 144,
+    "packId": "20261209-145",
+    "sequence": 145,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:19"
+    "updatedAt": "20:35"
   },
   "verified": true
 }
