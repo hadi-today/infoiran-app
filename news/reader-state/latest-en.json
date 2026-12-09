@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-29 seq=29 exp=1796887836",
+      "advancedStatus": "pack_id=20261209-30 seq=30 exp=1796888735",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:30",
+      "lastChecked": "07:45",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 07:30",
+    "expiresAt": "2026-12-10 07:45",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "At the 27th General Assembly of the National Paralympic Committee, Mohammad Shervin Asbaghian was elected as the new president with the majority of votes. Hadi Rezaei was introduced as the new vice president and Mojgan Nasiri was elected as the women's vice president. Asbaghian won with 27 votes against 23 votes for Ghafoor Kargari.",
-        "time": "07:35",
-        "ts": 1796715317
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video to Iran International, referring to rising prices and people becoming poorer, addressing Masoud Pezeshkian: \"We are a family of four and have to eat chicken skin for dinner.\"",
-        "time": "07:35",
-        "ts": 1796715337
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -889,14 +875,21 @@
         "text": "A video sent to Iran International shows that on 17 Azar, leaflets supporting Prince Reza Pahlavi and in memory of the martyrs of the December 1404 protests were prepared for distribution in Tehran.",
         "time": "07:29",
         "ts": 1796801369
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The San Antonio Spurs and Boston Celtics secured their spots in the NBA Finals by shining in the semifinals. The Spurs defeated the Memphis Grizzlies 109-91, and the Celtics won 111-97 against the Atlanta Hawks to reach the final. The final match will be held early Saturday at Hinkle Fieldhouse in Indianapolis.",
+        "time": "07:43",
+        "ts": 1796802181
       }
     ],
     "language": "en",
-    "packId": "20261209-29",
-    "sequence": 29,
+    "packId": "20261209-30",
+    "sequence": 30,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:30"
+    "updatedAt": "07:45"
   },
   "verified": true
 }
