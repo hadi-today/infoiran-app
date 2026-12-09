@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-30 seq=30 exp=1796888735",
+      "advancedStatus": "pack_id=20261209-31 seq=31 exp=1796888971",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:45",
+      "lastChecked": "07:49",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 07:45",
+    "expiresAt": "2026-12-10 07:49",
     "items": [
       {
         "channel": "HRANA",
@@ -882,14 +882,21 @@
         "text": "The San Antonio Spurs and Boston Celtics secured their spots in the NBA Finals by shining in the semifinals. The Spurs defeated the Memphis Grizzlies 109-91, and the Celtics won 111-97 against the Atlanta Hawks to reach the final. The final match will be held early Saturday at Hinkle Fieldhouse in Indianapolis.",
         "time": "07:43",
         "ts": 1796802181
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mojtaba Khamenei called on Friday prayer leaders to use sermons to counter what he called the enemy's \"cognitive war,\" strengthen internal cohesion, and increase national power. He also urged avoiding behaviors that divert people's attention from the main enemy to internal conflicts. Khamenei said the enemies of the Islamic Republic exploit ethnic and religious divides to weaken the government and reduce people's capabilities, and countering these actions is a duty of clerics, including Sunni Friday prayer leaders.",
+        "time": "07:45",
+        "ts": 1796802323
       }
     ],
     "language": "en",
-    "packId": "20261209-30",
-    "sequence": 30,
+    "packId": "20261209-31",
+    "sequence": 31,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:45"
+    "updatedAt": "07:49"
   },
   "verified": true
 }
