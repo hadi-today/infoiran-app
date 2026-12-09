@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-46 seq=46 exp=1796895360",
+      "advancedStatus": "pack_id=20261209-47 seq=47 exp=1796895828",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:36",
+      "lastChecked": "09:43",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 09:36",
+    "expiresAt": "2026-12-10 09:43",
     "items": [
       {
         "channel": "Iran International",
@@ -903,14 +903,21 @@
         "text": "A video received by Iran International shows a protesting citizen writing the slogan \"Long live the Shah\" on a wall in the city of Amol, Mazandaran province.",
         "time": "09:34",
         "ts": 1796808863
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "On Wednesday, 18 Azar, following a missile attack by the Houthis, a group supported by the Islamic Republic, on the Kingdom Tower in Riyadh, 13 people were injured. After this attack, smoke rose from around the tower and emergency vehicles were dispatched to the scene. Police also blocked the streets around the tower.",
+        "time": "09:39",
+        "ts": 1796809191
       }
     ],
     "language": "en",
-    "packId": "20261209-46",
-    "sequence": 46,
+    "packId": "20261209-47",
+    "sequence": 47,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:36"
+    "updatedAt": "09:43"
   },
   "verified": true
 }
