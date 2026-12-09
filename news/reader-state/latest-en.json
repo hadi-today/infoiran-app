@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261209-141 seq=141 exp=1796931720",
+      "advancedStatus": "pack_id=20261209-142 seq=142 exp=1796931970",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:42",
+      "lastChecked": "19:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-09",
-    "expiresAt": "2026-12-10 19:42",
+    "expiresAt": "2026-12-10 19:46",
     "items": [
       {
         "channel": "Iran International",
@@ -896,14 +896,21 @@
         "text": "In the audio version 24 with Fardad Farahzad, the US Secretary of State emphasized comprehensive pressure on the Islamic Republic.",
         "time": "19:38",
         "ts": 1796845084
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Benjamin Netanyahu, Prime Minister of Israel, said at a ceremony honoring Mossad agents that either they will overthrow the Islamic Republic or this regime will overthrow them. He added that Israel has attacked Iran twice and struck it with other means, but the Iranian regime remains standing. Netanyahu warned that the Islamic Republic's acquisition of weapons of mass destruction and regional developments could lead to a strategic setback.",
+        "time": "19:42",
+        "ts": 1796845368
       }
     ],
     "language": "en",
-    "packId": "20261209-141",
-    "sequence": 141,
+    "packId": "20261209-142",
+    "sequence": 142,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:42"
+    "updatedAt": "19:46"
   },
   "verified": true
 }
