@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261210-144 seq=144 exp=1797031856",
+      "advancedStatus": "pack_id=20261210-145 seq=145 exp=1797032770",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:30",
+      "lastChecked": "23:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-10",
-    "expiresAt": "2026-12-11 23:30",
+    "expiresAt": "2026-12-11 23:46",
     "items": [
       {
         "channel": "Iran International",
@@ -742,14 +742,21 @@
         "text": "CNN reported that Gadi Eisenkot, the new Prime Minister of Israel, agrees with Benjamin Netanyahu on preventing Iran from acquiring nuclear weapons but criticizes the lack of a clear strategy. Eisenkot has supported military operations in Gaza, Lebanon, and Iran but emphasizes that military achievements should translate into diplomatic gains. CNN considers a fundamental change in Israel's strategy unlikely but suggests the government might change its tone in dealing with traditional allies.",
         "time": "23:26",
         "ts": 1796945192
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Benjamin Netanyahu, former Prime Minister of Israel, accused Gadi Eizenkot, the new Prime Minister, of selling the country. Ahmad Tibi had said that the votes of Arab citizens prevented Netanyahu's government from being reformed. The Israeli parliament on December 10 approved Eizenkot's government with 58 votes in favor, ending Netanyahu's premiership.",
+        "time": "23:44",
+        "ts": 1796946246
       }
     ],
     "language": "en",
-    "packId": "20261210-144",
-    "sequence": 144,
+    "packId": "20261210-145",
+    "sequence": 145,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:30"
+    "updatedAt": "23:46"
   },
   "verified": true
 }
