@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261210-121 seq=121 exp=1797015818",
+      "advancedStatus": "pack_id=20261210-122 seq=122 exp=1797016130",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:03",
+      "lastChecked": "19:08",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-10",
-    "expiresAt": "2026-12-11 19:03",
+    "expiresAt": "2026-12-11 19:08",
     "items": [
       {
         "channel": "Iran International",
@@ -791,14 +791,21 @@
         "text": "Fatemeh (Mojgan) Tadresi, a political prisoner, returned to Kachouyi Prison in Karaj after the end of her leave. This return took place today, Thursday, 19 Azar. The news agency Harana reported this matter.",
         "time": "18:39",
         "ts": 1796927991
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Vladimir Putin, President of Russia, said that the \"complete liberation\" of the Donetsk region in eastern Ukraine is \"inevitable\" and Moscow will decide on the next steps afterward. He added that Ukrainian forces still control 8 percent of Donetsk's territory and have concentrated about 75,000 to 80,000 troops there, but the pace of Russian advances has increased. Putin also said he expects Russia to capture the entire Zaporizhzhia region, while the Ukrainian army and some Russian and Western military analysts have accused Russian commanders of providing overly optimistic assessments to Putin.",
+        "time": "19:03",
+        "ts": 1796929422
       }
     ],
     "language": "en",
-    "packId": "20261210-121",
-    "sequence": 121,
+    "packId": "20261210-122",
+    "sequence": 122,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:03"
+    "updatedAt": "19:08"
   },
   "verified": true
 }
