@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261210-43 seq=43 exp=1796981044",
+      "advancedStatus": "pack_id=20261210-44 seq=44 exp=1796981615",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:24",
+      "lastChecked": "09:33",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-10",
-    "expiresAt": "2026-12-11 09:24",
+    "expiresAt": "2026-12-11 09:33",
     "items": [
       {
         "channel": "Iran International",
@@ -882,14 +882,21 @@
         "text": "Reports have emerged about frequent power outages in various Iranian cities affecting online classes and elevators. Delays in unemployment insurance payments, forced strikes due to fuel shortages, and lack of medical prostheses have also been reported. People complain about harsh economic conditions and inability to meet basic needs.",
         "time": "09:21",
         "ts": 1796894474
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Brad Smith, the head of Microsoft, warned that humanity has lost collective control over artificial intelligence and that the speed of this technology's progress has exceeded society's ability to manage its risks. He called on the US Congress to pass binding laws to limit the dangerous capabilities of AI and to assess the safety of advanced models.",
+        "time": "09:28",
+        "ts": 1796894919
       }
     ],
     "language": "en",
-    "packId": "20261210-43",
-    "sequence": 43,
+    "packId": "20261210-44",
+    "sequence": 44,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:24"
+    "updatedAt": "09:33"
   },
   "verified": true
 }
