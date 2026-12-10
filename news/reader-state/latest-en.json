@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261210-02 seq=2 exp=1796949419",
+      "advancedStatus": "pack_id=20261210-03 seq=3 exp=1796949443",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:36",
+      "lastChecked": "00:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-10",
-    "expiresAt": "2026-12-11 00:36",
+    "expiresAt": "2026-12-11 00:37",
     "items": [
       {
         "channel": "Iran International",
@@ -938,14 +938,21 @@
         "text": "Morad Vaisi, senior analyst at Iran International, said that Marco Rubio, the U.S. Secretary of State, on Wednesday responded to a question about the possibility of an Israeli attack on the Islamic Republic by saying Washington is waiting and will discuss the matter with the country's officials after the formation of the new government.",
         "time": "00:33",
         "ts": 1796862816
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Masrour Barzani, Prime Minister of the Kurdistan Region of Iraq, said on Wednesday, December 9, that he will not allow the region's territory to be used to threaten any neighboring countries during a meeting with Abbas Araghchi, Foreign Minister of the Islamic Republic. Araghchi appreciated the Kurdistan Region's stance in a joint press conference and called for expanding security and economic cooperation. The meeting took place amid Tehran's concerns about the presence of Kurdish parties opposing the Islamic Republic in the Kurdistan Region of Iraq.",
+        "time": "00:35",
+        "ts": 1796862927
       }
     ],
     "language": "en",
-    "packId": "20261210-02",
-    "sequence": 2,
+    "packId": "20261210-03",
+    "sequence": 3,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:36"
+    "updatedAt": "00:37"
   },
   "verified": true
 }
