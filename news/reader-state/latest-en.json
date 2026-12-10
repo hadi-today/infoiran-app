@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261210-06 seq=6 exp=1796950425",
+      "advancedStatus": "pack_id=20261210-07 seq=7 exp=1796951138",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:53",
+      "lastChecked": "01:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-10",
-    "expiresAt": "2026-12-11 00:53",
+    "expiresAt": "2026-12-11 01:05",
     "items": [
       {
         "channel": "Iran International",
@@ -952,14 +952,21 @@
         "text": "Simultaneously with ongoing protests by Hezbollah supporters against the disarmament plan of the group, the President of Lebanon warned about threats to internal stability and peace.",
         "time": "00:50",
         "ts": 1796863802
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The UK Counter-Terrorism Police stated in response to Iran International that cases related to the Islamic Republic hold the largest share among the national security cases of this agency. An interview was held with Omid Shams, a lawyer and international affairs analyst.",
+        "time": "01:04",
+        "ts": 1796864681
       }
     ],
     "language": "en",
-    "packId": "20261210-06",
-    "sequence": 6,
+    "packId": "20261210-07",
+    "sequence": 7,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:53"
+    "updatedAt": "01:05"
   },
   "verified": true
 }
