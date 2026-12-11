@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261211-05 seq=5 exp=1797037078",
+      "advancedStatus": "pack_id=20261211-06 seq=6 exp=1797037684",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:57",
+      "lastChecked": "01:08",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-11",
-    "expiresAt": "2026-12-12 00:57",
+    "expiresAt": "2026-12-12 01:08",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The UK Counter-Terrorism Police stated in response to Iran International that cases related to the Islamic Republic hold the largest share among the national security cases of this agency. An interview was held with Omid Shams, a lawyer and international affairs analyst.",
-        "time": "01:04",
-        "ts": 1796864681
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -735,14 +728,21 @@
         "text": "According to received messages, an earthquake occurred near Urmia.",
         "time": "00:56",
         "ts": 1796950600
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Abdullatif bin Rashid Al Zayani, Bahrain's Foreign Minister, congratulated Yair Lapid on his start as Israel's Foreign Minister in a phone call. The Israeli Foreign Ministry stated that the two sides had a warm and friendly conversation about the importance of strengthening relations between the two countries as well as regional challenges and opportunities.",
+        "time": "01:03",
+        "ts": 1796950996
       }
     ],
     "language": "en",
-    "packId": "20261211-05",
-    "sequence": 5,
+    "packId": "20261211-06",
+    "sequence": 6,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:57"
+    "updatedAt": "01:08"
   },
   "verified": true
 }
