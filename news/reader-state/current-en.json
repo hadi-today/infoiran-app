@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261211-02 seq=2 exp=1797035340",
+      "advancedStatus": "pack_id=20261211-03 seq=3 exp=1797035933",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:29",
+      "lastChecked": "00:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-11",
-    "expiresAt": "2026-12-12 00:29",
+    "expiresAt": "2026-12-12 00:38",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Morad Vaisi, senior analyst at Iran International, said that Marco Rubio, the U.S. Secretary of State, on Wednesday responded to a question about the possibility of an Israeli attack on the Islamic Republic by saying Washington is waiting and will discuss the matter with the country's officials after the formation of the new government.",
-        "time": "00:33",
-        "ts": 1796862816
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Masrour Barzani, Prime Minister of the Kurdistan Region of Iraq, said on Wednesday, December 9, that he will not allow the region's territory to be used to threaten any neighboring countries during a meeting with Abbas Araghchi, Foreign Minister of the Islamic Republic. Araghchi appreciated the Kurdistan Region's stance in a joint press conference and called for expanding security and economic cooperation. The meeting took place amid Tehran's concerns about the presence of Kurdish parties opposing the Islamic Republic in the Kurdistan Region of Iraq.",
-        "time": "00:35",
-        "ts": 1796862927
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -749,14 +735,21 @@
         "text": "Donald Trump, the President of the United States, announced in a phone call with Gadi Eisenkot, the new Prime Minister of Israel, that he invited him to visit the White House. Trump evaluated the conversation positively, saying he congratulated him and they will meet soon. The Israeli Prime Minister's office stated that Eisenkot emphasized the key role of the US in addressing regional security and diplomatic challenges, and both sides agreed to continue regular close contacts.",
         "time": "00:24",
         "ts": 1796948641
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The 38th government of Israel, led by Gadi Eisenkot, approved the composition of the National Security Ministerial Committee, known as the political-security cabinet, in its first meeting. This cabinet includes Avigdor Lieberman, Yair Lapid, Liran Avisar Ben-Horin, Yair Golan, Oded Forer, Yoram Cohen, and Keren Turner.",
+        "time": "00:35",
+        "ts": 1796949300
       }
     ],
     "language": "en",
-    "packId": "20261211-02",
-    "sequence": 2,
+    "packId": "20261211-03",
+    "sequence": 3,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:29"
+    "updatedAt": "00:38"
   },
   "verified": true
 }
