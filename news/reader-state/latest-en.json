@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261211-08 seq=8 exp=1797040013",
+      "advancedStatus": "pack_id=20261211-09 seq=9 exp=1797041429",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:46",
+      "lastChecked": "02:10",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-11",
-    "expiresAt": "2026-12-12 01:46",
+    "expiresAt": "2026-12-12 02:10",
     "items": [
       {
         "channel": "Iran International",
@@ -742,14 +742,21 @@
         "text": "Federica Onori, a member of the Italian Parliament, stood in the parliament chamber and sang a \"dangerous\" love song in Persian. She did this in solidarity with Parasto Ahmadi, two days after the Islamic Republic sentenced this Iranian singer and four members of her concert group to 74 lashes each. Onori explained in the program \"Iran Perspective\" why she decided to sing and what she wanted her colleagues to hear.",
         "time": "01:42",
         "ts": 1796953377
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Washington Post reported that at least 43 American soldiers were wounded in the Islamic Republic's attack on Shuaiba port in Kuwait. This number is significantly higher than previously reported by the media. The US military had removed the number of wounded from its investigation report, which was recently provided to lawmakers.",
+        "time": "02:06",
+        "ts": 1796954805
       }
     ],
     "language": "en",
-    "packId": "20261211-08",
-    "sequence": 8,
+    "packId": "20261211-09",
+    "sequence": 9,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "01:46"
+    "updatedAt": "02:10"
   },
   "verified": true
 }
