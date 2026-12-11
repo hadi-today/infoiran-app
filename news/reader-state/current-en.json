@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261211-96 seq=96 exp=1797092512",
+      "advancedStatus": "pack_id=20261211-97 seq=97 exp=1797093132",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:21",
+      "lastChecked": "16:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-11",
-    "expiresAt": "2026-12-12 16:21",
+    "expiresAt": "2026-12-12 16:32",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Several Israeli citizens, including reserve army forces, gathered on Thursday, 19 Azar, in front of the Knesset in Jerusalem to protest the formation of Gadi Eisenkot's government with the support of Arab parties. Protesters held Israeli flags and placards against the new government. Eisenkot is expected to gain parliamentary confidence by a narrow margin with a coalition of centrist and left-wing parties.",
-        "time": "16:22",
-        "ts": 1796919722
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Benjamin Netanyahu said in a speech in the Israeli parliament that completing the mission against Iran through a series of actions leading to the collapse of the Islamic Republic government is Israel's most important national mission. He emphasized that the Iranian government is hit, wounded, and unstable but still stands and is trying to produce weapons of mass destruction. Netanyahu also said Israel has a clear understanding with the US not to withdraw from current lines until Hamas is disarmed and Gaza is demilitarized.",
-        "time": "16:29",
-        "ts": 1796920152
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -798,14 +784,21 @@
         "text": "Supporters of Hezbollah gathered for the eleventh consecutive day in protest against the referral of the explosives case of Dahr al-Baydar to the Lebanese Judicial Council after Friday prayers. Nawaf Salam, the Prime Minister of Lebanon, emphasized that the government will not back down from its decisions. Mi Farhat, a reporter from Iran International, reports.",
         "time": "16:03",
         "ts": 1797005002
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The prosecutor of Zabol issued an order to identify and arrest a man who was seen in a video beating a child.",
+        "time": "16:26",
+        "ts": 1797006408
       }
     ],
     "language": "en",
-    "packId": "20261211-96",
-    "sequence": 96,
+    "packId": "20261211-97",
+    "sequence": 97,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:21"
+    "updatedAt": "16:32"
   },
   "verified": true
 }
