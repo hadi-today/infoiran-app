@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261211-04 seq=4 exp=1797036795",
+      "advancedStatus": "pack_id=20261211-05 seq=5 exp=1797037078",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:53",
+      "lastChecked": "00:57",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-11",
-    "expiresAt": "2026-12-12 00:53",
+    "expiresAt": "2026-12-12 00:57",
     "items": [
       {
         "channel": "Iran International",
@@ -728,14 +728,21 @@
         "text": "Gadi Eizenkot, the new Prime Minister of Israel, emphasized his commitment to serving all Israeli citizens, including both his opponents and supporters, in the first cabinet meeting of the thirty-eighth government. Eizenkot described the tense atmosphere in the Knesset as reflecting the concerns and anger of parts of Israeli society.",
         "time": "00:48",
         "ts": 1796950118
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "According to received messages, an earthquake occurred near Urmia.",
+        "time": "00:56",
+        "ts": 1796950600
       }
     ],
     "language": "en",
-    "packId": "20261211-04",
-    "sequence": 4,
+    "packId": "20261211-05",
+    "sequence": 5,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:53"
+    "updatedAt": "00:57"
   },
   "verified": true
 }
