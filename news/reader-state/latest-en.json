@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261211-115 seq=115 exp=1797105048",
+      "advancedStatus": "pack_id=20261211-116 seq=116 exp=1797105392",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:50",
+      "lastChecked": "19:56",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-11",
-    "expiresAt": "2026-12-12 19:50",
+    "expiresAt": "2026-12-12 19:56",
     "items": [
       {
         "channel": "Iran International",
@@ -763,14 +763,21 @@
         "text": "The government spokesperson of Iran announced that the entire country will be closed on Saturday, 21 Azar, to manage fuel consumption and break the cycle of the influenza epidemic.",
         "time": "19:49",
         "ts": 1797018552
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "With colder weather and fuel shortages in Iran, videos of long queues for oil in northern and northeastern regions have been shared. Fatemeh Mohajerani, government spokesperson, said on 20 Azar that a 20% reduction in energy consumption is needed to get through the cold days and avoid energy supply problems.",
+        "time": "19:50",
+        "ts": 1797018647
       }
     ],
     "language": "en",
-    "packId": "20261211-115",
-    "sequence": 115,
+    "packId": "20261211-116",
+    "sequence": 116,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:50"
+    "updatedAt": "19:56"
   },
   "verified": true
 }
