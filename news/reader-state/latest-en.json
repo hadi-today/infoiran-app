@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261211-69 seq=69 exp=1797081911",
+      "advancedStatus": "pack_id=20261211-70 seq=70 exp=1797082551",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:25",
+      "lastChecked": "13:35",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-11",
-    "expiresAt": "2026-12-12 13:25",
+    "expiresAt": "2026-12-12 13:35",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video from Ahvaz to Iran International reporting frequent power outages during working hours and criticized this situation, addressing the Islamic Republic officials: \"If you cannot manage the country, step aside and say you cannot.\"",
-        "time": "13:31",
-        "ts": 1796909483
-      },
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Nine female political prisoners in Evin Prison have been deprived of phone calls and visits with their families for one month starting from the beginning of this week. These prisoners faced this deprivation due to their peaceful protest against the reduction of kitchen access hours in the women's ward. The prisoners include Varisheh Moradi, Nasim Gholami Simiyari, Sakineh Parvaneh, Shakila Monfared, Elaheh Fouladi, Zahra Safaei, Forough Taghipour, Zahra Karami, and Parnian (Fatemeh) Hashempour.",
-        "time": "13:33",
-        "ts": 1796909592
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -819,14 +805,21 @@
         "text": "Maryam Haghighat, a poet, was summoned to serve a one-year prison sentence. Her request to postpone the sentence was not approved despite presenting a medical certificate indicating she cannot endure the punishment.",
         "time": "13:23",
         "ts": 1796995394
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Masoud Pezeshkian, head of the Islamic Republic government, on December 11 shared a video of Donald Trump mentioning power outages in Iran and wrote on X that the light switch in his room is on his office wall, not on the US Treasury desk. He addressed Trump and Scott Bassett, saying Iranians have the right to question him about power outages, but that their claiming blackouts as their achievement says more about them than Iran. Trump and Bassett recently referred multiple times to a video of Pezeshkian's dark office where he wore a jacket due to cold.",
+        "time": "13:30",
+        "ts": 1796995857
       }
     ],
     "language": "en",
-    "packId": "20261211-69",
-    "sequence": 69,
+    "packId": "20261211-70",
+    "sequence": 70,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:25"
+    "updatedAt": "13:35"
   },
   "verified": true
 }
