@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261211-112 seq=112 exp=1797099624",
+      "advancedStatus": "pack_id=20261211-113 seq=113 exp=1797100923",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:20",
+      "lastChecked": "18:42",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-11",
-    "expiresAt": "2026-12-12 18:20",
+    "expiresAt": "2026-12-12 18:42",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Fatemeh (Mojgan) Tadresi, a political prisoner, returned to Kachouyi Prison in Karaj after the end of her leave. This return took place today, Thursday, 19 Azar. The news agency Harana reported this matter.",
-        "time": "18:39",
-        "ts": 1796927991
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -791,14 +784,21 @@
         "text": "The TehranDaneshjoo Telegram channel reported that during a protest gathering on the evening of Friday, 20 Azar, students who intended to enter the university dormitory area were prevented from entering, and security forces physically clashed with them. The United Students Telegram channel reported that despite restrictions, students entered the dormitory area and chanted slogans against closures and officials. Student sources stated the protest is ongoing and students are protesting the forced closure of dormitories.",
         "time": "18:17",
         "ts": 1797013059
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The police commander of Zabol reported the arrest of the perpetrator in the child abuse case in this city. The identification and arrest order was issued after a video of a child being beaten in Zabol was published.",
+        "time": "18:40",
+        "ts": 1797014422
       }
     ],
     "language": "en",
-    "packId": "20261211-112",
-    "sequence": 112,
+    "packId": "20261211-113",
+    "sequence": 113,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:20"
+    "updatedAt": "18:42"
   },
   "verified": true
 }
