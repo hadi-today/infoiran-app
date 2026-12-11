@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261211-80 seq=80 exp=1797085100",
+      "advancedStatus": "pack_id=20261211-81 seq=81 exp=1797085424",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:18",
+      "lastChecked": "14:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-11",
-    "expiresAt": "2026-12-12 14:18",
+    "expiresAt": "2026-12-12 14:23",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Nobel Prizes for 2026 will be awarded on Thursday in the fields of medicine, physics, chemistry, literature, and economics in Stockholm, and the Nobel Peace Prize will be awarded in Oslo.",
-        "time": "14:21",
-        "ts": 1796912491
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Nechirvan Barzani, President of the Kurdistan Region, said that since the start of the war between the US and Israel against the Islamic Republic, more than a thousand drones have been launched from Iran and Iraq towards the Kurdistan Region. He also stated that the US sending the decision about the status of the Kurdistan Region to Iraq sends the wrong message. Barzani added that Iraq currently faces no threat and that deploying more armed forces on the borders of the Kurdistan Region is unjustified.",
-        "time": "14:23",
-        "ts": 1796912615
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -840,14 +826,21 @@
         "text": "A poultry farmer criticized the frequent power outages in a video and described them as an \"achievement of the Islamic Revolution.\"",
         "time": "14:10",
         "ts": 1796998253
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Following the Lebanese Prime Minister's emphasis on the government's refusal to withdraw from the decision to disarm Hezbollah and the referral of the explosives case related to this group to the Judicial Council, Hezbollah supporters clashed with security forces in Beirut.",
+        "time": "14:20",
+        "ts": 1796998858
       }
     ],
     "language": "en",
-    "packId": "20261211-80",
-    "sequence": 80,
+    "packId": "20261211-81",
+    "sequence": 81,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:18"
+    "updatedAt": "14:23"
   },
   "verified": true
 }
