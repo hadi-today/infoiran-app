@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261211-70 seq=70 exp=1797082551",
+      "advancedStatus": "pack_id=20261211-72 seq=72 exp=1797082863",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:35",
+      "lastChecked": "13:41",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-11",
-    "expiresAt": "2026-12-12 13:35",
+    "expiresAt": "2026-12-12 13:41",
     "items": [
       {
         "channel": "HRANA",
@@ -812,14 +812,28 @@
         "text": "Masoud Pezeshkian, head of the Islamic Republic government, on December 11 shared a video of Donald Trump mentioning power outages in Iran and wrote on X that the light switch in his room is on his office wall, not on the US Treasury desk. He addressed Trump and Scott Bassett, saying Iranians have the right to question him about power outages, but that their claiming blackouts as their achievement says more about them than Iran. Trump and Bassett recently referred multiple times to a video of Pezeshkian's dark office where he wore a jacket due to cold.",
         "time": "13:30",
         "ts": 1796995857
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A source informed Iran International that Hamidreza Gharibi, a civil activist from Saveh, was arrested on Wednesday, 18 Azar 1405, at his home in Yelabad village by security forces and transferred to an unknown location. His Instagram page has been taken down. So far, there is no information about the reasons for his arrest, the charges against him, or his place of detention.",
+        "time": "13:33",
+        "ts": 1796995985
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Gadi Eisenkot, the Prime Minister of Israel, announced his plan to significantly increase the number of active and reserve military personnel in the country and said he is not willing to sacrifice effective military service for political concessions. He said at the third anniversary ceremony of his son's death that Israel needs national reconciliation and that the responsibility of military service should be shared among different segments of society while respecting Jewish values. Eisenkot also called to prevent disputes over military service from escalating into violence and inappropriate language, especially in the Israeli parliament.",
+        "time": "13:39",
+        "ts": 1796996350
       }
     ],
     "language": "en",
-    "packId": "20261211-70",
-    "sequence": 70,
+    "packId": "20261211-72",
+    "sequence": 72,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:35"
+    "updatedAt": "13:41"
   },
   "verified": true
 }
