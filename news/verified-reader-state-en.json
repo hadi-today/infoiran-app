@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261212-85 seq=85 exp=1797185476",
+      "advancedStatus": "pack_id=20261212-86 seq=86 exp=1797186723",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:11",
+      "lastChecked": "18:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-12",
-    "expiresAt": "2026-12-13 18:11",
+    "expiresAt": "2026-12-13 18:32",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The TehranDaneshjoo Telegram channel reported that during a protest gathering on the evening of Friday, 20 Azar, students who intended to enter the university dormitory area were prevented from entering, and security forces physically clashed with them. The United Students Telegram channel reported that despite restrictions, students entered the dormitory area and chanted slogans against closures and officials. Student sources stated the protest is ongoing and students are protesting the forced closure of dormitories.",
-        "time": "18:17",
-        "ts": 1797013059
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -602,14 +595,21 @@
         "text": "A report about the Iran file being on the desk of Eisenkot and Mossad and the expansion of IRGC attacks in the Sea of Oman has been presented.",
         "time": "18:08",
         "ts": 1797098932
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Israel Hayom reported a reduction in the estimated collapse time of Iran's economy from six months to three months. Meanwhile, the US reported a halt in Iran's oil exports to China, and the Financial Times reported an expansion of the Islamic Republic's naval attacks around Fujairah.",
+        "time": "18:28",
+        "ts": 1797100106
       }
     ],
     "language": "en",
-    "packId": "20261212-85",
-    "sequence": 85,
+    "packId": "20261212-86",
+    "sequence": 86,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:11"
+    "updatedAt": "18:32"
   },
   "verified": true
 }
