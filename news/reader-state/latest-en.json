@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261212-72 seq=72 exp=1797174958",
+      "advancedStatus": "pack_id=20261212-73 seq=73 exp=1797175296",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:15",
+      "lastChecked": "15:21",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-12",
-    "expiresAt": "2026-12-13 15:15",
+    "expiresAt": "2026-12-13 15:21",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "On the evening of Wednesday, 18 Azar, a 15-year-old porter died from frostbite in the border areas of the city of Nowsud.",
-        "time": "15:16",
-        "ts": 1797002205
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "In Golestan province, after the governor issued a shooting order in the Security Council, dozens of protesting citizens were killed by direct fire from government forces in front of the Gorgan governor's office. Some detainees were held in places including a poultry farm, and some protesters' bodies were abandoned in the Naharkhoran forest in Gorgan. Seba Heydarkhani discusses the Golestan protests in the program \"Geography of the National Revolution.\"",
-        "time": "15:18",
-        "ts": 1797002331
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -644,14 +630,21 @@
         "text": "Ethel Kathrham, a British woman and the oldest recorded person in the world, died at the age of 117 years and 111 days. She was the last surviving person born in the first decade of the 20th century and the oldest person in British history. After her, Naomi Whitehead, an American woman aged 116 years and 77 days, is the oldest recorded person in the world.",
         "time": "15:15",
         "ts": 1797088527
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Oston Orunov requested a substitution five minutes after entering the field in Persepolis' friendly match against the national U23 team due to ankle pain. The extent of his injury is still unknown and medical staff evaluations are pending. Orunov's injury casts doubt on his participation in next week's match against Gol Gohar Sirjan.",
+        "time": "15:20",
+        "ts": 1797088803
       }
     ],
     "language": "en",
-    "packId": "20261212-72",
-    "sequence": 72,
+    "packId": "20261212-73",
+    "sequence": 73,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:15"
+    "updatedAt": "15:21"
   },
   "verified": true
 }
