@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261212-01 seq=1 exp=1797120030",
+      "advancedStatus": "pack_id=20261212-02 seq=2 exp=1797120359",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:00",
+      "lastChecked": "00:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-12",
-    "expiresAt": "2026-12-13 00:00",
+    "expiresAt": "2026-12-13 00:05",
     "items": [
       {
         "channel": "Iran International",
@@ -770,14 +770,21 @@
         "text": "Milwaukee police announced that in a shooting on Friday, 20 Azar, in front of the Dawat Islamic Center, one person was killed and one injured, and the suspect also died. The attacker carried a swastika symbol and the Muslim community was targeted. Investigations into the incident and the attacker's motive continue, with the FBI also involved.",
         "time": "23:21",
         "ts": 1797031298
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Halvash reported that bus drivers and owners at Zahedan passenger terminal have been on strike since the morning of Friday, 20 Azar, protesting increased pressure, harassment, vehicle seizures, and heavy fines by law enforcement forces on roads outside Sistan and Baluchestan. The strike continued until the early hours of Saturday, 21 Azar, causing gatherings and confusion among many passengers at Zahedan passenger terminal.",
+        "time": "00:04",
+        "ts": 1797033896
       }
     ],
     "language": "en",
-    "packId": "20261212-01",
-    "sequence": 1,
+    "packId": "20261212-02",
+    "sequence": 2,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:00"
+    "updatedAt": "00:05"
   },
   "verified": true
 }
