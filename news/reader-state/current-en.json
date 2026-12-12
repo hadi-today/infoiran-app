@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261212-62 seq=62 exp=1797171401",
+      "advancedStatus": "pack_id=20261212-63 seq=63 exp=1797171734",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:16",
+      "lastChecked": "14:22",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-12",
-    "expiresAt": "2026-12-13 14:16",
+    "expiresAt": "2026-12-13 14:22",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Following the Lebanese Prime Minister's emphasis on the government's refusal to withdraw from the decision to disarm Hezbollah and the referral of the explosives case related to this group to the Judicial Council, Hezbollah supporters clashed with security forces in Beirut.",
-        "time": "14:20",
-        "ts": 1796998858
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -595,14 +588,21 @@
         "text": "A video received by Iran International shows that while slogans supporting the Pahlavi family continue to be written in various cities in Iran, a citizen in Mashhad has written the slogan \"Long live the Shah\" on a wall.",
         "time": "14:13",
         "ts": 1797084790
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "According to Israel's Channel 12, Benjamin Netanyahu emphasized the necessity of an immediate attack on Iran again during a two-hour power transition meeting with Gadi Eisenkot and promised to support such an action even as opposition leader. However, no new intelligence was presented that could change the new Israeli prime minister's assessment, and Eisenkot remained unconvinced about the need for immediate military action.",
+        "time": "14:19",
+        "ts": 1797085156
       }
     ],
     "language": "en",
-    "packId": "20261212-62",
-    "sequence": 62,
+    "packId": "20261212-63",
+    "sequence": 63,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:16"
+    "updatedAt": "14:22"
   },
   "verified": true
 }
