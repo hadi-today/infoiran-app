@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261212-71 seq=71 exp=1797174635",
+      "advancedStatus": "pack_id=20261212-72 seq=72 exp=1797174958",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:10",
+      "lastChecked": "15:15",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-12",
-    "expiresAt": "2026-12-13 15:10",
+    "expiresAt": "2026-12-13 15:15",
     "items": [
       {
         "channel": "HRANA",
@@ -637,14 +637,21 @@
         "text": "Arash Azarmi, economic section secretary of Iran International, said that the foreign policy of the Islamic Republic, including the nuclear program and support for proxy groups, has led to sanctions. He added that the government has spent financial resources on military and regional goals instead of providing medicine and health for the people.",
         "time": "15:07",
         "ts": 1797088059
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Ethel Kathrham, a British woman and the oldest recorded person in the world, died at the age of 117 years and 111 days. She was the last surviving person born in the first decade of the 20th century and the oldest person in British history. After her, Naomi Whitehead, an American woman aged 116 years and 77 days, is the oldest recorded person in the world.",
+        "time": "15:15",
+        "ts": 1797088527
       }
     ],
     "language": "en",
-    "packId": "20261212-71",
-    "sequence": 71,
+    "packId": "20261212-72",
+    "sequence": 72,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:10"
+    "updatedAt": "15:15"
   },
   "verified": true
 }
