@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261212-45 seq=45 exp=1797156815",
+      "advancedStatus": "pack_id=20261212-46 seq=46 exp=1797157738",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:13",
+      "lastChecked": "10:28",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-12",
-    "expiresAt": "2026-12-13 10:13",
+    "expiresAt": "2026-12-13 10:28",
     "items": [
       {
         "channel": "Iran International",
@@ -693,14 +693,21 @@
         "text": "The 12-meter Ganjnameh waterfall in Hamedan has frozen due to cold weather and taken on a winter appearance. The freezing has also covered the surrounding rocks, creating a different view of this natural attraction.",
         "time": "10:09",
         "ts": 1797070164
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Serbian officials reported that an explosion in the explosive drying section of a military industry factory near Belgrade caused several deaths and about 700 injuries. Due to the risk of fire spreading to the main explosive warehouses, a complete evacuation order was issued for the town of Barič.",
+        "time": "10:25",
+        "ts": 1797071141
       }
     ],
     "language": "en",
-    "packId": "20261212-45",
-    "sequence": 45,
+    "packId": "20261212-46",
+    "sequence": 46,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:13"
+    "updatedAt": "10:28"
   },
   "verified": true
 }
