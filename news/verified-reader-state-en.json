@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261212-24 seq=24 exp=1797145969",
+      "advancedStatus": "pack_id=20261212-26 seq=26 exp=1797146307",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:12",
+      "lastChecked": "07:18",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-12",
-    "expiresAt": "2026-12-13 07:12",
+    "expiresAt": "2026-12-13 07:18",
     "items": [
       {
         "channel": "Iran International",
@@ -763,14 +763,28 @@
         "text": "Informed sources told Iran International that three Polish citizens, including two women and one man, were transferred to Evin prison after being arrested in Kerman. The two women have been deprived of phone calls and visits since their transfer to the women's ward of this prison and are under pressure from security forces. Iran International had previously reported the presence of foreign citizens in Evin whose arrests were not publicly announced.",
         "time": "07:09",
         "ts": 1797059350
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Axios reported that Washington has proposed through the UAE to facilitate the entry of humanitarian shipments to Iranian ports in exchange for a 72-hour halt to attacks on ships in the Strait of Hormuz.",
+        "time": "07:10",
+        "ts": 1797059427
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A report states that the execution of a prisoner previously sentenced to death for the murder of his wife was carried out in Qezel Hesar Prison in Karaj.",
+        "time": "07:12",
+        "ts": 1797059523
       }
     ],
     "language": "en",
-    "packId": "20261212-24",
-    "sequence": 24,
+    "packId": "20261212-26",
+    "sequence": 26,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:12"
+    "updatedAt": "07:18"
   },
   "verified": true
 }
