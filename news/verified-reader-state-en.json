@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261212-03 seq=3 exp=1797122188",
+      "advancedStatus": "pack_id=20261212-04 seq=4 exp=1797123429",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:36",
+      "lastChecked": "00:57",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-12",
-    "expiresAt": "2026-12-13 00:36",
+    "expiresAt": "2026-12-13 00:57",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Gadi Eizenkot, the new Prime Minister of Israel, emphasized his commitment to serving all Israeli citizens, including both his opponents and supporters, in the first cabinet meeting of the thirty-eighth government. Eizenkot described the tense atmosphere in the Knesset as reflecting the concerns and anger of parts of Israeli society.",
-        "time": "00:48",
-        "ts": 1796950118
-      },
-      {
-        "channel": "Vahid Online",
-        "language": "en",
-        "text": "According to received messages, an earthquake occurred near Urmia.",
-        "time": "00:56",
-        "ts": 1796950600
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -763,14 +749,21 @@
         "text": "Mirshad Majidi, head of Tehran Football Board, said the reconstruction of Azadi Stadium will not finish this year and will be completed next year. He added that football will receive a very nice stadium. This comes while Ministry of Sports officials promised to use Azadi Stadium from Bahman this year, but recent images show many internal parts of the stadium are still in early reconstruction stages.",
         "time": "00:31",
         "ts": 1797035488
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Coalition of Student Activists and Media of the country's universities announced that the collective resistance of students against the evacuation of dormitories forced the Minister of Science to appear at the dormitories at night, retreat from his decision, and commit to keeping the dormitories open for all students. The coalition emphasized that students can stand against decisions made without considering their will and strive to change them. It also called on students from other universities in Tehran, Shiraz, and other cities not to give up their rights and not to remain silent against the evacuation of dormitories.",
+        "time": "00:51",
+        "ts": 1797036704
       }
     ],
     "language": "en",
-    "packId": "20261212-03",
-    "sequence": 3,
+    "packId": "20261212-04",
+    "sequence": 4,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:36"
+    "updatedAt": "00:57"
   },
   "verified": true
 }
