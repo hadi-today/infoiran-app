@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261212-21 seq=21 exp=1797143457",
+      "advancedStatus": "pack_id=20261212-22 seq=22 exp=1797145301",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "06:30",
+      "lastChecked": "07:01",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-12",
-    "expiresAt": "2026-12-13 06:30",
+    "expiresAt": "2026-12-13 07:01",
     "items": [
       {
         "channel": "HRANA",
@@ -749,14 +749,21 @@
         "text": "Hossein Samsami, a member of the parliament's economic commission, said that Iran should build nuclear weapons and has the necessary capabilities. He added that after building and testing nuclear weapons, they can leave the NPT. Samsami also said that leaving the NPT now would not benefit Iran and would increase sanctions.",
         "time": "06:30",
         "ts": 1797057010
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Ali Khazrian, a member of the National Security Commission of the Parliament, said on Saturday, 21 Azar, that the Islamic Republic cannot tolerate the long-term presence of the US and Israel near its northwestern borders. He described this presence as complementing enemy actions to apply economic and security pressure on the people and warned that the Islamic Republic's patience has a clear limit and that any pressure point will cost the host countries greatly. He emphasized that this issue is not limited to the countries of the Persian Gulf south.",
+        "time": "07:00",
+        "ts": 1797058843
       }
     ],
     "language": "en",
-    "packId": "20261212-21",
-    "sequence": 21,
+    "packId": "20261212-22",
+    "sequence": 22,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "06:30"
+    "updatedAt": "07:01"
   },
   "verified": true
 }
