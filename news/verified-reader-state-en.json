@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261212-30 seq=30 exp=1797148842",
+      "advancedStatus": "pack_id=20261212-31 seq=31 exp=1797149794",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:00",
+      "lastChecked": "08:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-12",
-    "expiresAt": "2026-12-13 08:00",
+    "expiresAt": "2026-12-13 08:16",
     "items": [
       {
         "channel": "Iran International",
@@ -742,14 +742,21 @@
         "text": "A video received by Iran International shows that, continuing the slogans supporting the Pahlavi dynasty in Iranian cities, a citizen wrote the slogan \"Long live the Shah\" in Nowshahr, Mazandaran.",
         "time": "07:58",
         "ts": 1797062306
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Anthony Joshua defeated Tyson Fury by majority decision in a fight held after more than a decade of waiting and won the WBA 'Super' heavyweight world boxing title. The 12-round fight took place at the Principality Stadium in Cardiff, with two judges scoring 116-112 for Joshua and the third judge scoring a 114-114 draw. Joshua was dominant for most of the fight, although close exchanges and frequent clinches caused the fight to fall short of expectations.",
+        "time": "08:14",
+        "ts": 1797063245
       }
     ],
     "language": "en",
-    "packId": "20261212-30",
-    "sequence": 30,
+    "packId": "20261212-31",
+    "sequence": 31,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:00"
+    "updatedAt": "08:16"
   },
   "verified": true
 }
