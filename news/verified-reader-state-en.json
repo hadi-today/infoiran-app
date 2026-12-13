@@ -1,27 +1,20 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261212-113 seq=113 exp=1797206023",
+      "advancedStatus": "pack_id=20261213-01 seq=1 exp=1797207795",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:53",
+      "lastChecked": "00:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
     }
   ],
   "pack": {
-    "date": "2026-12-12",
-    "expiresAt": "2026-12-13 23:53",
+    "date": "2026-12-13",
+    "expiresAt": "2026-12-14 00:23",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Halvash reported that bus drivers and owners at Zahedan passenger terminal have been on strike since the morning of Friday, 20 Azar, protesting increased pressure, harassment, vehicle seizures, and heavy fines by law enforcement forces on roads outside Sistan and Baluchestan. The strike continued until the early hours of Saturday, 21 Azar, causing gatherings and confusion among many passengers at Zahedan passenger terminal.",
-        "time": "00:04",
-        "ts": 1797033896
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -665,14 +658,21 @@
         "text": "ISNA news agency published a video on Saturday, 21 Azar, showing a pickup truck stuck under a part of Karimkhan Bridge in Tehran. Similar cases of vehicles the size of a pickup truck getting stuck under Karimkhan Bridge had been reported earlier.",
         "time": "23:51",
         "ts": 1797119518
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Naif Al-Shammari, Iraq's defense minister, ordered all unofficial side roads in Kirkuk province to be blocked and called for action against oil smuggling and corruption at security checkpoints. The order was issued after Al-Shammari visited the Kirkuk operations command. He emphasized the importance of addressing violations and oil smuggling, stating that ISIS and oil smugglers share a common goal against Iraq.",
+        "time": "00:22",
+        "ts": 1797121352
       }
     ],
     "language": "en",
-    "packId": "20261212-113",
-    "sequence": 113,
+    "packId": "20261213-01",
+    "sequence": 1,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:53"
+    "updatedAt": "00:23"
   },
   "verified": true
 }
