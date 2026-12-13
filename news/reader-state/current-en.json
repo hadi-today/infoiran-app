@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261213-49 seq=49 exp=1797245676",
+      "advancedStatus": "pack_id=20261213-51 seq=51 exp=1797246325",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:54",
+      "lastChecked": "11:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-13",
-    "expiresAt": "2026-12-14 10:54",
+    "expiresAt": "2026-12-14 11:05",
     "items": [
       {
         "channel": "Iran International",
@@ -721,14 +721,28 @@
         "text": "The Financial Times wrote that with Gadi Eisenkot becoming the new Prime Minister of Israel, it is possible that the country will resort again to covert and intelligence operations to contain Iran's nuclear program instead of open war with the Islamic Republic. An interview with Babak Es-haqi, Iran International reporter.",
         "time": "10:53",
         "ts": 1797159201
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mehdi Chamran, head of Tehran City Council, called the gas shortage a \"gift from the Trump administration\" to the people. Masoud Pezeshkian said the enemy aims to draw people to the streets by targeting power plants and creating shortages of gas and electricity. These statements were made amid the ongoing energy and fuel crisis in Iran.",
+        "time": "10:58",
+        "ts": 1797159513
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Hossein Azadi, a Turkic (Azerbaijani) activist, was arrested today, Sunday 22 Azar 1405, by Intelligence Department agents in Miandoab and transferred to an unknown location. The arrest took place on Taleghani Street in Miandoab. This news was reported by HRANA news agency.",
+        "time": "11:00",
+        "ts": 1797159616
       }
     ],
     "language": "en",
-    "packId": "20261213-49",
-    "sequence": 49,
+    "packId": "20261213-51",
+    "sequence": 51,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:54"
+    "updatedAt": "11:05"
   },
   "verified": true
 }
