@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261213-63 seq=63 exp=1797252898",
+      "advancedStatus": "pack_id=20261213-64 seq=64 exp=1797253468",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:54",
+      "lastChecked": "13:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-13",
-    "expiresAt": "2026-12-14 12:54",
+    "expiresAt": "2026-12-14 13:04",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "A report has been published about a woman being killed by her husband in Arak. The case of this murder is under investigation and no information about the motive has been released so far.",
-        "time": "13:02",
-        "ts": 1797080556
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -763,14 +756,21 @@
         "text": "Today, a group of employees of the Tehran Regional Electricity Company held a protest gathering. These employees demand to change their employment status from administrative to labor.",
         "time": "12:52",
         "ts": 1797166372
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "According to received videos, a group of workers at the Rohina South Steel Factory in Dezful are on the second day of a strike on Sunday, 22 Azar. Their protest is about insufficient safety in the workplace and low wages, and they demanded the dismissal of the \"incompetent manager.\"",
+        "time": "13:03",
+        "ts": 1797167001
       }
     ],
     "language": "en",
-    "packId": "20261213-63",
-    "sequence": 63,
+    "packId": "20261213-64",
+    "sequence": 64,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:54"
+    "updatedAt": "13:04"
   },
   "verified": true
 }
