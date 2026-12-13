@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261213-65 seq=65 exp=1797254042",
+      "advancedStatus": "pack_id=20261213-66 seq=66 exp=1797254615",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:14",
+      "lastChecked": "13:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-13",
-    "expiresAt": "2026-12-14 13:14",
+    "expiresAt": "2026-12-14 13:23",
     "items": [
       {
         "channel": "Iran International",
@@ -770,14 +770,21 @@
         "text": "According to an ILNA report, a minimum-wage worker in 1405 needs about 104 years of saving to buy a 50-square-meter housing unit. Worker representatives say nearly 75% of workers lack personal housing, and housing costs in lower income deciles sometimes exceed 70% of monthly household income. Labor activists cite rising housing costs and insufficient wages as reasons for workers moving to marginal settlements and reducing their living standards.",
         "time": "13:11",
         "ts": 1797167475
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Reports from various provinces in Iran indicate hospital staff have not received salaries or insurance payments for three months. People in Tehran are buying food on credit, and private schools are charging full tuition despite poor online education quality. Khuzestan Steel Company stated production has dropped to zero, and workers at Polybaft Company complain about harsh working conditions.",
+        "time": "13:21",
+        "ts": 1797168084
       }
     ],
     "language": "en",
-    "packId": "20261213-65",
-    "sequence": 65,
+    "packId": "20261213-66",
+    "sequence": 66,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:14"
+    "updatedAt": "13:23"
   },
   "verified": true
 }
