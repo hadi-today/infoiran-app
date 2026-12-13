@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261213-106 seq=106 exp=1797272390",
+      "advancedStatus": "pack_id=20261213-107 seq=107 exp=1797273474",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:19",
+      "lastChecked": "18:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-13",
-    "expiresAt": "2026-12-14 18:19",
+    "expiresAt": "2026-12-14 18:37",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Israel Hayom reported a reduction in the estimated collapse time of Iran's economy from six months to three months. Meanwhile, the US reported a halt in Iran's oil exports to China, and the Financial Times reported an expansion of the Islamic Republic's naval attacks around Fujairah.",
-        "time": "18:28",
-        "ts": 1797100106
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mojtaba Yousefi, the representative of Ahvaz in the parliament, warned about the non-oil budget, saying it means \"committing suicide out of fear of death\" and emphasized that zero oil sales disrupt the budget for medicine and essential goods. He added that alternative methods would lead to inflation, deeper recession, and increased costs. Yousefi also reacted to officials' statements about the inability to break the naval blockade.",
-        "time": "18:29",
-        "ts": 1797100153
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -875,14 +861,21 @@
         "text": "Shokrallah Ahmadi, a teachers' union activist who was arrested by the security police in Nurabad Mamasani, was released today, Sunday, 22 Azar.",
         "time": "18:17",
         "ts": 1797185873
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Two days after the ceasefire was announced, soldiers received a message to report to the barracks. The previous training location was damaged and soldiers were transferred to another site. The duration of the training course was unclear, and even the end date of the service was not specified.",
+        "time": "18:33",
+        "ts": 1797186795
       }
     ],
     "language": "en",
-    "packId": "20261213-106",
-    "sequence": 106,
+    "packId": "20261213-107",
+    "sequence": 107,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:19"
+    "updatedAt": "18:37"
   },
   "verified": true
 }
