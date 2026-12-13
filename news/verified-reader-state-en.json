@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261213-25 seq=25 exp=1797236401",
+      "advancedStatus": "pack_id=20261213-26 seq=26 exp=1797237013",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:20",
+      "lastChecked": "08:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-13",
-    "expiresAt": "2026-12-14 08:20",
+    "expiresAt": "2026-12-14 08:30",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Ali Nikzad, Deputy Speaker of the Parliament and head of the central committee for the official 'Ten-Day Dawn' ceremonies, on Saturday, 21 Azar, referred to the killing of Qasem Soleimani and Ali Khamenei, spoke of a \"deep enmity\" with the United States and added: \"The revenge and grudge against America remain in our minds and we will never forget it.\"",
-        "time": "08:27",
-        "ts": 1797064062
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -658,14 +651,21 @@
         "text": "The interrogation session of Hadi Jamalipour, a political prisoner serving his sentence on bail, was held at the second interrogation branch of the Public and Revolutionary Prosecutor's Office in Birjand. He was charged with propaganda against the regime during this session and was released on bail after the session ended. This report was published by Harana News Agency.",
         "time": "08:18",
         "ts": 1797149937
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Telegram channel Daneshjuyan Motahed reported that the disciplinary committee of Farabi Faculty at the University of Tehran has issued an expulsion order for at least one student. At least 20 students have been summoned to the disciplinary committee in recent months, and the appeal committee session has not yet been held. The channel called for support from students and professors for the expelled student and warned about the consequences of the expulsion order.",
+        "time": "08:27",
+        "ts": 1797150429
       }
     ],
     "language": "en",
-    "packId": "20261213-25",
-    "sequence": 25,
+    "packId": "20261213-26",
+    "sequence": 26,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:20"
+    "updatedAt": "08:30"
   },
   "verified": true
 }
