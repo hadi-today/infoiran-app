@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261213-38 seq=38 exp=1797241665",
+      "advancedStatus": "pack_id=20261213-39 seq=39 exp=1797242280",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:47",
+      "lastChecked": "09:58",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-13",
-    "expiresAt": "2026-12-14 09:47",
+    "expiresAt": "2026-12-14 09:58",
     "items": [
       {
         "channel": "HRANA",
@@ -679,14 +679,21 @@
         "text": "Marca reported on Saturday night that Vinicius's close associates are trying to convince him to end his time at Real Madrid. The player still wants to continue at Madrid, but his close associates believe his future may be away from Bernabeu. Vinicius's place in Real Madrid's starting lineup is no longer guaranteed, and his close associates want him to consider a new project.",
         "time": "09:40",
         "ts": 1797154804
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Masoud Emami-Yeganeh, the governor of Ardabil, stated that providing sustainable drinking water for villages facing water stress is a priority for the province and said that funding has been secured for water supply projects in more than 600 villages. Ardabil province, with over 1,700 villages, has faced multiple problems in providing drinking water in recent years.",
+        "time": "09:54",
+        "ts": 1797155698
       }
     ],
     "language": "en",
-    "packId": "20261213-38",
-    "sequence": 38,
+    "packId": "20261213-39",
+    "sequence": 39,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:47"
+    "updatedAt": "09:58"
   },
   "verified": true
 }
