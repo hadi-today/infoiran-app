@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261213-36 seq=36 exp=1797241035",
+      "advancedStatus": "pack_id=20261213-37 seq=37 exp=1797241348",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:37",
+      "lastChecked": "09:42",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-13",
-    "expiresAt": "2026-12-14 09:37",
+    "expiresAt": "2026-12-14 09:42",
     "items": [
       {
         "channel": "HRANA",
@@ -672,14 +672,21 @@
         "text": "Videos received by Iran International show that the brother of the missing Siavash Mansouri Nejad speaks at his grave, saying his brother had a dream bigger than his personal life. This 30-year-old protester was killed on 19 Dey 1404 in Mehrshahr, Karaj.",
         "time": "09:33",
         "ts": 1797154382
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Marca reported on Saturday night that Vinicius's close associates are trying to convince him to end his time at Real Madrid. The player still wants to continue at Madrid, but his close associates believe his future may be away from Bernabeu. Vinicius's place in Real Madrid's starting lineup is no longer guaranteed, and his close associates want him to consider a new project.",
+        "time": "09:40",
+        "ts": 1797154804
       }
     ],
     "language": "en",
-    "packId": "20261213-36",
-    "sequence": 36,
+    "packId": "20261213-37",
+    "sequence": 37,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:37"
+    "updatedAt": "09:42"
   },
   "verified": true
 }
