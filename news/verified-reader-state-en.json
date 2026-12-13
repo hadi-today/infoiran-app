@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261213-39 seq=39 exp=1797242280",
+      "advancedStatus": "pack_id=20261213-40 seq=40 exp=1797242601",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:58",
+      "lastChecked": "10:03",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-13",
-    "expiresAt": "2026-12-14 09:58",
+    "expiresAt": "2026-12-14 10:03",
     "items": [
       {
         "channel": "HRANA",
@@ -686,14 +686,21 @@
         "text": "Masoud Emami-Yeganeh, the governor of Ardabil, stated that providing sustainable drinking water for villages facing water stress is a priority for the province and said that funding has been secured for water supply projects in more than 600 villages. Ardabil province, with over 1,700 villages, has faced multiple problems in providing drinking water in recent years.",
         "time": "09:54",
         "ts": 1797155698
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Today, Sunday 22 Azar, a number of dismissed workers from the contractor company Jahanpars at the second phase of the Ilam gas refinery project held a protest in front of the governor's office building in this city. These protesting workers demand the resolution of their employment status and the implementation of rulings issued by the labor dispute resolution authorities for the payment of overdue claims and their return to work.",
+        "time": "09:59",
+        "ts": 1797155979
       }
     ],
     "language": "en",
-    "packId": "20261213-39",
-    "sequence": 39,
+    "packId": "20261213-40",
+    "sequence": 40,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:58"
+    "updatedAt": "10:03"
   },
   "verified": true
 }
