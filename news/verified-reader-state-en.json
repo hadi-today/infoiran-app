@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261213-80 seq=80 exp=1797260536",
+      "advancedStatus": "pack_id=20261213-81 seq=81 exp=1797260836",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:02",
+      "lastChecked": "15:07",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-13",
-    "expiresAt": "2026-12-14 15:02",
+    "expiresAt": "2026-12-14 15:07",
     "items": [
       {
         "channel": "Iran International",
@@ -812,14 +812,21 @@
         "text": "A journalist from Iran reported from two fruit markets in Tehran about an unprecedented slump in the fruit market due to a decrease in people's purchasing power. According to the report, the price of bananas rose from 100,000 to 500,000 tomans per kilogram in one year. Rising living costs have forced many families to remove fruit from their shopping baskets.",
         "time": "15:01",
         "ts": 1797174079
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Iranian Football League Organization announced the date for the 108th match between Esteghlal and Persepolis. The match will be held on Wednesday, 14 Bahman 1405, but the host stadium has not yet been determined. Due to the renovation of Azadi Stadium, it is still unclear whether the match will take place in Tehran or another city.",
+        "time": "15:02",
+        "ts": 1797174135
       }
     ],
     "language": "en",
-    "packId": "20261213-80",
-    "sequence": 80,
+    "packId": "20261213-81",
+    "sequence": 81,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:02"
+    "updatedAt": "15:07"
   },
   "verified": true
 }
