@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261213-56 seq=56 exp=1797248436",
+      "advancedStatus": "pack_id=20261213-57 seq=57 exp=1797249371",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:40",
+      "lastChecked": "11:56",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-13",
-    "expiresAt": "2026-12-14 11:40",
+    "expiresAt": "2026-12-14 11:56",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "On Saturday, 21 Azar, more than 500 workers of Rohina South Dezful Steel Company went on strike and gathered in front of the factory area to protest the lack of workplace safety. In recent days, occupational accidents in this factory have led to the death and injury of three workers.",
-        "time": "11:45",
-        "ts": 1797075922
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -756,14 +749,21 @@
         "text": "A group of Social Security retirees held a protest today in front of the organization's buildings in the cities of Shush and Ahvaz. These retirees demand salary equalization, increased payments in line with inflation rates, removal of Social Security from government monopoly, and resolution of supplementary insurance issues to improve their healthcare services.",
         "time": "11:32",
         "ts": 1797161537
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The impeachment plan of Ahmad Meydari, Minister of Cooperatives, Labor, and Social Welfare, did not pass in the parliament on Sunday, 22 Azar, with 144 votes against, 116 votes in favor, and five abstentions, and he remained in his position. Masoud Pezeshkian said in the impeachment session that the enemy is waiting for internal conflicts to arise. Pezeshkian added that any decision made by the parliament will be implemented and that now is not the right time for impeachment.",
+        "time": "11:54",
+        "ts": 1797162865
       }
     ],
     "language": "en",
-    "packId": "20261213-56",
-    "sequence": 56,
+    "packId": "20261213-57",
+    "sequence": 57,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:40"
+    "updatedAt": "11:56"
   },
   "verified": true
 }
