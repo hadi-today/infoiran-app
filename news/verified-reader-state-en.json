@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261213-98 seq=98 exp=1797268276",
+      "advancedStatus": "pack_id=20261213-100 seq=100 exp=1797268541",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:11",
+      "lastChecked": "17:15",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-13",
-    "expiresAt": "2026-12-14 17:11",
+    "expiresAt": "2026-12-14 17:15",
     "items": [
       {
         "channel": "HRANA",
@@ -840,14 +840,28 @@
         "text": "Arsenal football team defeated Bournemouth 4-1 after six matches without a win and extended their lead at the top of the Premier League to six points. Martin Odegaard scored twice, and Kai Havertz and Bruno Guimaraes each scored once for Arsenal. With this victory, Arsenal reached 34 points from 15 matches and secured their place at the top of the Premier League table at Christmas.",
         "time": "16:54",
         "ts": 1797180843
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A defendant in the case of the murder of a 72-year-old man in the Pasdaran neighborhood of Tehran was sentenced to death by the Criminal Court One of Tehran Province.",
+        "time": "17:09",
+        "ts": 1797181791
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohammad Nahavandian, former head of Iran's Chamber of Commerce, said that in the past 40 years, foreign investment in the country has been less than two billion dollars. Nahavandian added that the multiplicity and constant changes of regulations cause economic insecurity, and establishing reliable judicial procedures and predictable economic policies that do not change with government changes is necessary to attract the trust of domestic and foreign investors.",
+        "time": "17:14",
+        "ts": 1797182083
       }
     ],
     "language": "en",
-    "packId": "20261213-98",
-    "sequence": 98,
+    "packId": "20261213-100",
+    "sequence": 100,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:11"
+    "updatedAt": "17:15"
   },
   "verified": true
 }
