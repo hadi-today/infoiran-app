@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-150 seq=150 exp=1797376086",
+      "advancedStatus": "pack_id=20261214-151 seq=151 exp=1797376541",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:08",
+      "lastChecked": "23:15",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 23:08",
+    "expiresAt": "2026-12-15 23:15",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mehdi Moslehi, an oil market expert, said Saudi Arabia has entered vital infrastructure and oil and gas industries in Syria. He added that despite years of military presence in Syria, the Islamic Republic has not been able to establish lasting influence. Moslehi said Riyadh is now seeking to expand its influence in Damascus through economic means.",
-        "time": "23:12",
-        "ts": 1797203560
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -896,14 +889,21 @@
         "text": "From Donald Trump's golden statue at his private golf club to Putin's virtual presence and Zelensky's absence, from US-China trade disputes to Trump's remarks about ending the war with the Islamic Republic, the first day of the G20 summit in Miami was accompanied by many controversies.",
         "time": "23:06",
         "ts": 1797289618
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Donald Trump said Turkey has abandoned the S-400 system and Washington and Ankara have reached an agreement on the sale of F-35 fighters. He added that Turkey wants a significant number of F-35s as well as F-16s, and negotiations on the number of these fighters continue. The Turkish presidency office said Recep Tayyip Erdogan expressed satisfaction with the progress of negotiations on Turkey's return to the F-35 fighter purchase program during his meeting with Trump.",
+        "time": "23:15",
+        "ts": 1797290102
       }
     ],
     "language": "en",
-    "packId": "20261214-150",
-    "sequence": 150,
+    "packId": "20261214-151",
+    "sequence": 151,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:08"
+    "updatedAt": "23:15"
   },
   "verified": true
 }
