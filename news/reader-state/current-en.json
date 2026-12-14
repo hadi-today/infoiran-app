@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-105 seq=105 exp=1797351945",
+      "advancedStatus": "pack_id=20261214-106 seq=106 exp=1797352208",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:25",
+      "lastChecked": "16:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 16:25",
+    "expiresAt": "2026-12-15 16:30",
     "items": [
       {
         "channel": "HRANA",
@@ -847,14 +847,21 @@
         "text": "Hours after Trump said in a meeting with the Saudi defense minister that he would likely soon end the Islamic Republic with a military attack, the IRGC attacked the US base in Kuwait with missiles and drones. At the same time, the head of the judiciary warned that the enemy seeks insecurity in Iran.",
         "time": "16:24",
         "ts": 1797265484
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Contrary to Iran's international commitments under the Convention on the Rights of the Child and obligations regarding the non-use of children in military affairs, 273 students from the counties of Gilan-e Gharb, Ajab Shir, Ravar, and Aradan were sent to the camp known as \"Rahian-e Noor.\"",
+        "time": "16:27",
+        "ts": 1797265627
       }
     ],
     "language": "en",
-    "packId": "20261214-105",
-    "sequence": 105,
+    "packId": "20261214-106",
+    "sequence": 106,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:25"
+    "updatedAt": "16:30"
   },
   "verified": true
 }
