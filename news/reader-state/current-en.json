@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-119 seq=119 exp=1797358398",
+      "advancedStatus": "pack_id=20261214-120 seq=120 exp=1797358664",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:13",
+      "lastChecked": "18:17",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 18:13",
+    "expiresAt": "2026-12-15 18:17",
     "items": [
       {
         "channel": "HRANA",
@@ -847,14 +847,21 @@
         "text": "Donald Trump said at the start of the G20 leaders' meeting in Miami that his administration is addressing common threats to global stability and prosperity, including preventing the Islamic Republic of Iran from acquiring nuclear weapons. Mohammed bin Salman emphasized the need to normalize ship passage in the Strait of Hormuz. Bloomberg reported that Saudi Arabia signed a \"letter of offer and acceptance\" to purchase up to 48 F-35 fighter jets.",
         "time": "18:09",
         "ts": 1797271750
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "At least 21 protest gatherings were held in Iran today, Monday 23 Azar. Complainants of the digital currency exchange \"OMP Finex\" gathered in front of the Justice Palace in Tehran. Additionally, retirees of telecommunications in several cities, residents of Al-Ghadir town in Ahvaz, and employees of the Toos thermal power plant in Mashhad held protests.",
+        "time": "18:16",
+        "ts": 1797272206
       }
     ],
     "language": "en",
-    "packId": "20261214-119",
-    "sequence": 119,
+    "packId": "20261214-120",
+    "sequence": 120,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:13"
+    "updatedAt": "18:17"
   },
   "verified": true
 }
