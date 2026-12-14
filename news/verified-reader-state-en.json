@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-86 seq=86 exp=1797344477",
+      "advancedStatus": "pack_id=20261214-87 seq=87 exp=1797344754",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:21",
+      "lastChecked": "14:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 14:21",
+    "expiresAt": "2026-12-15 14:25",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Italian police used water cannons to disperse protesters near the Colosseum in Rome on Saturday, December 12, during demonstrations against rising prices and the policies of Prime Minister Giorgia Meloni's government. Riot police tried to push back protesters with shields and batons, while some protesters threw incendiary materials and objects at the police. The gathering was organized by an independent labor union.",
-        "time": "14:21",
-        "ts": 1797171696
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -847,14 +840,21 @@
         "text": "On the fourteenth day of Hezbollah forces' protests against the Lebanese government, a representative of the group in parliament said protesters will not leave the streets until a solution is reached. At the same time, Hezbollah supporters blocked routes leading to the Central Bank and the Ministry of Interior in Beirut.",
         "time": "14:16",
         "ts": 1797257796
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The executive secretary of the Saveh Workers' House reported a shortage of specialist and subspecialist doctors at the Social Security hospital in this city and the absence of an MRI machine at Shahid Chamran Hospital. Davood Mirzaei stated that due to the lack of medical facilities, workers and retirees of Saveh and Zarandieh are forced to seek some medical services in other cities including Qom and Tehran. He said the shortage of doctors in specialized departments, radiology, and sonography has made access to medical services difficult for the working community.",
+        "time": "14:23",
+        "ts": 1797258214
       }
     ],
     "language": "en",
-    "packId": "20261214-86",
-    "sequence": 86,
+    "packId": "20261214-87",
+    "sequence": 87,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:21"
+    "updatedAt": "14:25"
   },
   "verified": true
 }
