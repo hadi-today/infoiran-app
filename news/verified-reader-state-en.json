@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-130 seq=130 exp=1797363151",
+      "advancedStatus": "pack_id=20261214-131 seq=131 exp=1797363624",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:32",
+      "lastChecked": "19:40",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 19:32",
+    "expiresAt": "2026-12-15 19:40",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Chinese researchers have created a very small oral capsule that can treat hangovers. This capsule converts alcohol into harmless acetate in the intestines before it enters the bloodstream and has reduced blood alcohol levels by up to 68% in tests on intoxicated mice over six hours. However, the researchers say more tests are needed to determine safety and efficacy before human use.",
-        "time": "19:36",
-        "ts": 1797190619
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -854,14 +847,21 @@
         "text": "A video shows that the mother of Ahmad Qasempour spoke at her son's birthday ceremony held at his grave, saying: \"My son, I am proud of you for being patriotic and caring for people.\" Ahmad Qasempour, 34 years old, was killed on 19 Dey 1404 in Fardis.",
         "time": "19:30",
         "ts": 1797276631
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Donald Trump spoke at the G20 opening in Doral, Florida, saying he wants to resolve the Iran issue and announced an agreement for a full ceasefire from December 26 to 28. He also hopes to reach an agreement with Xi Jinping on sending crude oil to China and said they are discussing AI restrictions.",
+        "time": "19:38",
+        "ts": 1797277111
       }
     ],
     "language": "en",
-    "packId": "20261214-130",
-    "sequence": 130,
+    "packId": "20261214-131",
+    "sequence": 131,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:32"
+    "updatedAt": "19:40"
   },
   "verified": true
 }
