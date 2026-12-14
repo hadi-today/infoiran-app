@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-13 seq=13 exp=1797310921",
+      "advancedStatus": "pack_id=20261214-14 seq=14 exp=1797311177",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "05:02",
+      "lastChecked": "05:06",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 05:02",
+    "expiresAt": "2026-12-15 05:06",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Japan announced it will raise its defense and security spending to about three percent of GDP by 2031. The United States welcomed this plan but called for increasing the share of direct military spending to three and a half percent.",
-        "time": "05:03",
-        "ts": 1797138196
-      },
-      {
-        "channel": "Vahid Online",
-        "language": "en",
-        "text": "According to the i24 news network, a protest in Tel Aviv against the new Israeli government led by Gadi Eisenkot on Saturday night, December 12, resulted in clashes with police and the arrest of 30 protesters. Israeli police used water cannons to disperse protesters who blocked the Ayalon highway, and four police officers were injured in the clashes. Benjamin Netanyahu supported the protests and described the new Israeli government as \"the most dangerous government in the history of this country.\"",
-        "time": "05:05",
-        "ts": 1797138344
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -847,14 +833,21 @@
         "text": "Wynet reported that the Israeli army intends to adjust emergency warnings and restrictions based on the threat level in each area after two rounds of war with the Islamic Republic and rocket attacks from Lebanon. The Home Front Command said implementing this policy depends on air defense capability, operational status, and threat level. This command has also developed a plan for 2027 to increase earthquake preparedness.",
         "time": "05:00",
         "ts": 1797224404
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Iranians living in Calgary, Canada, in their fifty-first weekly gathering in front of the city hall, demanded the halt of executions in Iran. Participants also commemorated the victims of the protests on 18 and 19 Dey and Majidreza Rahnavard.",
+        "time": "05:04",
+        "ts": 1797224699
       }
     ],
     "language": "en",
-    "packId": "20261214-13",
-    "sequence": 13,
+    "packId": "20261214-14",
+    "sequence": 14,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "05:02"
+    "updatedAt": "05:06"
   },
   "verified": true
 }
