@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-91 seq=91 exp=1797345767",
+      "advancedStatus": "pack_id=20261214-92 seq=92 exp=1797346033",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:42",
+      "lastChecked": "14:47",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 14:42",
+    "expiresAt": "2026-12-15 14:47",
     "items": [
       {
         "channel": "HRANA",
@@ -847,14 +847,21 @@
         "text": "A citizen sent a video to Iran International saying that on Sunday, 22 Azar, water was cut off for hours in their residential area in Mashhad.",
         "time": "14:33",
         "ts": 1797258828
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Hansi Flick, Barcelona's coach, warned about the possibility of an upset by Real Zaragoza before their Copa del Rey round of 32 match and called for his players to have the mindset of a semifinal match. He said they must show from the start that they are a strong team and emphasized their goal to win the Copa del Rey. Flick did not name the starting goalkeeper and highlighted the importance of fighting spirit in this match.",
+        "time": "14:42",
+        "ts": 1797259376
       }
     ],
     "language": "en",
-    "packId": "20261214-91",
-    "sequence": 91,
+    "packId": "20261214-92",
+    "sequence": 92,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:42"
+    "updatedAt": "14:47"
   },
   "verified": true
 }
