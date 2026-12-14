@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-60 seq=60 exp=1797333647",
+      "advancedStatus": "pack_id=20261214-61 seq=61 exp=1797333901",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:20",
+      "lastChecked": "11:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 11:20",
+    "expiresAt": "2026-12-15 11:25",
     "items": [
       {
         "channel": "Iran International",
@@ -814,6 +814,13 @@
         "ts": 1797246434
       },
       {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Today, a group of complainants of the digital currency exchange \"OMP Finex\" held a protest in front of the Judiciary Palace in Tehran against the exchange's failure to pay their money.",
+        "time": "11:16",
+        "ts": 1797246988
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "Mohammad Mosallaipour, head of the Wrestling Federation referees commission, announced a two-month suspension for the judge and the mat chairman of the 70 kg final match between Abbas Ebrahimzadeh and Ali Akbar Fazli, stating this error did not affect the final team match result. Mosallaipour explained the move was executed within legal time and could only be precisely judged through challenge camera review, but Esteghlal had already lost its challenge and the jury could not review the footage. Regarding controversial scenes involving Younes Emami and Fariborz Babaei, it was said both could have been disqualified, but it was decided to overlook this considering the match conditions and common international competition practice.",
@@ -822,11 +829,11 @@
       }
     ],
     "language": "en",
-    "packId": "20261214-60",
-    "sequence": 60,
+    "packId": "20261214-61",
+    "sequence": 61,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:20"
+    "updatedAt": "11:25"
   },
   "verified": true
 }
