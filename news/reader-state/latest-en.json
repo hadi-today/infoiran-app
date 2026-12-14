@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-39 seq=39 exp=1797326804",
+      "advancedStatus": "pack_id=20261214-40 seq=40 exp=1797327318",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:26",
+      "lastChecked": "09:35",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 09:26",
+    "expiresAt": "2026-12-15 09:35",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Videos received by Iran International show that the brother of the missing Siavash Mansouri Nejad speaks at his grave, saying his brother had a dream bigger than his personal life. This 30-year-old protester was killed on 19 Dey 1404 in Mehrshahr, Karaj.",
-        "time": "09:33",
-        "ts": 1797154382
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -854,14 +847,21 @@
         "text": "Morteza Kazemian, a member of Iran International's editorial team, said Donald Trump's remarks about the possibility of the US starting an offensive operation against the positions of the Islamic Republic to finish the job do not necessarily mean a definite attack will begin in the short term. He added that it cannot be said with certainty that a possible US military attack would be similar to the forty-day war.",
         "time": "09:23",
         "ts": 1797240186
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Leaders of the G20 countries arrived in Miami to participate in the summit. Sergey Lavrov, Russia's foreign minister, is representing Russia instead of Vladimir Putin, and Putin is expected to speak via video link. Xi Jinping met with Merz and EU leaders on the sidelines to discuss economic relations, the Ukraine war, and international cooperation.",
+        "time": "09:33",
+        "ts": 1797240797
       }
     ],
     "language": "en",
-    "packId": "20261214-39",
-    "sequence": 39,
+    "packId": "20261214-40",
+    "sequence": 40,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:26"
+    "updatedAt": "09:35"
   },
   "verified": true
 }
