@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-118 seq=118 exp=1797358139",
+      "advancedStatus": "pack_id=20261214-119 seq=119 exp=1797358398",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:08",
+      "lastChecked": "18:13",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 18:08",
+    "expiresAt": "2026-12-15 18:13",
     "items": [
       {
         "channel": "HRANA",
@@ -840,14 +840,21 @@
         "text": "The head of the Coordination Council of Islamic Labor Councils in Ilam province reported a nearly two-thirds reduction in the salaries of hospital staff under the coverage of the contracting company \"Avasalamat\" in this province. He stated that these workers also have outstanding claims and that labor follow-ups in the province have so far been unsuccessful.",
         "time": "18:05",
         "ts": 1797271535
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Donald Trump said at the start of the G20 leaders' meeting in Miami that his administration is addressing common threats to global stability and prosperity, including preventing the Islamic Republic of Iran from acquiring nuclear weapons. Mohammed bin Salman emphasized the need to normalize ship passage in the Strait of Hormuz. Bloomberg reported that Saudi Arabia signed a \"letter of offer and acceptance\" to purchase up to 48 F-35 fighter jets.",
+        "time": "18:09",
+        "ts": 1797271750
       }
     ],
     "language": "en",
-    "packId": "20261214-118",
-    "sequence": 118,
+    "packId": "20261214-119",
+    "sequence": 119,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:08"
+    "updatedAt": "18:13"
   },
   "verified": true
 }
