@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-24 seq=24 exp=1797319739",
+      "advancedStatus": "pack_id=20261214-25 seq=25 exp=1797319753",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:28",
+      "lastChecked": "07:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 07:28",
+    "expiresAt": "2026-12-15 07:29",
     "items": [
       {
         "channel": "Iran International",
@@ -868,14 +868,21 @@
         "text": "A citizen sent a video to Iran International saying that the price of a package of powdered milk has increased from 320,000 tomans to 508,000 tomans, and each package only provides enough food for a baby for two days.",
         "time": "07:24",
         "ts": 1797233069
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Special representatives of Iran, Pakistan, China, and Russia are meeting today in Tehran to discuss the latest political, security, and economic developments in Afghanistan.",
+        "time": "07:25",
+        "ts": 1797233118
       }
     ],
     "language": "en",
-    "packId": "20261214-24",
-    "sequence": 24,
+    "packId": "20261214-25",
+    "sequence": 25,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:28"
+    "updatedAt": "07:29"
   },
   "verified": true
 }
