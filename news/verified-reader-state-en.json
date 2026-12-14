@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-49 seq=49 exp=1797330102",
+      "advancedStatus": "pack_id=20261214-50 seq=50 exp=1797330355",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:21",
+      "lastChecked": "10:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 10:21",
+    "expiresAt": "2026-12-15 10:25",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Alaeddin Boroujerdi, a member of the National Security and Foreign Policy Commission of the Islamic Consultative Assembly, said on Sunday, 22 Azar, that the continuation of the naval blockade is unacceptable. He added that setting the end time for this situation is among the responsibilities of the Supreme National Security Council.",
-        "time": "10:22",
-        "ts": 1797157375
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -826,14 +819,21 @@
         "text": "On Monday, 23 Azar, a group of retired telecommunications workers held a protest in Kermanshah and Sanandaj. The retirees demanded the implementation of regulation 89/24, enforcement of Administrative Justice Court ruling 9235, salary adjustments, and attention to their livelihood and medical issues.",
         "time": "10:13",
         "ts": 1797243203
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Qobad Moradi, head of the Communicable Diseases Management Center at the Ministry of Health, said that the number of 80 influenza victims is \"not a very large number.\" These remarks have faced angry reactions from citizens. One Iran International viewer considered these statements a sign of the Islamic Republic's disregard for human lives.",
+        "time": "10:21",
+        "ts": 1797243676
       }
     ],
     "language": "en",
-    "packId": "20261214-49",
-    "sequence": 49,
+    "packId": "20261214-50",
+    "sequence": 50,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:21"
+    "updatedAt": "10:25"
   },
   "verified": true
 }
