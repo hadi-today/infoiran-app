@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-62 seq=62 exp=1797334167",
+      "advancedStatus": "pack_id=20261214-63 seq=63 exp=1797334419",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:29",
+      "lastChecked": "11:33",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 11:29",
+    "expiresAt": "2026-12-15 11:33",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Videos published on social media show that a group of protesting retirees came to the streets on Sunday, 22 Azar, in Isfahan, Kermanshah, Tehran, and Ahvaz to pursue their demands, chanting slogans such as \"Enough warmongering, our tables are empty.\"",
-        "time": "11:32",
-        "ts": 1797161522
-      },
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "A group of Social Security retirees held a protest today in front of the organization's buildings in the cities of Shush and Ahvaz. These retirees demand salary equalization, increased payments in line with inflation rates, removal of Social Security from government monopoly, and resolution of supplementary insurance issues to improve their healthcare services.",
-        "time": "11:32",
-        "ts": 1797161537
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -833,14 +819,21 @@
         "text": "Babak Khatami, a pediatrician, says that the death of 80 people due to influenza is not a small number and that weakness in vaccination has increased the community's vulnerability. He says controlling an infectious disease is not possible solely with health recommendations.",
         "time": "11:27",
         "ts": 1797247670
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Mostafa Moradi, detained during the protests of Dey 1404, is serving his sentence in Greater Tehran Prison. He was previously sentenced to 20 years in prison by Branch 26 of the Tehran Revolutionary Court. His case has been referred to the Supreme Court, and no result has been announced yet.",
+        "time": "11:28",
+        "ts": 1797247682
       }
     ],
     "language": "en",
-    "packId": "20261214-62",
-    "sequence": 62,
+    "packId": "20261214-63",
+    "sequence": 63,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:29"
+    "updatedAt": "11:33"
   },
   "verified": true
 }
