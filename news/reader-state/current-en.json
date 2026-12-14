@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-37 seq=37 exp=1797326044",
+      "advancedStatus": "pack_id=20261214-39 seq=39 exp=1797326804",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:14",
+      "lastChecked": "09:26",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 09:14",
+    "expiresAt": "2026-12-15 09:26",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Recep Tayyip Erdoğan and the Prime Minister of Italy will travel to the United States in the coming days to meet with Donald Trump. These meetings will take place on the sidelines of the G20 summit in Miami.",
-        "time": "09:23",
-        "ts": 1797153814
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mehdi Chamran, head of Tehran City Council, confirmed the ongoing gas shortage in the country on Sunday, 22 Azar, and described it as a \"gift from the Trump administration\" to the Iranian people. He said the gas production shortage is being compensated and shutting down the country is not a solution to this problem.",
-        "time": "09:23",
-        "ts": 1797153830
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -854,14 +840,28 @@
         "text": "Citizens report widespread gas and power outages in various cities to Iran International's media bot. According to the audience, the cooling of homes due to gas cuts has forced them to seek oil heaters and Aladdin lamps in pawnshops. They also say that electricity and internet are cut off at certain hours simultaneously with the spread of influenza and the shift to remote schooling in schools and universities.",
         "time": "09:10",
         "ts": 1797239405
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Hossein Jangi, the observer of the controversial match between Fajr Sepasi and Tractor teams, denied racist slogans at Shiraz stadium and said the insults against Shoja Khalilzadeh lasted only a few seconds and there was no need to stop the match. He added that before the start of the game, the match was delayed for three minutes due to insults and the atmosphere calmed down after a loudspeaker warning. The spokesperson of the Football League said the observer should have stopped the match but did not do so.",
+        "time": "09:21",
+        "ts": 1797240086
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Morteza Kazemian, a member of Iran International's editorial team, said Donald Trump's remarks about the possibility of the US starting an offensive operation against the positions of the Islamic Republic to finish the job do not necessarily mean a definite attack will begin in the short term. He added that it cannot be said with certainty that a possible US military attack would be similar to the forty-day war.",
+        "time": "09:23",
+        "ts": 1797240186
       }
     ],
     "language": "en",
-    "packId": "20261214-37",
-    "sequence": 37,
+    "packId": "20261214-39",
+    "sequence": 39,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:14"
+    "updatedAt": "09:26"
   },
   "verified": true
 }
