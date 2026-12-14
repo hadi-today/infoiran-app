@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261214-23 seq=23 exp=1797319241",
+      "advancedStatus": "pack_id=20261214-24 seq=24 exp=1797319739",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:20",
+      "lastChecked": "07:28",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-14",
-    "expiresAt": "2026-12-15 07:20",
+    "expiresAt": "2026-12-15 07:28",
     "items": [
       {
         "channel": "Iran International",
@@ -861,14 +861,21 @@
         "text": "Andy Burnham, the Prime Minister of the UK, said the government is almost certain that Russia's Federal Security Service carried out a cyberattack on the UK's energy sector in June. London sanctioned the cyber unit of this Russian agency and stated the attack had limited impact. The Russian embassy in London said Moscow has no plans or intent to attack the UK.",
         "time": "07:19",
         "ts": 1797232783
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International saying that the price of a package of powdered milk has increased from 320,000 tomans to 508,000 tomans, and each package only provides enough food for a baby for two days.",
+        "time": "07:24",
+        "ts": 1797233069
       }
     ],
     "language": "en",
-    "packId": "20261214-23",
-    "sequence": 23,
+    "packId": "20261214-24",
+    "sequence": 24,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:20"
+    "updatedAt": "07:28"
   },
   "verified": true
 }
