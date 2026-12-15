@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-31 seq=31 exp=1797411072",
+      "advancedStatus": "pack_id=20261215-32 seq=32 exp=1797411521",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:51",
+      "lastChecked": "08:58",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 08:51",
+    "expiresAt": "2026-12-16 08:58",
     "items": [
       {
         "channel": "Iran International",
@@ -889,14 +889,21 @@
         "text": "Nima Rasoulzadeh, a citizen from Miandoab, has been detained for more than 140 days and remains in an uncertain situation in one of the security detention centers in Urmia.",
         "time": "08:48",
         "ts": 1797324485
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Ali Rahimi, CEO of Tehran Taxi Organization, announced that the fare for ordinary taxis, vans, and electric taxis will increase by 20% from Saturday, 28 Azar. This is the second taxi fare increase this year. The fare for urban taxis in Tehran had increased by an average of 50% at the beginning of the year, and with the resolution on Tuesday, 24 Azar, taxi fares will be 70% higher than last year in total.",
+        "time": "08:55",
+        "ts": 1797324953
       }
     ],
     "language": "en",
-    "packId": "20261215-31",
-    "sequence": 31,
+    "packId": "20261215-32",
+    "sequence": 32,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:51"
+    "updatedAt": "08:58"
   },
   "verified": true
 }
