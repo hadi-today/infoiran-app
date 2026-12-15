@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-40 seq=40 exp=1797415321",
+      "advancedStatus": "pack_id=20261215-41 seq=41 exp=1797415536",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:02",
+      "lastChecked": "10:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 10:02",
+    "expiresAt": "2026-12-16 10:05",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mahtab Gholizadeh, an economic journalist, says that consumption management measures at best compensate for only seven percent of Iran's gas deficit. She says the gas crisis quickly leads to an electricity crisis and subsequently to a fuel crisis.",
-        "time": "10:04",
-        "ts": 1797242680
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -882,14 +875,21 @@
         "text": "Israeli army fighter jets targeted Hezbollah's underground facilities in the Beqaa region of Lebanon last night. These attacks were carried out after identifying Hezbollah forces' movements in weapons storage and missile production centers. The Israeli army stated the operation's goal was to prevent the rebuilding of this group's armament capabilities.",
         "time": "09:58",
         "ts": 1797328724
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Donald Trump, President of the United States, introduced Alex Karp, CEO of Palantir, to Xi Jinping, President of China, at the G20 leaders' dinner on Monday, December 14. Karp has repeatedly criticized China and called it the main competitor of the US in artificial intelligence and technology. He also opposed inviting China to the UK AI summit in 1402.",
+        "time": "10:03",
+        "ts": 1797329007
       }
     ],
     "language": "en",
-    "packId": "20261215-40",
-    "sequence": 40,
+    "packId": "20261215-41",
+    "sequence": 41,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:02"
+    "updatedAt": "10:05"
   },
   "verified": true
 }
