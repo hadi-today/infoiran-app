@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-89 seq=89 exp=1797435738",
+      "advancedStatus": "pack_id=20261215-90 seq=90 exp=1797436193",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:42",
+      "lastChecked": "15:49",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 15:42",
+    "expiresAt": "2026-12-16 15:49",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "The temporary detention order of Amir Salar Davoodi, a detained lawyer, was extended for the third time by Branch 11 of the Isfahan Prosecutor's Office. This was reported by the HRANA news agency. On Monday, 23 Azar 1405, Amir Salar Davoodi was transferred with leg and handcuffs to Branch 11 of the Isfahan Prosecutor's Office, where the extension of his temporary detention was notified to him.",
-        "time": "15:42",
-        "ts": 1797262970
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Media in Iran report an increase in the prices of various types of meat and a sharp decline in demand for purchasing it. The head of the country's livestock supply council told ILNA that despite an increase in meat reserves compared to last year, the price surge has caused a decrease in consumption and a recession in the market.",
-        "time": "15:48",
-        "ts": 1797263335
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -840,14 +826,21 @@
         "text": "Jafar Shahamat, director general of road maintenance and transportation in Khorasan Razavi, announced that according to forensic statistics, 587 people have died in intercity and road traffic accidents in this province during the first eight months of the current year. He also stated that traffic accidents on rural and secondary roads in the province have increased compared to the same period last year, and 22% of villages with more than 20 households still lack paved roads.",
         "time": "15:41",
         "ts": 1797349267
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A number of workers at Shadgan Steel Company protested today, Tuesday 24 Azar, against livelihood problems and the method of calculating their received wages, gathering in front of the management building of the company.",
+        "time": "15:45",
+        "ts": 1797349539
       }
     ],
     "language": "en",
-    "packId": "20261215-89",
-    "sequence": 89,
+    "packId": "20261215-90",
+    "sequence": 90,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:42"
+    "updatedAt": "15:49"
   },
   "verified": true
 }
