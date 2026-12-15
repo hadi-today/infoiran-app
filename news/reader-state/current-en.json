@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-112 seq=112 exp=1797444625",
+      "advancedStatus": "pack_id=20261215-113 seq=113 exp=1797444848",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:10",
+      "lastChecked": "18:14",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 18:10",
+    "expiresAt": "2026-12-16 18:14",
     "items": [
       {
         "channel": "HRANA",
@@ -889,14 +889,21 @@
         "text": "The Islamic Republic is engaged in an increasing and intense campaign to target vessels in the Strait of Hormuz and its surrounding waterways. The main focus of recent Iranian attacks is the area under American protection located on the southern edge of the Strait of Hormuz. This area is within Omani coastal waters.",
         "time": "18:05",
         "ts": 1797357939
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A prisoner previously sentenced to death was spared the death penalty after the victim's family pardoned him.",
+        "time": "18:11",
+        "ts": 1797358292
       }
     ],
     "language": "en",
-    "packId": "20261215-112",
-    "sequence": 112,
+    "packId": "20261215-113",
+    "sequence": 113,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:10"
+    "updatedAt": "18:14"
   },
   "verified": true
 }
