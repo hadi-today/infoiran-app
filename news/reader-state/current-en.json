@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-110 seq=110 exp=1797443885",
+      "advancedStatus": "pack_id=20261215-111 seq=111 exp=1797444129",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:58",
+      "lastChecked": "18:02",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 17:58",
+    "expiresAt": "2026-12-16 18:02",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Two fuel carriers from Khaf who were injured due to a police shooting and a car overturn and fire died after eight days from the severity of their injuries.",
-        "time": "18:00",
-        "ts": 1797271242
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -903,14 +896,21 @@
         "text": "The 34th Independent Marine Brigade of Ukraine, \"Borysfen,\" announced that it transferred a man from the Russian-occupied city of Olshky to Kherson under Ukrainian control using a heavy drone. The man, identified as Denis, had lived under Russian occupation in Olshky for nearly four years. This is the first time a drone has been used to rescue a person from the frontline in the Kherson front.",
         "time": "17:55",
         "ts": 1797357307
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Tehran authorities have banned the production, sale, and possession of gold jewelry bearing the Lion and Sun emblem. The Tehran Gold and Jewelry Union informed businesses that gold items with the Lion and Sun or Pahlavi symbols must be removed from shops and violators will be dealt with. The union head said the decision was made after field inspections and reports of increased production of such jewelry in the market.",
+        "time": "17:57",
+        "ts": 1797357465
       }
     ],
     "language": "en",
-    "packId": "20261215-110",
-    "sequence": 110,
+    "packId": "20261215-111",
+    "sequence": 111,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:58"
+    "updatedAt": "18:02"
   },
   "verified": true
 }
