@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-126 seq=126 exp=1797449191",
+      "advancedStatus": "pack_id=20261215-128 seq=128 exp=1797449407",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:26",
+      "lastChecked": "19:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 19:26",
+    "expiresAt": "2026-12-16 19:30",
     "items": [
       {
         "channel": "Iran International",
@@ -903,14 +903,28 @@
         "text": "Iran International reported that an audio version of Cheshmandaz about dangerous plans of the Iranian government for a preemptive attack on the United States has been released.",
         "time": "19:07",
         "ts": 1797361661
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohammad Mashinchian in episode 27 of Chortakeh examines the role of gas wastage, limited storage capacity, and pressure drop in South Pars in the winter gas shortage. Gas production in Iran and China is close, but Iran wastes 24 times more gas than China. Gas supplies 70% of Iran's energy and 8% of China's energy.",
+        "time": "19:25",
+        "ts": 1797362744
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Espanyol football players entered the field with 11 stray dogs last night before the match against Celta Vigo for the fourth consecutive year. The Espanyol club called these dogs \"the most special and lovable guests.\" This action was in line with the annual campaign to support stray animals and encourage people to adopt them.",
+        "time": "19:26",
+        "ts": 1797362808
       }
     ],
     "language": "en",
-    "packId": "20261215-126",
-    "sequence": 126,
+    "packId": "20261215-128",
+    "sequence": 128,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:26"
+    "updatedAt": "19:30"
   },
   "verified": true
 }
