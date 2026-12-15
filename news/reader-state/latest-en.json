@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-129 seq=129 exp=1797449647",
+      "advancedStatus": "pack_id=20261215-130 seq=130 exp=1797449876",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:34",
+      "lastChecked": "19:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 19:34",
+    "expiresAt": "2026-12-16 19:37",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "A report has been published about the execution of three prisoners in Kashmar, Aligudarz, and Bojnord prisons. These prisoners were sentenced to death on charges related to drug crimes and murder. Their identities have been confirmed as Ahmad Ebrahimzadeh, Morteza Hajiali, and Rahmatollah Nateghi.",
-        "time": "19:36",
-        "ts": 1797277001
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -917,14 +910,21 @@
         "text": "A merchant calculates the price of a single pistachio based on its weight in a video, which amounts to 6,610 tomans.",
         "time": "19:32",
         "ts": 1797363157
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A cafe restaurant in Shahroud was sealed by order of the Public Places Supervision Department. This business unit was sealed due to customers not observing mandatory hijab. The Kourosh fast-food cafe in Shahroud was prevented from continuing its activities.",
+        "time": "19:35",
+        "ts": 1797363325
       }
     ],
     "language": "en",
-    "packId": "20261215-129",
-    "sequence": 129,
+    "packId": "20261215-130",
+    "sequence": 130,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:34"
+    "updatedAt": "19:37"
   },
   "verified": true
 }
