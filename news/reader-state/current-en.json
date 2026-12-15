@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-24 seq=24 exp=1797407683",
+      "advancedStatus": "pack_id=20261215-25 seq=25 exp=1797407705",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:54",
+      "lastChecked": "07:55",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 07:54",
+    "expiresAt": "2026-12-16 07:55",
     "items": [
       {
         "channel": "HRANA",
@@ -861,14 +861,21 @@
         "text": "The Iranian national taekwondo team finished as runner-up in the mixed section of the World Cup in Wuxi, China, losing to the host in the final and winning a $10,000 prize. China became the champion and received a $20,000 prize. Uzbekistan secured third place.",
         "time": "07:53",
         "ts": 1797321223
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Rouhollah Rahimpour said G20 members agree on the consequences of insecurity in the Strait of Hormuz for the global economy, but their main disagreement is over ending this situation through military pressure and deterrence or political negotiation and agreement. He said Trump's policy towards the Islamic Republic is based on increasing the costs of continuing confrontation with the US so that the regime agrees to negotiate and accept Washington's conditions.",
+        "time": "07:53",
+        "ts": 1797321232
       }
     ],
     "language": "en",
-    "packId": "20261215-24",
-    "sequence": 24,
+    "packId": "20261215-25",
+    "sequence": 25,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:54"
+    "updatedAt": "07:55"
   },
   "verified": true
 }
