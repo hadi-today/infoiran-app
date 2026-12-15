@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-39 seq=39 exp=1797415299",
+      "advancedStatus": "pack_id=20261215-40 seq=40 exp=1797415321",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:01",
+      "lastChecked": "10:02",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 10:01",
+    "expiresAt": "2026-12-16 10:02",
     "items": [
       {
         "channel": "Iran International",
@@ -875,14 +875,21 @@
         "text": "According to Iranian media, TVI Bifuma, the Congolese striker of Persepolis, faces a six-month suspension risk from FIFA due to non-payment of 350,000 euros owed to his former agent. The former agent filed a complaint to FIFA, which ruled Bifuma must pay 350,000 euros. Bifuma used the recent Persepolis training break to travel to the UAE to seek his former agent's consent.",
         "time": "09:58",
         "ts": 1797328723
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Israeli army fighter jets targeted Hezbollah's underground facilities in the Beqaa region of Lebanon last night. These attacks were carried out after identifying Hezbollah forces' movements in weapons storage and missile production centers. The Israeli army stated the operation's goal was to prevent the rebuilding of this group's armament capabilities.",
+        "time": "09:58",
+        "ts": 1797328724
       }
     ],
     "language": "en",
-    "packId": "20261215-39",
-    "sequence": 39,
+    "packId": "20261215-40",
+    "sequence": 40,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:01"
+    "updatedAt": "10:02"
   },
   "verified": true
 }
