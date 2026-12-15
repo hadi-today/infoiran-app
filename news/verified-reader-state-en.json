@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-29 seq=29 exp=1797409952",
+      "advancedStatus": "pack_id=20261215-30 seq=30 exp=1797410629",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:32",
+      "lastChecked": "08:43",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 08:32",
+    "expiresAt": "2026-12-16 08:43",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video to Iran International showing part of the Sarkheh Hesar National Park in Tehran and said many trees in this park are dry and have been cut down.",
-        "time": "08:32",
-        "ts": 1797237166
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -882,14 +875,21 @@
         "text": "A video shows that agents of the Islamic Republic prevented the birthday ceremony of Meysam Nouri at the grave in Emamzadeh Ebrahim, Haftshuyeh village, Isfahan. The video is from the 5th of Azar and Meysam Nouri's father was summoned to the intelligence office and given a pledge. Meysam Nouri, 26 years old, was killed on 19 Dey 1404 in Isfahan.",
         "time": "08:30",
         "ts": 1797323450
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "BBC Sport has reported on the phenomenon of \"positionless\" players in modern football. These players appear simultaneously in defense, midfield, and attack, altering traditional definitions of player positions. In today's football, players have specific roles but their positions on the field change depending on the game situation.",
+        "time": "08:40",
+        "ts": 1797324057
       }
     ],
     "language": "en",
-    "packId": "20261215-29",
-    "sequence": 29,
+    "packId": "20261215-30",
+    "sequence": 30,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:32"
+    "updatedAt": "08:43"
   },
   "verified": true
 }
