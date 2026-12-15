@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-01 seq=1 exp=1797379241",
+      "advancedStatus": "pack_id=20261215-02 seq=2 exp=1797379480",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:00",
+      "lastChecked": "00:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 00:00",
+    "expiresAt": "2026-12-16 00:04",
     "items": [
       {
         "channel": "Iran International",
@@ -889,14 +889,21 @@
         "text": "Mohammed bin Salman, Crown Prince of Saudi Arabia, on Monday, December 14, called for securing freedom of navigation in the Strait of Hormuz and the Bab el-Mandeb Strait during a G20 meeting and emphasized Saudi Arabia's insistence on restoring navigation to the status before February 28. He described freedom of navigation and energy market stability as key pillars of global economic stability and said recent developments have increased costs of energy, food, and financing. The Crown Prince also called for collective action to counter increasing threats to economic growth and for greater transparency in debt repayment.",
         "time": "00:00",
         "ts": 1797292807
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The UK Maritime Trade Operations center announced that on Monday evening, an oil tanker passing through the Strait of Hormuz near Khasab, Oman, was hit by an unidentified projectile. According to the center, the crew of the tanker are safe and the vessel continued its route without significant damage.",
+        "time": "00:03",
+        "ts": 1797292989
       }
     ],
     "language": "en",
-    "packId": "20261215-01",
-    "sequence": 1,
+    "packId": "20261215-02",
+    "sequence": 2,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:00"
+    "updatedAt": "00:04"
   },
   "verified": true
 }
