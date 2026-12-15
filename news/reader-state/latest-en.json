@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-114 seq=114 exp=1797445074",
+      "advancedStatus": "pack_id=20261215-115 seq=115 exp=1797445309",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:17",
+      "lastChecked": "18:21",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 18:17",
+    "expiresAt": "2026-12-16 18:21",
     "items": [
       {
         "channel": "Iran International",
@@ -889,14 +889,21 @@
         "text": "The prosecutor of Nahavand reported the arrest of several individuals in this city for reasons including an attack on the office of the city's Friday Imam and the destruction of banners installed in the city. According to him, these individuals were transferred to prison after their arrest.",
         "time": "18:16",
         "ts": 1797358571
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The executive deputy of Masoud Pezeshkian announced the approval of a 60% salary increase by the Cabinet but did not specify the implementation time or the groups covered. This decision was made in an extraordinary Cabinet meeting upon Pezeshkian's proposal. The teachers' union channel reacted to the salary increase being less than the inflation rate, saying people will be poorer next year.",
+        "time": "18:19",
+        "ts": 1797358793
       }
     ],
     "language": "en",
-    "packId": "20261215-114",
-    "sequence": 114,
+    "packId": "20261215-115",
+    "sequence": 115,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:17"
+    "updatedAt": "18:21"
   },
   "verified": true
 }
