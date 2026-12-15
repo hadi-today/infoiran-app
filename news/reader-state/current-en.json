@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-35 seq=35 exp=1797413315",
+      "advancedStatus": "pack_id=20261215-36 seq=36 exp=1797413766",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:28",
+      "lastChecked": "09:36",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 09:28",
+    "expiresAt": "2026-12-16 09:36",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Leaders of the G20 countries arrived in Miami to participate in the summit. Sergey Lavrov, Russia's foreign minister, is representing Russia instead of Vladimir Putin, and Putin is expected to speak via video link. Xi Jinping met with Merz and EU leaders on the sidelines to discuss economic relations, the Ukraine war, and international cooperation.",
-        "time": "09:33",
-        "ts": 1797240797
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -875,14 +868,21 @@
         "text": "Donald Trump, the President of the United States, along with his wife Melania, welcomed Sergey Lavrov, the Russian Foreign Minister, at the Mar-a-Lago residence in Florida. At the same time, several world leaders including the Prime Minister of Canada, the President of Turkey, and the Prime Minister of the United Kingdom also arrived at the residence to attend a dinner banquet. This event took place during the G20 summit.",
         "time": "09:25",
         "ts": 1797326742
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International showing extensive tree cutting in the Abpari forest in Mazandaran province and said: \"They have marked trees throughout this forest to cut them down.\"",
+        "time": "09:33",
+        "ts": 1797327232
       }
     ],
     "language": "en",
-    "packId": "20261215-35",
-    "sequence": 35,
+    "packId": "20261215-36",
+    "sequence": 36,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:28"
+    "updatedAt": "09:36"
   },
   "verified": true
 }
