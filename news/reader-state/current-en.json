@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-49 seq=49 exp=1797418678",
+      "advancedStatus": "pack_id=20261215-51 seq=51 exp=1797419557",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:57",
+      "lastChecked": "11:12",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 10:57",
+    "expiresAt": "2026-12-16 11:12",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Fatemeh Sepahri, a political prisoner in Vakilabad Prison in Mashhad, is deprived of specialized medical care despite multiple illnesses including heart disease and the need for surgery. Judicial and security officials have refused to transfer her to medical centers and oppose her medical leave. Her brother stated that Fatemeh's physical condition is very concerning and her treatment remains incomplete.",
-        "time": "11:07",
-        "ts": 1797246434
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -875,14 +868,28 @@
         "text": "Recep Tayyip Erdoğan, President of Turkey, during a group photo of G20 leaders at Mar-a-Lago, took the hand of Melania Trump, wife of the US President, and pulled her towards himself to stand next to him in the photo.",
         "time": "10:55",
         "ts": 1797332159
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The EU foreign policy chief said in a joint press conference with the Israeli foreign minister that the military cooperation between Russia and the Islamic Republic shows that the security of Europe and Israel is interconnected. Kaya Kallas said Iran's actions are a threat to the region and beyond, and we firmly believe that Iran must never acquire nuclear weapons.",
+        "time": "11:01",
+        "ts": 1797332461
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Kaja Kallas, the European Union's foreign policy chief, traveled to Jerusalem in the first visit by a senior foreign official to Israel after the formation of the new government. Kallas met with Yair Lapid, Israel's foreign minister, during this trip.",
+        "time": "11:11",
+        "ts": 1797333080
       }
     ],
     "language": "en",
-    "packId": "20261215-49",
-    "sequence": 49,
+    "packId": "20261215-51",
+    "sequence": 51,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:57"
+    "updatedAt": "11:12"
   },
   "verified": true
 }
