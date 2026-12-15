@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-41 seq=41 exp=1797415536",
+      "advancedStatus": "pack_id=20261215-42 seq=42 exp=1797416196",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:05",
+      "lastChecked": "10:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 10:05",
+    "expiresAt": "2026-12-16 10:16",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "On Monday, 23 Azar, a group of retired telecommunications workers held a protest in Kermanshah and Sanandaj. The retirees demanded the implementation of regulation 89/24, enforcement of Administrative Justice Court ruling 9235, salary adjustments, and attention to their livelihood and medical issues.",
-        "time": "10:13",
-        "ts": 1797243203
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -882,14 +875,21 @@
         "text": "Donald Trump, President of the United States, introduced Alex Karp, CEO of Palantir, to Xi Jinping, President of China, at the G20 leaders' dinner on Monday, December 14. Karp has repeatedly criticized China and called it the main competitor of the US in artificial intelligence and technology. He also opposed inviting China to the UK AI summit in 1402.",
         "time": "10:03",
         "ts": 1797329007
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "On Sunday, 22 Azar, Khaled Abdollahi, Ahmad Qaderi, Majid Karimi, Ghiyas Nemati, Hamdi Kowsari, and Aram Mohammadi, six teacher union activists in the cities of Saqez, Sanandaj, and Mariwan, were summoned to the intelligence offices of these cities and interrogated.",
+        "time": "10:15",
+        "ts": 1797329706
       }
     ],
     "language": "en",
-    "packId": "20261215-41",
-    "sequence": 41,
+    "packId": "20261215-42",
+    "sequence": 42,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:05"
+    "updatedAt": "10:16"
   },
   "verified": true
 }
