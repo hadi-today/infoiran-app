@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-115 seq=115 exp=1797445309",
+      "advancedStatus": "pack_id=20261215-116 seq=116 exp=1797445562",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:21",
+      "lastChecked": "18:26",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 18:21",
+    "expiresAt": "2026-12-16 18:26",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Leaders of the G20 countries gathered on Monday, December 14, at Donald Trump's golf club in Doral, Florida, and stood together for a group photo of the two-day meeting. The talks are expected to focus on trade and strengthening relations.",
-        "time": "18:23",
-        "ts": 1797272582
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -896,14 +889,21 @@
         "text": "The executive deputy of Masoud Pezeshkian announced the approval of a 60% salary increase by the Cabinet but did not specify the implementation time or the groups covered. This decision was made in an extraordinary Cabinet meeting upon Pezeshkian's proposal. The teachers' union channel reacted to the salary increase being less than the inflation rate, saying people will be poorer next year.",
         "time": "18:19",
         "ts": 1797358793
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Workers at Darougar Tehran factory reported not receiving four to six months of wages, bonuses, and rewards for the year 1404. Security and guard workers of Ahvaz urban railway also complain about about five months of unpaid wages and lack of clear contracts. A member of parliament announced that 250 workers at Iran Telecommunications factories have not received any wages for nearly a year.",
+        "time": "18:22",
+        "ts": 1797358929
       }
     ],
     "language": "en",
-    "packId": "20261215-115",
-    "sequence": 115,
+    "packId": "20261215-116",
+    "sequence": 116,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:21"
+    "updatedAt": "18:26"
   },
   "verified": true
 }
