@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-79 seq=79 exp=1797431253",
+      "advancedStatus": "pack_id=20261215-81 seq=81 exp=1797431493",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:27",
+      "lastChecked": "14:31",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 14:27",
+    "expiresAt": "2026-12-16 14:31",
     "items": [
       {
         "channel": "Iran International",
@@ -854,14 +854,28 @@
         "text": "Officials of the Islamic Republic have started a new round of threats against the United States and Israel. Mohsen Rezaee threatened Eisenkot with overthrowing his government. Abbas Araghchi said if the US continues to use the language of force, the Islamic Republic will respond in the same language.",
         "time": "14:23",
         "ts": 1797344609
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Six women's sports clubs in Yazd were sealed by the police overseeing public places, and legal cases were filed against the managers of these units. Officials have not provided details about the reason for this action.",
+        "time": "14:24",
+        "ts": 1797344655
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Hossein Marashi, secretary-general of the Executives of Construction Party, says the economic crisis in Syria played a role in the fall of Bashar al-Assad's government. He stated that the Syrian army forces had not received salaries for six months and neither Assad's government had the financial resources to support the army nor the Islamic Republic of Iran had the ability to provide financial aid. Marashi said an army whose forces were unpaid could not confront the attackers advancing towards the capital.",
+        "time": "14:26",
+        "ts": 1797344785
       }
     ],
     "language": "en",
-    "packId": "20261215-79",
-    "sequence": 79,
+    "packId": "20261215-81",
+    "sequence": 81,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:27"
+    "updatedAt": "14:31"
   },
   "verified": true
 }
