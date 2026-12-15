@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261215-98 seq=98 exp=1797438948",
+      "advancedStatus": "pack_id=20261215-99 seq=99 exp=1797439409",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:35",
+      "lastChecked": "16:43",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-15",
-    "expiresAt": "2026-12-16 16:35",
+    "expiresAt": "2026-12-16 16:43",
     "items": [
       {
         "channel": "Iran International",
@@ -868,14 +868,21 @@
         "text": "Majid Bahiraei, one of the detainees of the National Revolution in Nahavand, said in a message from prison that the Iranian National Revolution is not dependent on changes in world policies, and governments come and go but they still have their demands.",
         "time": "16:32",
         "ts": 1797352360
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Andy Burnham, the Prime Minister of the United Kingdom, warned at the G20 summit that we might be \"months, maybe weeks\" away from a \"dangerous\" incident in the field of artificial intelligence. He said humans must remain in control and any breach must be reported immediately. Burnham added that protective frameworks are gaining support among G20 members.",
+        "time": "16:42",
+        "ts": 1797352931
       }
     ],
     "language": "en",
-    "packId": "20261215-98",
-    "sequence": 98,
+    "packId": "20261215-99",
+    "sequence": 99,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:35"
+    "updatedAt": "16:43"
   },
   "verified": true
 }
