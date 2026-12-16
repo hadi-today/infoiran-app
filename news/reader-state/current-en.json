@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261216-123 seq=123 exp=1797529328",
+      "advancedStatus": "pack_id=20261216-124 seq=124 exp=1797529602",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:42",
+      "lastChecked": "17:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-16",
-    "expiresAt": "2026-12-17 17:42",
+    "expiresAt": "2026-12-17 17:46",
     "items": [
       {
         "channel": "Iran International",
@@ -952,14 +952,21 @@
         "text": "Associated Press reported that in the early hours of Tuesday, December 15, the US deported a group of Iranian migrants on a flight to Iran. Some passengers were asylum seekers, and US immigration officials did not disclose the number of people on the flight. This is the first reported group deportation of Iranians from the US since the war began in Esfand.",
         "time": "17:40",
         "ts": 1797442804
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Alireza Ghorbani stated that his more than one-year effort to hold the \"Iranam\" concert in Mashhad or its subordinate cities did not succeed. He considered holding the concert in Mashhad a right of the people of that region and referred to the flogging sentence of Parasto Ahmadi. Ghorbani added that the people of this region will one day reclaim their rights and sing together from Iran.",
+        "time": "17:42",
+        "ts": 1797442968
       }
     ],
     "language": "en",
-    "packId": "20261216-123",
-    "sequence": 123,
+    "packId": "20261216-124",
+    "sequence": 124,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:42"
+    "updatedAt": "17:46"
   },
   "verified": true
 }
