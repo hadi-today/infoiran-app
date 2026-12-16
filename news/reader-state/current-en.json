@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261216-24 seq=24 exp=1797490909",
+      "advancedStatus": "pack_id=20261216-25 seq=25 exp=1797491154",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:01",
+      "lastChecked": "07:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-16",
-    "expiresAt": "2026-12-17 07:01",
+    "expiresAt": "2026-12-17 07:05",
     "items": [
       {
         "channel": "Iran International",
@@ -896,14 +896,21 @@
         "text": "Donald Trump, the President of the United States, warned on the sidelines of the G20 summit that if the Islamic Republic resumes nuclear activities at the Kuh-e-Kalang facility, the United States will destroy the site.",
         "time": "06:57",
         "ts": 1797404253
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Taher Naqavi, a lawyer serving his sentence in Evin Prison, was transferred to the Central Detention Center of Karaj. According to Harana news agency, he was transferred from Evin Prison to Karaj on the morning of Sunday, Azar 22, and was held in a Karaj police station detention center until the evening of Tuesday, Azar 24.",
+        "time": "07:02",
+        "ts": 1797404534
       }
     ],
     "language": "en",
-    "packId": "20261216-24",
-    "sequence": 24,
+    "packId": "20261216-25",
+    "sequence": 25,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:01"
+    "updatedAt": "07:05"
   },
   "verified": true
 }
