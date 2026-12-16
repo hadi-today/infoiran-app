@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261216-130 seq=130 exp=1797531096",
+      "advancedStatus": "pack_id=20261216-131 seq=131 exp=1797531628",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:11",
+      "lastChecked": "18:20",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-16",
-    "expiresAt": "2026-12-17 18:11",
+    "expiresAt": "2026-12-17 18:20",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "The prosecutor of Nahavand reported the arrest of several individuals in this city for reasons including an attack on the office of the city's Friday Imam and the destruction of banners installed in the city. According to him, these individuals were transferred to prison after their arrest.",
-        "time": "18:16",
-        "ts": 1797358571
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The executive deputy of Masoud Pezeshkian announced the approval of a 60% salary increase by the Cabinet but did not specify the implementation time or the groups covered. This decision was made in an extraordinary Cabinet meeting upon Pezeshkian's proposal. The teachers' union channel reacted to the salary increase being less than the inflation rate, saying people will be poorer next year.",
-        "time": "18:19",
-        "ts": 1797358793
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -952,14 +938,21 @@
         "text": "Teymour Hosseini, head of the traffic police, said that observing \"dress and decency\" is among the three red lines in the enforcement of motorcycle license regulations for women, and if not observed, \"there will definitely be confrontation.\" Hosseini said that wearing a helmet \"does 99 percent of the work\" and emphasized that this requirement applies to both women and men in summer and winter.",
         "time": "18:06",
         "ts": 1797444386
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Basem Naeem, a senior Hamas official, told Al Arabiya on Wednesday, 25 Azar that the group continues to receive financial support from the Islamic Republic. Naeem held Israel responsible for obstructing the entry of an international force to stabilize Gaza. He also announced Hamas's readiness to hand over Gaza's administration to a national committee and stated the group's intention to participate in any future elections.",
+        "time": "18:16",
+        "ts": 1797445004
       }
     ],
     "language": "en",
-    "packId": "20261216-130",
-    "sequence": 130,
+    "packId": "20261216-131",
+    "sequence": 131,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:11"
+    "updatedAt": "18:20"
   },
   "verified": true
 }
