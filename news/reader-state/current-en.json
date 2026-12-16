@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261216-111 seq=111 exp=1797525253",
+      "advancedStatus": "pack_id=20261216-112 seq=112 exp=1797525532",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:34",
+      "lastChecked": "16:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-16",
-    "expiresAt": "2026-12-17 16:34",
+    "expiresAt": "2026-12-17 16:38",
     "items": [
       {
         "channel": "Iran International",
@@ -924,14 +924,21 @@
         "text": "Two weeks after the sinking of the Marvarid ship in Anzali and the death of 11 crew members, Iran International obtained exclusive information indicating that this ship, owned by two IRGC contractors, was carrying 400 tons of excess cargo and that despite multiple technical issues, managers issued it an operating certificate.",
         "time": "16:25",
         "ts": 1797438351
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Esmaeil Baqaei, spokesperson for the Ministry of Foreign Affairs of the Islamic Republic, said on Wednesday, 25 Azar, that any party assisting in the implementation of the naval blockade or advancing recent sanctions against the Islamic Republic is considered part of the aggression, and the Islamic Republic's response will be self-defense. He added that the recent sanctions are part of the war and its continuation, and the Ministry of Foreign Affairs will cooperate with the system's decisions to break the blockade.",
+        "time": "16:35",
+        "ts": 1797438958
       }
     ],
     "language": "en",
-    "packId": "20261216-111",
-    "sequence": 111,
+    "packId": "20261216-112",
+    "sequence": 112,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:34"
+    "updatedAt": "16:38"
   },
   "verified": true
 }
