@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261216-50 seq=50 exp=1797501533",
+      "advancedStatus": "pack_id=20261216-51 seq=51 exp=1797502040",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:58",
+      "lastChecked": "10:07",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-16",
-    "expiresAt": "2026-12-17 09:58",
+    "expiresAt": "2026-12-17 10:07",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Donald Trump, President of the United States, introduced Alex Karp, CEO of Palantir, to Xi Jinping, President of China, at the G20 leaders' dinner on Monday, December 14. Karp has repeatedly criticized China and called it the main competitor of the US in artificial intelligence and technology. He also opposed inviting China to the UK AI summit in 1402.",
-        "time": "10:03",
-        "ts": 1797329007
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -917,14 +910,21 @@
         "text": "The head of the Traffic Police of FARAJA stated that about 48% of accident fatalities die during transfer to medical centers or at these centers. He emphasized the need to strengthen pre-hospital emergency services and equip hospitals. He also pointed to the poor performance of domestic cars in accident prevention and protecting the lives of drivers and passengers.",
         "time": "09:50",
         "ts": 1797414639
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Committee to Protect Journalists reported that the number of imprisoned journalists in Iran increased from five in 2025 to 11 in 2026. The committee highlighted the Islamic Republic's use of charges like espionage to prosecute journalists. It also reported that the 2025 anti-espionage law intensified punishments and gave authorities more power to criminalize journalistic activities.",
+        "time": "10:03",
+        "ts": 1797415391
       }
     ],
     "language": "en",
-    "packId": "20261216-50",
-    "sequence": 50,
+    "packId": "20261216-51",
+    "sequence": 51,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:58"
+    "updatedAt": "10:07"
   },
   "verified": true
 }
