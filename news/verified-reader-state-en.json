@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261216-10 seq=10 exp=1797482413",
+      "advancedStatus": "pack_id=20261216-11 seq=11 exp=1797482880",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:40",
+      "lastChecked": "04:48",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-16",
-    "expiresAt": "2026-12-17 04:40",
+    "expiresAt": "2026-12-17 04:48",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Kamyar Behrang, a member of Iran International's editorial team, said that officials of the Islamic Republic do not understand the role of people's votes and democratic mechanisms. He referred to the killing of protesters in Dey 1404 and said that less than a year has passed since that event. Behrang added that officials speak about the importance of people's votes while the people of Iran are deprived of the right to free choice.",
-        "time": "04:41",
-        "ts": 1797309700
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -910,14 +903,21 @@
         "text": "Iraq's Foreign Ministry announced that Fuad Hussein, the country's Foreign Minister, on Tuesday called for the Arab League's support for a diplomatic initiative involving Gulf Arab countries, Turkey, and Pakistan to end the war in Iran.",
         "time": "04:38",
         "ts": 1797395917
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Donald Trump emphasized the alignment of the US and Israel in preventing the Islamic Republic from obtaining nuclear weapons at the G20 summit. He also reported the worsening economic and military situation of the Islamic Republic and the halt of its oil exports following the US naval blockade.",
+        "time": "04:45",
+        "ts": 1797396316
       }
     ],
     "language": "en",
-    "packId": "20261216-10",
-    "sequence": 10,
+    "packId": "20261216-11",
+    "sequence": 11,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:40"
+    "updatedAt": "04:48"
   },
   "verified": true
 }
