@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261216-154 seq=154 exp=1797545972",
+      "advancedStatus": "pack_id=20261216-155 seq=155 exp=1797547185",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:19",
+      "lastChecked": "22:39",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-16",
-    "expiresAt": "2026-12-17 22:19",
+    "expiresAt": "2026-12-17 22:39",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Executive Deputy of the President announced the approval of a 60% salary increase for employees in an extraordinary cabinet meeting. This decision was announced while point-to-point inflation has reached 91% and food prices have increased by more than 114%.",
-        "time": "22:34",
-        "ts": 1797374091
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -938,14 +931,21 @@
         "text": "Iraqi media network reported that Ali Al-Zaidi, Prime Minister of Iraq, ordered the Ninth Armored Division to move towards the Jurf al-Sakhar area. He also ordered the dissolution of three brigades affiliated with Kata'ib Hezbollah. This order was issued after Kata'ib Hezbollah refused to withdraw its forces from Jurf al-Sakhar.",
         "time": "22:15",
         "ts": 1797459320
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohsen Rezaee, Secretary of the Supreme National Security Council, said that alongside actions to neutralize the naval blockade, steps are being taken to break it. The Deputy Coordinator of the Islamic Republic Army said that plans to counter the blockade will be implemented at the scheduled time. However, neither specified how these plans will be executed.",
+        "time": "22:37",
+        "ts": 1797460676
       }
     ],
     "language": "en",
-    "packId": "20261216-154",
-    "sequence": 154,
+    "packId": "20261216-155",
+    "sequence": 155,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "22:19"
+    "updatedAt": "22:39"
   },
   "verified": true
 }
