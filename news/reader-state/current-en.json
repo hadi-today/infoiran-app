@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261216-98 seq=98 exp=1797520177",
+      "advancedStatus": "pack_id=20261216-99 seq=99 exp=1797520434",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:09",
+      "lastChecked": "15:13",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-16",
-    "expiresAt": "2026-12-17 15:09",
+    "expiresAt": "2026-12-17 15:13",
     "items": [
       {
         "channel": "Iran International",
@@ -917,14 +917,21 @@
         "text": "Germany, the Netherlands, Spain, and Sweden are purchasing Patriot interceptor missiles in a contract worth over 2.4 billion euros. More details are in an interview with Ahmad Samadi, a reporter for Iran International.",
         "time": "15:06",
         "ts": 1797433594
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohammad Bagher Ghalibaf, Speaker of the Islamic Consultative Assembly, said on Wednesday, 25 Azar that Iran has entered an existential war for its existence. He also claimed that in the 40-day war, Iran achieved a military victory against the US and reached deterrence against the US. Ghalibaf described the killing of Ali Khamenei as a \"great honor\" for him and having an \"irreparable cost.\"",
+        "time": "15:08",
+        "ts": 1797433729
       }
     ],
     "language": "en",
-    "packId": "20261216-98",
-    "sequence": 98,
+    "packId": "20261216-99",
+    "sequence": 99,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:09"
+    "updatedAt": "15:13"
   },
   "verified": true
 }
