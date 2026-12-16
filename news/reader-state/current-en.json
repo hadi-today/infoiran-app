@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261216-151 seq=151 exp=1797542210",
+      "advancedStatus": "pack_id=20261216-152 seq=152 exp=1797543196",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "21:16",
+      "lastChecked": "21:33",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-16",
-    "expiresAt": "2026-12-17 21:16",
+    "expiresAt": "2026-12-17 21:33",
     "items": [
-      {
-        "channel": "Vahid Online",
-        "language": "en",
-        "text": "Mohsen Rezaei, Secretary of Iran's Supreme National Security Council, announced that operational measures to \"break the naval blockade\" have begun. He said the armed forces have received the necessary orders and the next steps will be carried out according to a predetermined timeline. Rezaei added that alongside efforts to neutralize the blockade, steps to break it have also started.",
-        "time": "21:29",
-        "ts": 1797370160
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -938,14 +931,21 @@
         "text": "A program from \"Hamshahri Studio\" narrates that in an Israeli attack during the 40-day war on a building in Fourth Square of Tehranpars, 66 people were killed and several injured. Hamed Ajabgoli said his 19-year-old son was the head of a cyber group involved in hacking Israeli defense systems. Families do not have complete information about the missions due to security considerations.",
         "time": "21:12",
         "ts": 1797455526
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International showing garbage accumulation in the streets of Abadan and asks: \"Does the city of Abadan have no mayor?\"",
+        "time": "21:31",
+        "ts": 1797456702
       }
     ],
     "language": "en",
-    "packId": "20261216-151",
-    "sequence": 151,
+    "packId": "20261216-152",
+    "sequence": 152,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "21:16"
+    "updatedAt": "21:33"
   },
   "verified": true
 }
