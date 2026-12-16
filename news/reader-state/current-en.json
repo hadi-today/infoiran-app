@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261216-66 seq=66 exp=1797507659",
+      "advancedStatus": "pack_id=20261216-67 seq=67 exp=1797507942",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:40",
+      "lastChecked": "11:45",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-16",
-    "expiresAt": "2026-12-17 11:40",
+    "expiresAt": "2026-12-17 11:45",
     "items": [
       {
         "channel": "HRANA",
@@ -910,14 +910,21 @@
         "text": "Yesterday, a number of Andimeshk railway workers held a protest in front of the Zagros Railway General Directorate building. The protest was due to the failure to fulfill promises regarding lands on the outskirts of the Pilpa area and the unresolved status of land allocation to the workers.",
         "time": "11:36",
         "ts": 1797420994
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "On Tuesday, December 15, the United States, Turkey, Azerbaijan, Armenia, Kazakhstan, and Uzbekistan signed a joint statement supporting the development of the Trump transit route on the sidelines of the G20 summit in Florida.",
+        "time": "11:43",
+        "ts": 1797421406
       }
     ],
     "language": "en",
-    "packId": "20261216-66",
-    "sequence": 66,
+    "packId": "20261216-67",
+    "sequence": 67,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:40"
+    "updatedAt": "11:45"
   },
   "verified": true
 }
