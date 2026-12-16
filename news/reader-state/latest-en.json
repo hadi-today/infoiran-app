@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261216-100 seq=100 exp=1797520713",
+      "advancedStatus": "pack_id=20261216-101 seq=101 exp=1797521014",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:18",
+      "lastChecked": "15:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-16",
-    "expiresAt": "2026-12-17 15:18",
+    "expiresAt": "2026-12-17 15:23",
     "items": [
       {
         "channel": "Iran International",
@@ -931,14 +931,21 @@
         "text": "Majid Bahiraei, a political prisoner and detainee from the December 1404 protests, was transferred today, Wednesday 25 Azar, as a punishment to solitary confinement in Malayer prison. According to HRANA news agency, this action was taken because Bahiraei released an audio file outside the prison.",
         "time": "15:13",
         "ts": 1797434037
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Israeli army announced on Wednesday, 25 Azar, that an artillery shell fired during an operation in the southern security zone of Syria unintentionally hit a United Nations facility. Kan network reported that at least two UN personnel were killed, both of whom were Nepalese nationals. The Israeli army offered medical and evacuation assistance and expressed regret over the incident.",
+        "time": "15:19",
+        "ts": 1797434390
       }
     ],
     "language": "en",
-    "packId": "20261216-100",
-    "sequence": 100,
+    "packId": "20261216-101",
+    "sequence": 101,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:18"
+    "updatedAt": "15:23"
   },
   "verified": true
 }
