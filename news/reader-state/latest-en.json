@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261217-23 seq=23 exp=1797575974",
+      "advancedStatus": "pack_id=20261217-24 seq=24 exp=1797576752",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "06:39",
+      "lastChecked": "06:52",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-17",
-    "expiresAt": "2026-12-18 06:39",
+    "expiresAt": "2026-12-18 06:52",
     "items": [
       {
         "channel": "Iran International",
@@ -931,14 +931,21 @@
         "text": "The Meteorological Organization issued an orange warning for 30 provinces of Iran, stating that from Thursday 26 Azar to Sunday 29 Azar, heavy snow and rain, wind, and temperature drops will affect a large part of the country, with the possibility of floods, blizzards, avalanches, and road closures, especially in mountainous areas. This precipitation system will be accompanied by thunderstorms in warm regions, strong winds, significant temperature drops, and fog. The Meteorological Organization warned of possible river flooding, waterlogging of streets, rockfalls, rural road closures, and flight disruptions, urging people to avoid unnecessary travel and crossing river paths.",
         "time": "06:36",
         "ts": 1797489380
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The UK Maritime Trade Operations announced that an oil tanker was hit by an unidentified projectile while exiting the Strait of Hormuz. All crew members are safe and no environmental damage has been reported. The incident occurred on Wednesday, December 16, at 23:30 Iran time, and authorities are investigating it.",
+        "time": "06:51",
+        "ts": 1797490307
       }
     ],
     "language": "en",
-    "packId": "20261217-23",
-    "sequence": 23,
+    "packId": "20261217-24",
+    "sequence": 24,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "06:39"
+    "updatedAt": "06:52"
   },
   "verified": true
 }
