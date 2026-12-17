@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261217-05 seq=5 exp=1797555042",
+      "advancedStatus": "pack_id=20261217-06 seq=6 exp=1797555310",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:50",
+      "lastChecked": "00:55",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-17",
-    "expiresAt": "2026-12-18 00:50",
+    "expiresAt": "2026-12-18 00:55",
     "items": [
       {
         "channel": "Iran International",
@@ -938,14 +938,21 @@
         "text": "Amid ongoing European efforts to strengthen Ukraine's missile defense capabilities, Russia and Ukraine have begun the second phase of a large-scale prisoner of war exchange mediated by the United States in Belarus.",
         "time": "00:47",
         "ts": 1797468467
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Third Committee of the UN General Assembly approved Canada's draft resolution on human rights violations in Iran. 77 countries voted in favor, 27 against, and 67 abstained. The resolution condemned the deadly crackdown on the December protests and called on the Islamic Republic to stop executions and end arbitrary detentions.",
+        "time": "00:52",
+        "ts": 1797468728
       }
     ],
     "language": "en",
-    "packId": "20261217-05",
-    "sequence": 5,
+    "packId": "20261217-06",
+    "sequence": 6,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:50"
+    "updatedAt": "00:55"
   },
   "verified": true
 }
