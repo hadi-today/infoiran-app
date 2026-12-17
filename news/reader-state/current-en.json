@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261217-08 seq=8 exp=1797561343",
+      "advancedStatus": "pack_id=20261217-09 seq=9 exp=1797562544",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "02:35",
+      "lastChecked": "02:55",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-17",
-    "expiresAt": "2026-12-18 02:35",
+    "expiresAt": "2026-12-18 02:55",
     "items": [
       {
         "channel": "Iran International",
@@ -945,14 +945,21 @@
         "text": "One day after the Iraqi Prime Minister's order to dissolve three brigades affiliated with Kata'ib Hezbollah, Iraqi media reported increased security measures around Jurf al-Sakhar, one of the main military bases of this group supported by the Islamic Republic. The Iraqi government has ordered these militias to cut ties with Kata'ib Hezbollah and hand over their weapons and military equipment to the army. Interview with Ghassan Ashour, Middle East analyst.",
         "time": "01:17",
         "ts": 1797470252
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A coalition led by Saudi Arabia announced early Thursday, December 17, that it destroyed two ballistic missiles launched by Houthi forces supported by the Islamic Republic in Yemen towards the eastern region of Saudi Arabia.",
+        "time": "02:54",
+        "ts": 1797476055
       }
     ],
     "language": "en",
-    "packId": "20261217-08",
-    "sequence": 8,
+    "packId": "20261217-09",
+    "sequence": 9,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "02:35"
+    "updatedAt": "02:55"
   },
   "verified": true
 }
