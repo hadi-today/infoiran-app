@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261217-15 seq=15 exp=1797568931",
+      "advancedStatus": "pack_id=20261217-16 seq=16 exp=1797569167",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:42",
+      "lastChecked": "04:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-17",
-    "expiresAt": "2026-12-18 04:42",
+    "expiresAt": "2026-12-18 04:46",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Donald Trump emphasized the alignment of the US and Israel in preventing the Islamic Republic from obtaining nuclear weapons at the G20 summit. He also reported the worsening economic and military situation of the Islamic Republic and the halt of its oil exports following the US naval blockade.",
-        "time": "04:45",
-        "ts": 1797396316
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -952,14 +945,21 @@
         "text": "Alireza Namvar Haghighi, a political analyst, said that the disagreement among power figures in the Islamic Republic over crisis management and foreign policy continues and has disrupted the decision-making process both inside and outside. He said these disagreements also create ambiguity in potential negotiations with the United States because the American side does not know to what extent the Islamic Republic's negotiators have decision-making authority.",
         "time": "04:40",
         "ts": 1797482450
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The two-day G20 summit in Miami, USA, ended with the announcement of billion-dollar agreements but without full consensus among members. The removal of references to the Ukraine war and climate change from the final statement also faced criticism from France and Brazil.",
+        "time": "04:42",
+        "ts": 1797482551
       }
     ],
     "language": "en",
-    "packId": "20261217-15",
-    "sequence": 15,
+    "packId": "20261217-16",
+    "sequence": 16,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:42"
+    "updatedAt": "04:46"
   },
   "verified": true
 }
