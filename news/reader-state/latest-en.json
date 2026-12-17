@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261217-115 seq=115 exp=1797620145",
+      "advancedStatus": "pack_id=20261217-116 seq=116 exp=1797620683",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:55",
+      "lastChecked": "19:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-17",
-    "expiresAt": "2026-12-18 18:55",
+    "expiresAt": "2026-12-18 19:04",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Behzad Akbari, CEO of the Infrastructure Communications Company, announced that in the year 1404, the country's internet was cut off three times outside the control of the Ministry of Communications. He did not provide an explanation about the decision-making authorities for these disconnections. Akbari also reported pursuing the removal of restrictions imposed on standard internet protocols and considered such restrictions unjustified.",
-        "time": "19:01",
-        "ts": 1797447704
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -784,14 +777,21 @@
         "text": "The interrogation session of Davood Mostofi Mokhar, a resident of Bahmai, was held on Monday, 23 Azar, at the prosecutor's office of this county. He defended himself against the charge of propaganda in favor of groups or organizations opposing the regime and was then released on bail.",
         "time": "18:33",
         "ts": 1797532425
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Masoud Pezeshkian, the president, spoke at a meeting with political and social activists in Fars province about the protests on 18 and 19 Dey 1404. He said mistakes and surprises occurred but not all blame was on them. He again claimed the role of foreign agents in the protests and confirmed the killing of several innocent people during these events.",
+        "time": "19:02",
+        "ts": 1797534135
       }
     ],
     "language": "en",
-    "packId": "20261217-115",
-    "sequence": 115,
+    "packId": "20261217-116",
+    "sequence": 116,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:55"
+    "updatedAt": "19:04"
   },
   "verified": true
 }
