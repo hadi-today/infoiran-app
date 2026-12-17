@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261217-09 seq=9 exp=1797562544",
+      "advancedStatus": "pack_id=20261217-10 seq=10 exp=1797562817",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "02:55",
+      "lastChecked": "03:00",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-17",
-    "expiresAt": "2026-12-18 02:55",
+    "expiresAt": "2026-12-18 03:00",
     "items": [
       {
         "channel": "Iran International",
@@ -952,14 +952,21 @@
         "text": "A coalition led by Saudi Arabia announced early Thursday, December 17, that it destroyed two ballistic missiles launched by Houthi forces supported by the Islamic Republic in Yemen towards the eastern region of Saudi Arabia.",
         "time": "02:54",
         "ts": 1797476055
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "The Armed Forces General Staff media center stated that the Chief of Staff only takes orders from the Supreme Commander and claims of receiving orders from other authorities are invalid. Mohammad Bagher Ghalibaf said the commander of Khatam headquarters had ordered an attack on the American ship. The General Staff emphasized that the chain of command in the armed forces is inviolable.",
+        "time": "02:58",
+        "ts": 1797476281
       }
     ],
     "language": "en",
-    "packId": "20261217-09",
-    "sequence": 9,
+    "packId": "20261217-10",
+    "sequence": 10,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "02:55"
+    "updatedAt": "03:00"
   },
   "verified": true
 }
