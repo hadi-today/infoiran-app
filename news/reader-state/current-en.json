@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261217-71 seq=71 exp=1797599017",
+      "advancedStatus": "pack_id=20261217-72 seq=72 exp=1797599313",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:03",
+      "lastChecked": "13:08",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-17",
-    "expiresAt": "2026-12-18 13:03",
+    "expiresAt": "2026-12-18 13:08",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Iran Football League Organization announced that the match between Tractor Tabriz and Nassaji Mazandaran in the 16th week of the Premier League will be held at 15:00 on Thursday, 26 Azar, at the Bonyan Diesel Stadium in Tabriz instead of Sahand Stadium. Before the venue change, Tractor Club had announced that women would not be allowed to attend the stadium due to \"cold weather and lack of facilities,\" and watching the match in person would only be possible for men.",
-        "time": "13:06",
-        "ts": 1797426408
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -910,14 +903,21 @@
         "text": "Rouhollah Rahimpour, journalist and political analyst, referred to the threat by the spokesperson of the Islamic Republic Army about military reaction beyond regional borders if clashes resume and the need for permission for ships to pass through the Strait of Hormuz. He said the Revolutionary Guards are trying to increase the cost of military and economic pressures on the Islamic Republic for the US and regional countries by intensifying attacks on commercial ships.",
         "time": "13:00",
         "ts": 1797512429
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The head of the National Emergency Organization reported that about three thousand out of six thousand ambulances in the country are worn out. He cited budget constraints, delays in credit allocation, sanctions, and difficulties in vehicle importation as obstacles to renewing the emergency fleet. Jafar Miadfar said that despite the necessity to retire worn-out ambulances, they are still in use and often break down again shortly after repairs.",
+        "time": "13:04",
+        "ts": 1797512673
       }
     ],
     "language": "en",
-    "packId": "20261217-71",
-    "sequence": 71,
+    "packId": "20261217-72",
+    "sequence": 72,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:03"
+    "updatedAt": "13:08"
   },
   "verified": true
 }
