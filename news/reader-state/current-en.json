@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261217-84 seq=84 exp=1797604018",
+      "advancedStatus": "pack_id=20261217-85 seq=85 exp=1797604294",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:26",
+      "lastChecked": "14:31",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-17",
-    "expiresAt": "2026-12-18 14:26",
+    "expiresAt": "2026-12-18 14:31",
     "items": [
       {
         "channel": "Iran International",
@@ -896,14 +896,21 @@
         "text": "The French Parliament approved a plan to strengthen cybersecurity and protect critical infrastructure, increasing the number of entities subject to cybersecurity requirements from about 500 to 15,000. This action followed the European Union sanctioning three Iranian citizens and the cyber unit \"Shaheed Kaveh\" affiliated with the IRGC due to cyberattacks against France and other European countries.",
         "time": "14:25",
         "ts": 1797517544
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The European Union announced its readiness to engage in talks with Russia as part of efforts to end the war in Ukraine. European leaders, while welcoming the planned Christmas holiday ceasefire, emphasized continued military and financial support for Kyiv and increased pressure on Moscow. Russian attacks on various parts of Ukraine continue.",
+        "time": "14:30",
+        "ts": 1797517856
       }
     ],
     "language": "en",
-    "packId": "20261217-84",
-    "sequence": 84,
+    "packId": "20261217-85",
+    "sequence": 85,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:26"
+    "updatedAt": "14:31"
   },
   "verified": true
 }
