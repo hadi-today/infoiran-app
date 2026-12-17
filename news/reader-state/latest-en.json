@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261217-61 seq=61 exp=1797594245",
+      "advancedStatus": "pack_id=20261217-62 seq=62 exp=1797594790",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:44",
+      "lastChecked": "11:53",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-17",
-    "expiresAt": "2026-12-18 11:44",
+    "expiresAt": "2026-12-18 11:53",
     "items": [
       {
         "channel": "HRANA",
@@ -903,14 +903,21 @@
         "text": "A video received by Iran International shows the breaking of the tombstone of the martyr Adel Matlabnejad. He was killed by security forces' gunfire during the peak of the protests in Baharestan, Isfahan in Dey 1404. His body was handed over to the family one week later, after all family members gave a commitment.",
         "time": "11:33",
         "ts": 1797507186
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Masoud Pezeshkian, head of the Islamic Republic government, visited Persepolis on Thursday, 26 Azar and said that knowing the past and learning from it paves the way for a better future. He emphasized that Iranian and Islamic identities should not be opposed and considered Ali Khamenei's request to sing the anthem \"Ey Iran\" on Ashura night as a sign of attention to Iranian identity. Pezeshkian also stressed the necessity of preserving ancestral traditions and utilizing the historical capacities of Persepolis for income generation.",
+        "time": "11:51",
+        "ts": 1797508303
       }
     ],
     "language": "en",
-    "packId": "20261217-61",
-    "sequence": 61,
+    "packId": "20261217-62",
+    "sequence": 62,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:44"
+    "updatedAt": "11:53"
   },
   "verified": true
 }
