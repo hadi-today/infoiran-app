@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261217-10 seq=10 exp=1797562817",
+      "advancedStatus": "pack_id=20261217-12 seq=12 exp=1797568394",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "03:00",
+      "lastChecked": "04:33",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,29 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-17",
-    "expiresAt": "2026-12-18 03:00",
+    "expiresAt": "2026-12-18 04:33",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The final statement of the G20 summit, known as the \"Doral Declaration,\" emphasized the necessity of ensuring free and safe navigation in the Strait of Hormuz, Bab-el-Mandeb, and the Black Sea. The declaration considered the security of international waterways and the protection of critical infrastructure as essential for global economic stability and energy security.",
-        "time": "04:11",
-        "ts": 1797394303
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Donald Trump, President of the United States, announced on the sidelines of the G20 summit that Turkey, Kazakhstan, and Uzbekistan have joined the \"Trump Path for International Peace and Prosperity\" plan. These countries, alongside the US, Armenia, and Azerbaijan, will participate in developing a transit corridor connecting Central Asia to Europe.",
-        "time": "04:13",
-        "ts": 1797394412
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Shahram Khaledi said Donald Trump's patience regarding an attack on the Kooh-e-Kalang nuclear complex has long run out. He added that ammunition and military readiness, budget issues in Congress, and the formation of a new Israeli government have prevented immediate military action.",
-        "time": "04:32",
-        "ts": 1797395556
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -959,14 +938,21 @@
         "text": "The Armed Forces General Staff media center stated that the Chief of Staff only takes orders from the Supreme Commander and claims of receiving orders from other authorities are invalid. Mohammad Bagher Ghalibaf said the commander of Khatam headquarters had ordered an attack on the American ship. The General Staff emphasized that the chain of command in the armed forces is inviolable.",
         "time": "02:58",
         "ts": 1797476281
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Wall Street Journal reported that the Islamic Republic has intensified attacks on commercial ships in the Strait of Hormuz and surrounding areas. These attacks have expanded to the Sea of Oman and northern Persian Gulf, targeting oil tankers, tugboats, and even a livestock ship. Data shows regional oil exports have reached about 73% of pre-war levels, but analysts warned of a possible further escalation of attacks.",
+        "time": "04:31",
+        "ts": 1797481893
       }
     ],
     "language": "en",
-    "packId": "20261217-10",
-    "sequence": 10,
+    "packId": "20261217-12",
+    "sequence": 12,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "03:00"
+    "updatedAt": "04:33"
   },
   "verified": true
 }
