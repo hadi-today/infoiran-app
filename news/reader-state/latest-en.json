@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261217-88 seq=88 exp=1797605644",
+      "advancedStatus": "pack_id=20261217-89 seq=89 exp=1797606459",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:54",
+      "lastChecked": "15:07",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,29 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-17",
-    "expiresAt": "2026-12-18 14:54",
+    "expiresAt": "2026-12-18 15:07",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "The police commander of Shaft County reported the arrest of a 35-year-old citizen in this county due to communication and cooperation with foreign media.",
-        "time": "14:54",
-        "ts": 1797432848
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mahtab Gholizadeh, an economic journalist, says that currency shortages, power and gas outages, and reduced purchasing power have forced Iranian economic enterprises to reduce production and stop investment.",
-        "time": "15:05",
-        "ts": 1797433518
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Germany, the Netherlands, Spain, and Sweden are purchasing Patriot interceptor missiles in a contract worth over 2.4 billion euros. More details are in an interview with Ahmad Samadi, a reporter for Iran International.",
-        "time": "15:06",
-        "ts": 1797433594
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -882,14 +861,21 @@
         "text": "Mohammad Hassannejad, the prosecutor of Torbat Heydariyeh, threatened citizens with legal action over what he called \"malicious promotional and media activities\" in cyberspace. He also warned against sending videos and images to what he called \"hostile\" networks and pages, stating these actions alongside spreading \"false news\" and activities against national security could lead to punishments including imprisonment and permanent dismissal from public service.",
         "time": "14:50",
         "ts": 1797519005
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Mohammadreza Foroutan and Farzad Ghasemi were sentenced to death, and six other citizens were sentenced to five years in prison each in a case related to the December 1404 protests in Mashhad. These individuals share a joint case with Behrouz Gholami Beykar, another defendant sentenced to death. Charges include conducting disruptive operations, property destruction, and actions against national security.",
+        "time": "15:03",
+        "ts": 1797519789
       }
     ],
     "language": "en",
-    "packId": "20261217-88",
-    "sequence": 88,
+    "packId": "20261217-89",
+    "sequence": 89,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:54"
+    "updatedAt": "15:07"
   },
   "verified": true
 }
