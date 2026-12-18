@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261218-46 seq=46 exp=1797676380",
+      "advancedStatus": "pack_id=20261218-47 seq=47 exp=1797676676",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:33",
+      "lastChecked": "10:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-18",
-    "expiresAt": "2026-12-19 10:33",
+    "expiresAt": "2026-12-19 10:37",
     "items": [
       {
         "channel": "HRANA",
@@ -700,14 +700,21 @@
         "text": "Sirajuddin Haqqani, Taliban Interior Minister, reportedly secured a commitment from local Haqqani network commanders in two separate meetings that they will not send their fighters to Pakistan for war. The report includes an interview with Javad Hamdani, a journalist from Iran International.",
         "time": "10:29",
         "ts": 1797589784
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Shirin Ebadi, Nobel Peace Prize laureate, wrote on her Telegram channel on Friday, 27 Azar, that Jan Arzoo Keshvar, a political prisoner held in Dolatabad Prison in Isfahan, is in danger and called for his immediate release and treatment. Ebadi said Keshvar has suffered nervous attacks and numbness in his right hand, and despite officials confirming the necessity of treatment outside prison, his medical leave was denied. She added that Keshvar attempted to end his life, was transferred to Khorshid Hospital in Isfahan, and then returned to prison without adequate care.",
+        "time": "10:35",
+        "ts": 1797590133
       }
     ],
     "language": "en",
-    "packId": "20261218-46",
-    "sequence": 46,
+    "packId": "20261218-47",
+    "sequence": 47,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:33"
+    "updatedAt": "10:37"
   },
   "verified": true
 }
