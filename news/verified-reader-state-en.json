@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261218-80 seq=80 exp=1797692709",
+      "advancedStatus": "pack_id=20261218-81 seq=81 exp=1797693030",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:05",
+      "lastChecked": "15:10",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-18",
-    "expiresAt": "2026-12-19 15:05",
+    "expiresAt": "2026-12-19 15:10",
     "items": [
       {
         "channel": "Iran International",
@@ -679,14 +679,21 @@
         "text": "A citizen sent a video to Iran International showing the graves of the immortal martyrs of the Iranian National Revolution in Karaj. He wrote in a message that the number was very large and he was shocked by the count of the immortal martyrs' graves.",
         "time": "15:02",
         "ts": 1797606165
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Alaeddin Boroujerdi, a member of the National Security Commission of the Parliament, said Trump should know that Kuh-e Kolang is not vulnerable even in case of a nuclear bomb attack. He added that any new military adventure against Iran would result in repeated failures and a new scandal for the United States. Boroujerdi also warned that if the US makes a miscalculation again, its extra-regional bases will be within the range of Iran's missiles.",
+        "time": "15:08",
+        "ts": 1797606487
       }
     ],
     "language": "en",
-    "packId": "20261218-80",
-    "sequence": 80,
+    "packId": "20261218-81",
+    "sequence": 81,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:05"
+    "updatedAt": "15:10"
   },
   "verified": true
 }
