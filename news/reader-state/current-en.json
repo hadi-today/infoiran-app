@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261218-105 seq=105 exp=1797704247",
+      "advancedStatus": "pack_id=20261218-107 seq=107 exp=1797705173",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:17",
+      "lastChecked": "18:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-18",
-    "expiresAt": "2026-12-19 18:17",
+    "expiresAt": "2026-12-19 18:32",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Ali Shekari, director general of natural resources in Khorasan Razavi province, reported a 53% shortage of human resources in this department and stated that currently only 47% of organizational posts have human resources. He said the department uses social responsibility capacities and local beneficiaries' participation in integrated projects to compensate for the shortage of personnel and vehicles. Part of the project costs, including personnel and vehicles, is also funded from the income of these projects.",
-        "time": "18:23",
-        "ts": 1797531836
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "i24 reported that Avigdor Lieberman, Israel's defense minister, in a meeting with Brad Cooper, commander of the US Central Command, discussed coordination between the two countries against the Islamic Republic and Middle East security challenges. The two sides also discussed diplomatic arrangements with Lebanon and the implementation of Donald Trump's 20-point plan for Gaza. Lieberman's office considered these measures a prerequisite for Gaza's reconstruction.",
-        "time": "18:30",
-        "ts": 1797532232
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -693,14 +679,28 @@
         "text": "Mike Waltz, the US ambassador to the United Nations, said Hezbollah must be disarmed region by region and the Lebanese army must regain control. He added that simultaneously with the Lebanese army regaining control, Israeli forces must also leave the country. Waltz welcomed the talks between Israel and Lebanon and the resulting tripartite framework.",
         "time": "18:11",
         "ts": 1797617514
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Foreign ministers of eight regional and European countries have gathered in Berlin to discuss countering threats from the Islamic Republic in the Strait of Hormuz and ways to reduce tensions between Tehran and Washington.",
+        "time": "18:19",
+        "ts": 1797617955
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Ehsan Ghazizadeh Hashemi, representative of Sarakhs in the parliament, said the Islamic Republic has broken the naval blockade using 21 land and sea border crossings. He added the enemy tries to prevent essential goods from reaching the people and to paralyze the economy, but American and Israeli leaders still do not know the Iranian people. Ghazizadeh Hashemi called the Strait of Hormuz an important economic deterrence capacity and called for increased arms and logistical support for the armed forces.",
+        "time": "18:31",
+        "ts": 1797618685
       }
     ],
     "language": "en",
-    "packId": "20261218-105",
-    "sequence": 105,
+    "packId": "20261218-107",
+    "sequence": 107,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:17"
+    "updatedAt": "18:32"
   },
   "verified": true
 }
