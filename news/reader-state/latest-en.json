@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261218-110 seq=110 exp=1797706105",
+      "advancedStatus": "pack_id=20261218-111 seq=111 exp=1797707020",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:48",
+      "lastChecked": "19:03",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-18",
-    "expiresAt": "2026-12-19 18:48",
+    "expiresAt": "2026-12-19 19:03",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Masoud Pezeshkian, the president, spoke at a meeting with political and social activists in Fars province about the protests on 18 and 19 Dey 1404. He said mistakes and surprises occurred but not all blame was on them. He again claimed the role of foreign agents in the protests and confirmed the killing of several innocent people during these events.",
-        "time": "19:02",
-        "ts": 1797534135
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -700,14 +693,21 @@
         "text": "Abolfazl Amanollah, a sports photographer, published images of a female pitch invader at the Ghal'eh Hasan Khan stadium during the Esteghlal - Fajr Sepasi match. The female spectator reached Yaser Asani, Esteghlal's star, and hugged him. Footballi website reported that this spectator was not arrested.",
         "time": "18:45",
         "ts": 1797619513
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International saying that during severe cold, electricity is cut off and the heating package turns off. He says they are forced to turn on the gas stove to heat the house, which wastes more energy.",
+        "time": "19:01",
+        "ts": 1797620502
       }
     ],
     "language": "en",
-    "packId": "20261218-110",
-    "sequence": 110,
+    "packId": "20261218-111",
+    "sequence": 111,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:48"
+    "updatedAt": "19:03"
   },
   "verified": true
 }
