@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261218-49 seq=49 exp=1797678422",
+      "advancedStatus": "pack_id=20261218-50 seq=50 exp=1797678730",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:07",
+      "lastChecked": "11:12",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-18",
-    "expiresAt": "2026-12-19 11:07",
+    "expiresAt": "2026-12-19 11:12",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "According to reports received by Iran International, Amir Setari-rad, a teacher and martial arts coach, was killed by direct gunfire from government forces during the Iranian National Revolution in Dey 1404 in Kianmehr, Karaj. He died from a gunshot to the head while trying to help other injured protesters after being wounded in the leg.",
-        "time": "11:10",
-        "ts": 1797505850
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -700,14 +693,21 @@
         "text": "Shahran Tabari, journalist and former London City Council member, said that the arrest of individuals linked to the actions of the Islamic Republic could lead to the restriction of proxy networks of the Islamic Republic in Britain and Europe. He added that the change in British public opinion towards the Islamic Republic is hopeful for the people of Iran.",
         "time": "11:06",
         "ts": 1797591986
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The auditing firm BDO confirmed a 90 million pound error in Manchester City's financial statements. The error involved misallocation of figures between two business segments and did not affect the overall financial performance. The figures have been corrected in the current year's report.",
+        "time": "11:10",
+        "ts": 1797592249
       }
     ],
     "language": "en",
-    "packId": "20261218-49",
-    "sequence": 49,
+    "packId": "20261218-50",
+    "sequence": 50,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:07"
+    "updatedAt": "11:12"
   },
   "verified": true
 }
