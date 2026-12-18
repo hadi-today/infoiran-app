@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261218-34 seq=34 exp=1797671449",
+      "advancedStatus": "pack_id=20261218-35 seq=35 exp=1797672034",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:10",
+      "lastChecked": "09:20",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-18",
-    "expiresAt": "2026-12-19 09:10",
+    "expiresAt": "2026-12-19 09:20",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Reports received by Iran International indicate internet outages or disruptions in Isfahan, Parand, Shiraz, Mazandaran, Mashhad, and Karaj. According to citizens, VPNs have also stopped working, and internet disruptions in some areas of Tehran and Parand have disrupted banking services and card readers.",
-        "time": "09:13",
-        "ts": 1797498789
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Canadian Security Intelligence Service announced that the Islamic Republic was involved in armed attacks on the US consulate in Toronto, synagogues, and Jewish commercial centers. The head of the agency said that by identifying an agent linked to the Ministry of Intelligence, deadly plans were prevented from being carried out.",
-        "time": "09:13",
-        "ts": 1797498794
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -700,14 +686,21 @@
         "text": "Mahdi Maleki, a resident of Ab Garm village in Larijan, was arrested following the publication of posts on social media. A video of confessions attributed to him has been released, but the conditions under which it was recorded are unclear. In the video, he expresses regret for publishing posts described as \"insulting the police and the IRGC officers.\"",
         "time": "09:07",
         "ts": 1797584837
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Some Iran International viewers reported in messages to Media Bot a reduction in production of some industries to half capacity, shortage of raw materials, and frequent power outages. They said inflation and the economic crisis have caused factories, workshops, and small businesses to face difficulties paying workers' wages, rent, and taxes.",
+        "time": "09:17",
+        "ts": 1797585426
       }
     ],
     "language": "en",
-    "packId": "20261218-34",
-    "sequence": 34,
+    "packId": "20261218-35",
+    "sequence": 35,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:10"
+    "updatedAt": "09:20"
   },
   "verified": true
 }
