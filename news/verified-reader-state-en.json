@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261219-01 seq=1 exp=1797724974",
+      "advancedStatus": "pack_id=20261219-02 seq=2 exp=1797726093",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:02",
+      "lastChecked": "00:21",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-19",
-    "expiresAt": "2026-12-20 00:02",
+    "expiresAt": "2026-12-20 00:21",
     "items": [
       {
         "channel": "Iran International",
@@ -721,14 +721,21 @@
         "text": "Donald Trump, the President of the United States, said that within two years a \"very remarkable and positive\" event will happen in Cuba. He made these remarks amid increasing speculation about a possible military action by Washington against Havana. Trump declined to provide further details about Washington's plans regarding Cuba.",
         "time": "00:01",
         "ts": 1797638517
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Abu Hussein al-Humaidawi, Secretary General of Kata'ib Hezbollah Iraq, accused the Iraqi Prime Minister of violating the agreement on arms regulation and said the US confiscated the group's weapons through the Iraqis. He warned that harming Kata'ib Hezbollah forces and their families \"will have a heavy price\" and emphasized continued support for the Islamic Republic. Iraqi Prime Minister Ali Faleh al-Zaydi had ordered the dissolution of Popular Mobilization Forces brigades 45, 46, and 47, and Iraqi officials reported the completion of the withdrawal of these brigades' forces from Jurf al-Sakhar.",
+        "time": "00:18",
+        "ts": 1797639524
       }
     ],
     "language": "en",
-    "packId": "20261219-01",
-    "sequence": 1,
+    "packId": "20261219-02",
+    "sequence": 2,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:02"
+    "updatedAt": "00:21"
   },
   "verified": true
 }
