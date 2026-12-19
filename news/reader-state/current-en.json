@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261219-103 seq=103 exp=1797794162",
+      "advancedStatus": "pack_id=20261219-104 seq=104 exp=1797794765",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:16",
+      "lastChecked": "19:26",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-19",
-    "expiresAt": "2026-12-20 19:16",
+    "expiresAt": "2026-12-20 19:26",
     "items": [
       {
         "channel": "HRANA",
@@ -749,14 +749,21 @@
         "text": "Reza Ahmadi, deputy supervisor of the National Foundation of Computer Games, announced the decision of the Committee for Determining Instances of Criminal Content to ban the distribution and publication of the video game GTA in Iran. This ban includes all websites and stores offering computer games. Ahmadi defended this restriction based on the \"content nature\" of the game and stated that the GTA series is rated for adults in many countries.",
         "time": "19:12",
         "ts": 1797707569
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Leila Pashaei, a citizen from Sanandaj, was sentenced to 25 months of imprisonment by the fourth branch of the Kurdistan Province Court of Appeal.",
+        "time": "19:23",
+        "ts": 1797708198
       }
     ],
     "language": "en",
-    "packId": "20261219-103",
-    "sequence": 103,
+    "packId": "20261219-104",
+    "sequence": 104,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:16"
+    "updatedAt": "19:26"
   },
   "verified": true
 }
