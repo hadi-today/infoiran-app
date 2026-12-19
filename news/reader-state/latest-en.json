@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261219-98 seq=98 exp=1797790291",
+      "advancedStatus": "pack_id=20261219-99 seq=99 exp=1797791110",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:11",
+      "lastChecked": "18:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-19",
-    "expiresAt": "2026-12-20 18:11",
+    "expiresAt": "2026-12-20 18:25",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mike Waltz, the US ambassador to the United Nations, said Hezbollah must be disarmed region by region and the Lebanese army must regain control. He added that simultaneously with the Lebanese army regaining control, Israeli forces must also leave the country. Waltz welcomed the talks between Israel and Lebanon and the resulting tripartite framework.",
-        "time": "18:11",
-        "ts": 1797617514
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Foreign ministers of eight regional and European countries have gathered in Berlin to discuss countering threats from the Islamic Republic in the Strait of Hormuz and ways to reduce tensions between Tehran and Washington.",
-        "time": "18:19",
-        "ts": 1797617955
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -763,14 +749,21 @@
         "text": "Reports indicate increased US security measures following threats from the Islamic Republic. The sale of seven billion dollars worth of weapons to Israel has also been reported. An air operation by the UAE deep inside Iranian territory has been reported as well.",
         "time": "18:09",
         "ts": 1797703753
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Alireza Namvar Haghighi, a political analyst, pointed to Trump's limitations in continuing the war with the Islamic Republic and said he is seeking a dignified end and tangible achievement to justify the start of the war. He added that Israeli intelligence and operational cooperation could help the US achieve this goal.",
+        "time": "18:23",
+        "ts": 1797704618
       }
     ],
     "language": "en",
-    "packId": "20261219-98",
-    "sequence": 98,
+    "packId": "20261219-99",
+    "sequence": 99,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:11"
+    "updatedAt": "18:25"
   },
   "verified": true
 }
