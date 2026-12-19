@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261219-39 seq=39 exp=1797757760",
+      "advancedStatus": "pack_id=20261219-40 seq=40 exp=1797758348",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:09",
+      "lastChecked": "09:19",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-19",
-    "expiresAt": "2026-12-20 09:09",
+    "expiresAt": "2026-12-20 09:19",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Some Iran International viewers reported in messages to Media Bot a reduction in production of some industries to half capacity, shortage of raw materials, and frequent power outages. They said inflation and the economic crisis have caused factories, workshops, and small businesses to face difficulties paying workers' wages, rent, and taxes.",
-        "time": "09:17",
-        "ts": 1797585426
-      },
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Mehdi Gholian, the brother of Sepideh Gholian, has been detained in Dezful prison for over 30 days and is held without separation of crimes in ward five of the prison under poor conditions. He has been denied family visits, and the Dezful prosecutor has opposed his release. Khodarahm Gholian and Tahura Gholian, his father and niece, have been released and their legal case has been sent to court.",
-        "time": "09:17",
-        "ts": 1797585432
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -763,14 +749,21 @@
         "text": "The US government, ahead of Gadi Eisenkot's meeting with Donald Trump, is trying to bypass Congress to provide heavy weapons and defense systems to Israel. More details are in an interview with Ashkan Safaei, a reporter for Iran International.",
         "time": "09:07",
         "ts": 1797671274
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Foreign ministers of eight countries at the Berlin meeting issued a joint statement calling for an end to the Islamic Republic's attacks on commercial ships. The statement warned about disruptions in the supply chain of energy, fertilizer, and food, and threats to the security and livelihoods of people in the region and the world.",
+        "time": "09:14",
+        "ts": 1797671666
       }
     ],
     "language": "en",
-    "packId": "20261219-39",
-    "sequence": 39,
+    "packId": "20261219-40",
+    "sequence": 40,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:09"
+    "updatedAt": "09:19"
   },
   "verified": true
 }
