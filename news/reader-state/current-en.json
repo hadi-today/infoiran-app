@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261219-12 seq=12 exp=1797740848",
+      "advancedStatus": "pack_id=20261219-13 seq=13 exp=1797741689",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:27",
+      "lastChecked": "04:41",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-19",
-    "expiresAt": "2026-12-20 04:27",
+    "expiresAt": "2026-12-20 04:41",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Saeed Ghaseminejad, director of the Iran Prosperity Project, said the economic outlook for Iran in winter is bleak and the inflation rate is very likely to exceed 100 percent by spring. He attributed the 60 percent increase in government employees' salaries without wealth production backing as a factor intensifying inflation and said the Islamic Republic distributes misery instead of welfare.",
-        "time": "04:38",
-        "ts": 1797568690
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -763,14 +756,21 @@
         "text": "Reuters reported that members of the UN Security Council have not reached an agreement on the successor to Antonio Guterres and intend to appoint an interim head to manage the organization for the first time. Guterres' term ends on December 31, and the UN Charter does not provide a mechanism for managing a leadership vacuum. Elvy Alfaro de Alba, Panama's ambassador to the UN, said the council members will meet on Monday to reach consensus on an interim Secretary-General.",
         "time": "04:22",
         "ts": 1797654154
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Maryam Dehkordi, a journalist and editorial member of IranWire, says that widespread repression may have kept people off the streets, but their anger and suffering remain a fire under the ashes.",
+        "time": "04:38",
+        "ts": 1797655104
       }
     ],
     "language": "en",
-    "packId": "20261219-12",
-    "sequence": 12,
+    "packId": "20261219-13",
+    "sequence": 13,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:27"
+    "updatedAt": "04:41"
   },
   "verified": true
 }
