@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261219-02 seq=2 exp=1797726093",
+      "advancedStatus": "pack_id=20261219-03 seq=3 exp=1797726952",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:21",
+      "lastChecked": "00:35",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-19",
-    "expiresAt": "2026-12-20 00:21",
+    "expiresAt": "2026-12-20 00:35",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Esmaeil Baqaei, spokesperson for the Ministry of Foreign Affairs of the Islamic Republic, reacted to Amnesty International's report about the transfer of American soldiers to hotels and civilian buildings in the Gulf countries, calling this action a violation of international humanitarian law and a threat to the security of the citizens of these countries. Baqaei accused the US of using civilians as human shields and said that the host countries of American soldiers have also endangered the security of their citizens by this action. Iran International's investigations show that since the start of the war, the military and security forces of the Islamic Republic have deployed their forces and equipment in at least 70 civilian locations in 17 provinces.",
-        "time": "00:33",
-        "ts": 1797554037
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -728,14 +721,21 @@
         "text": "Abu Hussein al-Humaidawi, Secretary General of Kata'ib Hezbollah Iraq, accused the Iraqi Prime Minister of violating the agreement on arms regulation and said the US confiscated the group's weapons through the Iraqis. He warned that harming Kata'ib Hezbollah forces and their families \"will have a heavy price\" and emphasized continued support for the Islamic Republic. Iraqi Prime Minister Ali Faleh al-Zaydi had ordered the dissolution of Popular Mobilization Forces brigades 45, 46, and 47, and Iraqi officials reported the completion of the withdrawal of these brigades' forces from Jurf al-Sakhar.",
         "time": "00:18",
         "ts": 1797639524
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Supporters of Hezbollah Lebanon attacked the Prime Minister's headquarters in Beirut on the evening of Friday, 27 Azar, and clashed with army and riot police forces. Media reported gunfire, fires, and the closure of several main streets. The clashes occurred after the adoption of Security Council Resolution 2844 regarding the withdrawal of UNIFIL forces.",
+        "time": "00:30",
+        "ts": 1797640245
       }
     ],
     "language": "en",
-    "packId": "20261219-02",
-    "sequence": 2,
+    "packId": "20261219-03",
+    "sequence": 3,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:21"
+    "updatedAt": "00:35"
   },
   "verified": true
 }
