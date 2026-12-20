@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-95 seq=95 exp=1797863641",
+      "advancedStatus": "pack_id=20261220-96 seq=96 exp=1797863903",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:34",
+      "lastChecked": "14:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 14:34",
+    "expiresAt": "2026-12-21 14:38",
     "items": [
       {
         "channel": "Iran International",
@@ -870,6 +870,13 @@
         "ts": 1797776796
       },
       {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Hassan Mousavi, a resident of the city of Soq in the Kohgiluyeh county, was arrested two weeks ago on 16 Azar after referring to the Dehdasht prosecutor's office and was transferred to the prison of this city. According to HRANA news agency, he faces charges including propaganda against the regime and disturbing public opinion, and a temporary detention order has been issued for him until late Dey.",
+        "time": "14:29",
+        "ts": 1797776986
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "A citizen sent a video to Iran International showing a crowded line of people waiting to receive bread from a bakery in Eslamshahr. He wrote on behalf of the baker that flour is limited and he cannot bake enough bread.",
@@ -878,11 +885,11 @@
       }
     ],
     "language": "en",
-    "packId": "20261220-95",
-    "sequence": 95,
+    "packId": "20261220-96",
+    "sequence": 96,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:34"
+    "updatedAt": "14:38"
   },
   "verified": true
 }
