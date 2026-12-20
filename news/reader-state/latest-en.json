@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-68 seq=68 exp=1797853197",
+      "advancedStatus": "pack_id=20261220-69 seq=69 exp=1797853767",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:39",
+      "lastChecked": "11:49",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 11:39",
+    "expiresAt": "2026-12-21 11:49",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Today, Saturday 28 Azar, a group of retirees and pensioners of Iran Air protested in front of the Public and Revolutionary Prosecutor's Office of District 31 in Tehran against the uncertainty of health insurance status, delays in medical expense payments, suspension of basic insurance services, and stoppage of livelihood allowance payments. The protest was held after one retiree was summoned to the judiciary following a complaint by Iran Air.",
-        "time": "11:42",
-        "ts": 1797680575
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -812,14 +805,21 @@
         "text": "A citizen sent a video to Iran International on Sunday, 29 Azar, saying that passenger buses on the Birjand to Mashhad road have stopped due to snowfall and are not allowed to continue by the Qaen road police.",
         "time": "11:34",
         "ts": 1797766497
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Ali Abdollahi, Chief of the General Staff of the Armed Forces, said during a visit to the Political Deputy of IRIB on Sunday, 29 Azar, that their production capacity in wartime is very good and they have almost replaced everything they have fired. He also said that IRIB has played a prominent role in this war and is at the forefront, serving as the reference for verifying all news and rumors in society.",
+        "time": "11:45",
+        "ts": 1797767103
       }
     ],
     "language": "en",
-    "packId": "20261220-68",
-    "sequence": 68,
+    "packId": "20261220-69",
+    "sequence": 69,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:39"
+    "updatedAt": "11:49"
   },
   "verified": true
 }
