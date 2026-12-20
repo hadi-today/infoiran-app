@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-80 seq=80 exp=1797858276",
+      "advancedStatus": "pack_id=20261220-81 seq=81 exp=1797858574",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:04",
+      "lastChecked": "13:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 13:04",
+    "expiresAt": "2026-12-21 13:09",
     "items": [
       {
         "channel": "خبرگزاری هرانا",
@@ -724,17 +724,23 @@
         "ts": 1797771406
       },
       {
+        "channel": "خبرگزاری هرانا",
+        "text": "علی نیکزاد، نایب‌رئیس مجلس، اعلام کرد که افزایش ۶۰ درصدی حقوق کارکنان دولت، نیروهای مسلح و بازنشستگان با توجه به نرخ بالای تورم قادر به جبران کاهش قدرت خرید نخواهد بود. وی نرخ تورم را بیش از ۸۰ تا ۹۰ درصد عنوان کرد و احتمال افزایش ۷۰ تا ۷۵ درصدی حقوق این گروه‌ها در جریان بررسی بودجه در مجلس را مطرح کرد. نیکزاد بر ضرورت اولویت‌بخشی به مهار تورم به جای تمرکز صرف بر افزایش حقوق تأکید کرد.",
+        "time": "12:59",
+        "ts": 1797771572
+      },
+      {
         "channel": "ایران اینترنشنال",
         "text": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال می‌گوید به دلیل گرانی‌ها، ناهار آنها فقط عدس و سیب‌زمینی شده و مدت‌هاست که مرغ و گوشت نخورده‌اند.",
         "time": "13:01",
         "ts": 1797771679
       }
     ],
-    "packId": "20261220-80",
-    "sequence": 80,
+    "packId": "20261220-81",
+    "sequence": 81,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "13:04"
+    "updatedAt": "13:09"
   },
   "verified": true
 }
