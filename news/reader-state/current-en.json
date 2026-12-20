@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-102 seq=102 exp=1797865596",
+      "advancedStatus": "pack_id=20261220-103 seq=103 exp=1797865878",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:06",
+      "lastChecked": "15:11",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 15:06",
+    "expiresAt": "2026-12-21 15:11",
     "items": [
       {
         "channel": "HRANA",
@@ -882,14 +882,21 @@
         "text": "Asghar Taghavi, the governor of Malard, said on Sunday, 29 Azar, that reports about the car explosion in Safadasht being \"terrorist\" have not been confirmed yet and the cause of the incident is under investigation. The explosion left two dead. Taghavi added that according to the initial report, a parked Nissan vehicle exploded beside the road and caused an accident to a passing car.",
         "time": "15:02",
         "ts": 1797778922
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Jean-Noël Barrot, French Foreign Minister, said France used its military capability to defend Israel during missile attacks by the Islamic Republic in 2024. He added Paris played a role in approving several sanction packages against the Islamic Republic and supported the return of UN sanctions in Shahrivar 1404. Barrot also announced the formation of a joint task force with Israel to counter threats from the Islamic Republic and said France attributed a large-scale cyberattack on over 700 retail websites to the IRGC.",
+        "time": "15:08",
+        "ts": 1797779291
       }
     ],
     "language": "en",
-    "packId": "20261220-102",
-    "sequence": 102,
+    "packId": "20261220-103",
+    "sequence": 103,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:06"
+    "updatedAt": "15:11"
   },
   "verified": true
 }
