@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-15 seq=15 exp=1797829257",
+      "advancedStatus": "pack_id=20261220-16 seq=16 exp=1797829824",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "05:00",
+      "lastChecked": "05:10",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 05:00",
+    "expiresAt": "2026-12-21 05:10",
     "items": [
       {
         "channel": "Iran International",
@@ -700,14 +700,21 @@
         "text": "Alireza Namvar Haghighi, a political analyst, says that the naval blockade and the halt of oil exports have intensified the disputes within the power structure of the Islamic Republic. According to him, instead of focusing on the economic and political consequences of this situation, the government has turned its attention to developments in the US and the possible support from China and Russia.",
         "time": "04:56",
         "ts": 1797742601
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Farzin Nadimi, a senior defense and security researcher at the Washington Institute, says that UAE fighter jets, especially with aerial refueling and support from the US and Israel, have the capability to conduct operations deep inside Iran. He also said that military cooperation between the UAE and Israel will likely expand.",
+        "time": "05:06",
+        "ts": 1797743178
       }
     ],
     "language": "en",
-    "packId": "20261220-15",
-    "sequence": 15,
+    "packId": "20261220-16",
+    "sequence": 16,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "05:00"
+    "updatedAt": "05:10"
   },
   "verified": true
 }
