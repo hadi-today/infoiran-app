@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-65 seq=65 exp=1797852361",
+      "advancedStatus": "pack_id=20261220-66 seq=66 exp=1797852633",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:26",
+      "lastChecked": "11:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 11:26",
+    "expiresAt": "2026-12-21 11:30",
     "items": [
       {
         "channel": "Iran International",
@@ -805,14 +805,21 @@
         "text": "Arash Azarmi, economic editor of Iran International, referred to Masoud Pezeshkian's remarks about alternative oil export routes and said Iran's oil production has reached 1.8 million barrels per day, which is not even enough to meet domestic refinery needs. He added that Pezeshkian's statements seemed to have a promotional aspect to gain the oil minister's vote of confidence.",
         "time": "11:21",
         "ts": 1797765719
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Simultaneous with snowfall and rain in parts of Iran, citizens reported an increase in the duration of power outages and the cooling of their homes. Some citizens said that power and gas outages caused disruptions in work equipment and destruction of their products. This issue has forced some businesses to close.",
+        "time": "11:28",
+        "ts": 1797766135
       }
     ],
     "language": "en",
-    "packId": "20261220-65",
-    "sequence": 65,
+    "packId": "20261220-66",
+    "sequence": 66,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:26"
+    "updatedAt": "11:30"
   },
   "verified": true
 }
