@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-110 seq=110 exp=1797868878",
+      "advancedStatus": "pack_id=20261220-111 seq=111 exp=1797869156",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:01",
+      "lastChecked": "16:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 16:01",
+    "expiresAt": "2026-12-21 16:05",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Navy of the Islamic Revolutionary Guard Corps announced that with the explosion and fire on two more oil tankers in the eastern Strait of Hormuz, the number of oil tankers that have exploded in this area since the morning of Saturday, 28 Azar, has reached four. The IRGC said two \"violating\" oil tankers caught fire and exploded while transferring crude oil and did not explain the cause of the explosions. The IRGC Navy also stated that it monitors the activities of vessels violating regulations and that action against them will not be limited to the place of violation.",
-        "time": "16:02",
-        "ts": 1797696157
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -896,14 +889,21 @@
         "text": "Azadeh Rezapour said her brother Ehsan Rezapour returned to Iran after 15 years in Germany to attend a memorial for those killed in the Dey protests, but security agents detained him and subjected him to torture. He lost sight in his right eye, hearing in his right ear, and his jaw was broken. Ehsan Rezapour died on 17 Farvardin 1405 after enduring torture and psychological pressure.",
         "time": "15:57",
         "ts": 1797782268
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The judiciary announced today, Sunday 29 Azar, the arrest of a media activist by order of the Tehran prosecutor. Fars News Agency identified this individual as Yashar Soltani.",
+        "time": "16:04",
+        "ts": 1797782640
       }
     ],
     "language": "en",
-    "packId": "20261220-110",
-    "sequence": 110,
+    "packId": "20261220-111",
+    "sequence": 111,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:01"
+    "updatedAt": "16:05"
   },
   "verified": true
 }
