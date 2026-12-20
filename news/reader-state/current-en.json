@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-20 seq=20 exp=1797833195",
+      "advancedStatus": "pack_id=20261220-21 seq=21 exp=1797833770",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "06:06",
+      "lastChecked": "06:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 06:06",
+    "expiresAt": "2026-12-21 06:16",
     "items": [
       {
         "channel": "Iran International",
@@ -714,14 +714,21 @@
         "text": "Donald Trump spoke about the possibility of withdrawing American troops from South Korea and meeting Kim Jong Un next year during a meeting with the South Korean president.",
         "time": "06:03",
         "ts": 1797746590
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Masoud Pezeshkian, the head of the Islamic Republic government, said in the confidence session for the proposed oil minister on Sunday, 29 Azar, that they plan to convert oil into other products domestically and if there comes a time when they are prevented from exporting oil via the sea, they will use alternative routes. Pezeshkian added that despite all sanctions and threats, they have powerfully pursued alternative routes. He also said that they are pursuing reforms in the structure of oil, gas, petroleum products, and fields to the best of their ability.",
+        "time": "06:13",
+        "ts": 1797747236
       }
     ],
     "language": "en",
-    "packId": "20261220-20",
-    "sequence": 20,
+    "packId": "20261220-21",
+    "sequence": 21,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "06:06"
+    "updatedAt": "06:16"
   },
   "verified": true
 }
