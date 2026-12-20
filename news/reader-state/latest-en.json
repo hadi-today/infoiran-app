@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-80 seq=80 exp=1797858276",
+      "advancedStatus": "pack_id=20261220-81 seq=81 exp=1797858574",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:04",
+      "lastChecked": "13:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 13:04",
+    "expiresAt": "2026-12-21 13:09",
     "items": [
       {
         "channel": "HRANA",
@@ -842,6 +842,13 @@
         "ts": 1797771406
       },
       {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Ali Nikzad, the deputy speaker of the parliament, stated that even a 60% increase in salaries for government employees, armed forces, and retirees will not compensate for the decrease in their purchasing power due to the high inflation rate. He described the inflation rate as over 80 to 90 percent and mentioned the possibility of a 70 to 75 percent salary increase for these groups during the budget review in parliament. Nikzad emphasized the necessity of prioritizing inflation control instead of focusing solely on salary increases.",
+        "time": "12:59",
+        "ts": 1797771572
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "A citizen reported to Iran International via a video that due to rising prices, their lunch consists only of lentils and potatoes, and they have not eaten chicken or meat for a long time.",
@@ -850,11 +857,11 @@
       }
     ],
     "language": "en",
-    "packId": "20261220-80",
-    "sequence": 80,
+    "packId": "20261220-81",
+    "sequence": 81,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:04"
+    "updatedAt": "13:09"
   },
   "verified": true
 }
