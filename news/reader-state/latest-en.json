@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-24 seq=24 exp=1797836596",
+      "advancedStatus": "pack_id=20261220-25 seq=25 exp=1797836889",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:03",
+      "lastChecked": "07:08",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 07:03",
+    "expiresAt": "2026-12-21 07:08",
     "items": [
       {
         "channel": "Iran International",
@@ -728,14 +728,21 @@
         "text": "Dana Stroul, director of research at the Washington Institute, said that despite the Trump administration's efforts to use different terms, what is happening against the Islamic Republic meets the criteria of war in terms of the amount of ammunition used and the endangerment of American forces. She added that Congress is sensitive about continuing operations after the legal 60-day deadline expires.",
         "time": "07:01",
         "ts": 1797750067
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Kent Pollack, deputy policy director at the Washington Institute, said that despite the success of US air operations and the effective implementation of the naval blockade, Washington has not yet won the war against the Islamic Republic. He added that the US has neither completely destroyed the regime's military capability nor weakened its will to continue the war; therefore, the war may continue for a long time.",
+        "time": "07:04",
+        "ts": 1797750255
       }
     ],
     "language": "en",
-    "packId": "20261220-24",
-    "sequence": 24,
+    "packId": "20261220-25",
+    "sequence": 25,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:03"
+    "updatedAt": "07:08"
   },
   "verified": true
 }
