@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-86 seq=86 exp=1797860010",
+      "advancedStatus": "pack_id=20261220-87 seq=87 exp=1797860295",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:33",
+      "lastChecked": "13:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 13:33",
+    "expiresAt": "2026-12-21 13:38",
     "items": [
       {
         "channel": "Iran International",
@@ -861,14 +861,21 @@
         "text": "Power outage occurred during the speech of the Deputy Commander of the IRGC, Sardar Izadi. He was saying that Iran has not only brought superpowers to their knees today, but since the eight-year war, the Islamic Republic has been working to bring down the superpowers of the East and West.",
         "time": "13:27",
         "ts": 1797773230
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International showing that the lights of a shrine in the city of Maragheh are on. He says the city's electricity is cut off and only this shrine has power, and all its lights are on for the presence of five people.",
+        "time": "13:34",
+        "ts": 1797773664
       }
     ],
     "language": "en",
-    "packId": "20261220-86",
-    "sequence": 86,
+    "packId": "20261220-87",
+    "sequence": 87,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:33"
+    "updatedAt": "13:38"
   },
   "verified": true
 }
