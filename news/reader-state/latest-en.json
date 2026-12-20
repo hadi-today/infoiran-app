@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-05 seq=5 exp=1797817746",
+      "advancedStatus": "pack_id=20261220-06 seq=6 exp=1797820717",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:49",
+      "lastChecked": "02:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 01:49",
+    "expiresAt": "2026-12-21 02:38",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Fox News reported that the decision of Marco Rubio, the US Secretary of State, has paved the way for the possible deportation of thousands of Somali refugees. The US State Department announced that about 4,400 Somali refugees have been living in the country for more than a year but have not yet received green cards. It is still unclear when the Department of Homeland Security will start the deportations and whether all these individuals will be targeted.",
-        "time": "02:25",
-        "ts": 1797647142
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Embassy of the Islamic Republic in the UK stated there is no documented connection between the activities of the two convicted individuals and the Iranian government, calling the court ruling based on Iranophobia. London's Old Bailey court sentenced Mostafa Sepahvand and Farhad Javadi-Mansh to prison for cooperating with the IRGC and planning to target two Iran International journalists. London police said these two monitored UK residents on behalf of the IRGC, and the Islamic Republic's actions against Iran International journalists continue.",
-        "time": "02:32",
-        "ts": 1797647572
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -721,14 +707,21 @@
         "text": "Times of Israel reported that a rally of thousands of right-wing protesters in Tel Aviv, called by Benjamin Netanyahu, turned violent. More than 20 people were arrested and 34, including 9 officers, were hospitalized. Police said 29 officers were injured.",
         "time": "01:17",
         "ts": 1797729420
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Marco Rubio, US Secretary of State, said that 80 percent of the Strait of Hormuz has largely reopened. He emphasized that the only oil that cannot exit is Iranian oil, and this is the result of actions by Donald Trump and the US military.",
+        "time": "02:36",
+        "ts": 1797734196
       }
     ],
     "language": "en",
-    "packId": "20261220-05",
-    "sequence": 5,
+    "packId": "20261220-06",
+    "sequence": 6,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "01:49"
+    "updatedAt": "02:38"
   },
   "verified": true
 }
