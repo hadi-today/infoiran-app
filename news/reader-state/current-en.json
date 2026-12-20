@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-22 seq=22 exp=1797835734",
+      "advancedStatus": "pack_id=20261220-23 seq=23 exp=1797836306",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "06:48",
+      "lastChecked": "06:58",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 06:48",
+    "expiresAt": "2026-12-21 06:58",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Iran's pharmaceutical system has faced challenges such as rising drug prices and shortages following economic changes and the consequences of the 40-day war. Due to increased costs and reduced insurance coverage, many patients cannot afford their full prescribed medications and have had to shorten treatment periods or omit some drugs. This situation has imposed severe financial pressure on patients and changed drug consumption patterns.",
-        "time": "06:57",
-        "ts": 1797663449
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -721,14 +714,21 @@
         "text": "Rouhollah Rahimpour, a journalist and political analyst, says that attacks on commercial ships cannot break the naval blockade and may lead to the formation of new coalitions against the Islamic Republic. According to him, these attacks increase political, military, and economic pressures on Tehran.",
         "time": "06:44",
         "ts": 1797749074
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Ben Sabti, a researcher on Iran and Israel, says the new Israeli government is more cautious in its statements about the Islamic Republic, but in practice will not ignore Tehran's threats. According to him, protests by Benjamin Netanyahu's supporters could also make the ruling coalition more fragile.",
+        "time": "06:55",
+        "ts": 1797749720
       }
     ],
     "language": "en",
-    "packId": "20261220-22",
-    "sequence": 22,
+    "packId": "20261220-23",
+    "sequence": 23,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "06:48"
+    "updatedAt": "06:58"
   },
   "verified": true
 }
