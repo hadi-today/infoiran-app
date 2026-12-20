@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-106 seq=106 exp=1797866733",
+      "advancedStatus": "pack_id=20261220-109 seq=109 exp=1797867834",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:25",
+      "lastChecked": "15:43",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 15:25",
+    "expiresAt": "2026-12-21 15:43",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video to Iran International criticizing the nighttime cut of gas and electricity in a village in Gorgan, saying residents are forced to gather wood from the forest for fuel and heating. He addressed the Islamic Republic saying, \"You closed the strait to make Europe unsafe, but our own people are suffering.\"",
-        "time": "15:30",
-        "ts": 1797694212
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -889,14 +882,35 @@
         "text": "The police commander of Somesara reported the arrest of a citizen in this county for what was described as \"spreading false information and disturbing public opinion in cyberspace.\"",
         "time": "15:23",
         "ts": 1797780187
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Joint Maritime Information Center in its latest assessment on Sunday, 29 Azar, declared the threat level in the Strait of Hormuz as \"severe\" and warned that the likelihood of intentional attacks on ships is very high. Official sources have confirmed projectile hits on 12 ships since 10 Azar. The center also stated that in the 72 hours leading up to 29 Azar, no new attacks or disruptions have been confirmed.",
+        "time": "15:32",
+        "ts": 1797780757
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen sent a video to Iran International, sarcastically saying: \"The children's dinner every night has become potatoes and eggs. We are thankful to the Islamic Republic that we can still buy these.\"",
+        "time": "15:34",
+        "ts": 1797780866
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Ministry of Sports and Youth of the Islamic Republic government announced that all sports facilities under this ministry across Iran will be closed on Tuesday, 1 Dey, due to cold weather and the necessity of energy consumption management. Provincial sports and youth departments have been tasked with notifying their affiliated sports complexes of this decision and supervising its implementation. The nationwide closure of sports facilities is being implemented as the government once again resorts to closing public centers to manage energy consumption.",
+        "time": "15:42",
+        "ts": 1797781357
       }
     ],
     "language": "en",
-    "packId": "20261220-106",
-    "sequence": 106,
+    "packId": "20261220-109",
+    "sequence": 109,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:25"
+    "updatedAt": "15:43"
   },
   "verified": true
 }
