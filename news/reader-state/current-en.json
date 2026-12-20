@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261220-79 seq=79 exp=1797857991",
+      "advancedStatus": "pack_id=20261220-80 seq=80 exp=1797858276",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:59",
+      "lastChecked": "13:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-20",
-    "expiresAt": "2026-12-21 12:59",
+    "expiresAt": "2026-12-21 13:04",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Rasoul Badaqi, a teachers' union activist, was arrested today at his home by security forces. At the same time, several of his electronic devices were confiscated by the agents.",
-        "time": "13:00",
-        "ts": 1797685256
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -847,14 +840,21 @@
         "text": "The Cabinet of the Islamic Republic government has approved that due to an energy shortage, all government offices and centers in Iran will be closed on Tuesday, the first of Dey. According to the government resolution, bank on-call branches, service centers, and law enforcement will continue their activities, and education will be held virtually with a two-hour delay.",
         "time": "12:56",
         "ts": 1797771406
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen reported to Iran International via a video that due to rising prices, their lunch consists only of lentils and potatoes, and they have not eaten chicken or meat for a long time.",
+        "time": "13:01",
+        "ts": 1797771679
       }
     ],
     "language": "en",
-    "packId": "20261220-79",
-    "sequence": 79,
+    "packId": "20261220-80",
+    "sequence": 80,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:59"
+    "updatedAt": "13:04"
   },
   "verified": true
 }
