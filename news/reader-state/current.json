@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-87 seq=87 exp=1797950134",
+      "advancedStatus": "pack_id=20261221-88 seq=88 exp=1797950399",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:35",
+      "lastChecked": "14:39",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 14:35",
+    "expiresAt": "2026-12-22 14:39",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -784,17 +784,23 @@
         "ts": 1797863061
       },
       {
+        "channel": "خبرگزاری هرانا",
+        "text": "دادستان سوادکوه اعلام کرد که شماری از شهروندان در ارتباط با اعتراضات دی‌ماه ۱۴۰۴ و جنگ اخیر در این شهرستان شناسایی و بازداشت شدند. این مقام قضایی به تعداد بازداشت‌شدگان اشاره نکرد.",
+        "time": "14:32",
+        "ts": 1797863528
+      },
+      {
         "channel": "ایران اینترنشنال",
         "text": "بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، در پارلمان این کشور گفت دستور حمله گسترده به ایران را صادر کرده بود، اما دولت جدید این عملیات را لغو کرد. او تاکید کرد از هرگونه اقدام دولت کنونی علیه جمهوری اسلامی حمایت می‌کند.",
         "time": "14:32",
         "ts": 1797863552
       }
     ],
-    "packId": "20261221-87",
-    "sequence": 87,
+    "packId": "20261221-88",
+    "sequence": 88,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "14:35"
+    "updatedAt": "14:39"
   },
   "verified": true
 }
