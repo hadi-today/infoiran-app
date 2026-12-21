@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-79 seq=79 exp=1797948157",
+      "advancedStatus": "pack_id=20261221-80 seq=80 exp=1797948402",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:02",
+      "lastChecked": "14:06",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 14:02",
+    "expiresAt": "2026-12-22 14:06",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The UK Maritime Trade Operations Center reported receiving a report of an incident involving an oil tanker 42 kilometers south of the port of Faw in Iraq. A third source reported receiving an emergency message from the tanker stating that an unknown projectile hit the tanker and caused damage. The UK Maritime Trade Operations Center stated that it has not received any reports of casualties from this incident so far.",
-        "time": "14:06",
-        "ts": 1797775584
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -903,14 +896,21 @@
         "text": "The deputy prosecutor of Mashhad reported the identification of 60 working children in the city during the first six months of the current year. He stated that this figure does not include all working children in Mashhad and only covers children working on the streets and in informal jobs, especially at intersections.",
         "time": "14:01",
         "ts": 1797861691
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Siamak Teddin Tahmasebi, a journalist and opponent of the Islamic Republic, said that the perpetrators of the attempt to assassinate him have been prosecuted, but the main instigators remain free. According to him, senior officials of the Ministry of Intelligence and the Intelligence of the IRGC have been involved in this case.",
+        "time": "14:03",
+        "ts": 1797861804
       }
     ],
     "language": "en",
-    "packId": "20261221-79",
-    "sequence": 79,
+    "packId": "20261221-80",
+    "sequence": 80,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:02"
+    "updatedAt": "14:06"
   },
   "verified": true
 }
