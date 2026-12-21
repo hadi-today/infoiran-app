@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-48 seq=48 exp=1797935994",
+      "advancedStatus": "pack_id=20261221-49 seq=49 exp=1797936252",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:39",
+      "lastChecked": "10:44",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 10:39",
+    "expiresAt": "2026-12-22 10:44",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Japanese company Olympus announced that after about 35 years of activity in the Iranian market, it will stop supplying new products to Iran. Support for existing devices will continue. It is still unclear what consequences the halt in sales of new equipment will have for healthcare centers and patients in Iran.",
-        "time": "10:43",
-        "ts": 1797763412
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -917,14 +910,21 @@
         "text": "A citizen was arrested in Kohgiluyeh and Boyer-Ahmad province due to alleged connections with an opposition group and actions against national security in cyberspace. The case has been referred to judicial authorities.",
         "time": "10:37",
         "ts": 1797849462
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Messages received by Iran International report heavy snowfall and rain in the country, several-hour blackouts, and the start of gas cuts in some provinces. At the same time, the government announced the closure of all offices and schools for Tuesday.",
+        "time": "10:40",
+        "ts": 1797849603
       }
     ],
     "language": "en",
-    "packId": "20261221-48",
-    "sequence": 48,
+    "packId": "20261221-49",
+    "sequence": 49,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:39"
+    "updatedAt": "10:44"
   },
   "verified": true
 }
