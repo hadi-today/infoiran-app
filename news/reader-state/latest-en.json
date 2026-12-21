@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-80 seq=80 exp=1797948402",
+      "advancedStatus": "pack_id=20261221-81 seq=81 exp=1797948645",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:06",
+      "lastChecked": "14:10",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 14:06",
+    "expiresAt": "2026-12-22 14:10",
     "items": [
       {
         "channel": "Iran International",
@@ -903,14 +903,21 @@
         "text": "Siamak Teddin Tahmasebi, a journalist and opponent of the Islamic Republic, said that the perpetrators of the attempt to assassinate him have been prosecuted, but the main instigators remain free. According to him, senior officials of the Ministry of Intelligence and the Intelligence of the IRGC have been involved in this case.",
         "time": "14:03",
         "ts": 1797861804
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Emmanuel Macron, President of France, arrived in Beirut for a two-day visit. He will meet with French soldiers and senior Lebanese officials during this trip. This visit comes after demonstrations by Hezbollah supporters against the disarmament of the group.",
+        "time": "14:07",
+        "ts": 1797862078
       }
     ],
     "language": "en",
-    "packId": "20261221-80",
-    "sequence": 80,
+    "packId": "20261221-81",
+    "sequence": 81,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:06"
+    "updatedAt": "14:10"
   },
   "verified": true
 }
