@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-74 seq=74 exp=1797946433",
+      "advancedStatus": "pack_id=20261221-75 seq=75 exp=1797946709",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:33",
+      "lastChecked": "13:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 13:33",
+    "expiresAt": "2026-12-22 13:38",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video to Iran International showing that the lights of a shrine in the city of Maragheh are on. He says the city's electricity is cut off and only this shrine has power, and all its lights are on for the presence of five people.",
-        "time": "13:34",
-        "ts": 1797773664
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -896,14 +889,21 @@
         "text": "A citizen sent a video to Iran International saying that a pharmaceutical company put only a small amount of powder inside the penicillin vial, which is insufficient for treating the disease.",
         "time": "13:33",
         "ts": 1797860003
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Benjamin Netanyahu said in the Israeli parliament that Eisenkot and Lieberman canceled preparations for an attack on Iran in their first decision. He considered the overthrow of the Islamic Republic as the only way to completely and permanently remove the threat of weapons of mass destruction in Iran's possession. Netanyahu added that 12 days before this speech, they had ordered a state of readiness for a large-scale attack on Iran, which would weaken the Islamic Republic.",
+        "time": "13:33",
+        "ts": 1797860014
       }
     ],
     "language": "en",
-    "packId": "20261221-74",
-    "sequence": 74,
+    "packId": "20261221-75",
+    "sequence": 75,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:33"
+    "updatedAt": "13:38"
   },
   "verified": true
 }
