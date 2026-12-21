@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-105 seq=105 exp=1797956132",
+      "advancedStatus": "pack_id=20261221-106 seq=106 exp=1797956653",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:15",
+      "lastChecked": "16:24",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 16:15",
+    "expiresAt": "2026-12-22 16:24",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -770,13 +770,19 @@
         "text": "خبرنگار اسکای‌نیوز عربی دوشنبه ۳۰ آذر از هدف قرار گرفتن یک مقام ایرانی در حمله به خودرویی در جاده بین‌المللی بغداد به بصره خبر داد. شبکه الحدث گزارش داد این خودرو هدف حمله پهپادی قرار گرفته است. بر اثر آتش‌سوزی این خودرو دو نفر کشته و یک نفر زخمی شدند.",
         "time": "16:11",
         "ts": 1797869511
+      },
+      {
+        "channel": "خبرگزاری هرانا",
+        "text": "یک زوج اهل سبزوار توسط نیروهای امنیتی در منزل خود بازداشت و به زندان این شهرستان منتقل شدند. هویت یکی از آنان یاسر مظفرآبادی احراز شده است. این زوج هفته گذشته بازداشت شده‌اند.",
+        "time": "16:23",
+        "ts": 1797870190
       }
     ],
-    "packId": "20261221-105",
-    "sequence": 105,
+    "packId": "20261221-106",
+    "sequence": 106,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "16:15"
+    "updatedAt": "16:24"
   },
   "verified": true
 }
