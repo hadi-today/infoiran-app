@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-35 seq=35 exp=1797930782",
+      "advancedStatus": "pack_id=20261221-36 seq=36 exp=1797931064",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:13",
+      "lastChecked": "09:17",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 09:13",
+    "expiresAt": "2026-12-22 09:17",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "COVID-19 cases in Italy have more than doubled in one week, and influenza has also spread simultaneously. Some hospitals have reinstated mask usage, COVID-19 testing, and visitation restrictions. More details are in an interview with Sadaf Baghbani, a reporter for Iran International.",
-        "time": "09:17",
-        "ts": 1797758257
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -917,14 +910,21 @@
         "text": "José Mourinho accused Spanish football referees of interfering in Real Madrid's lag behind Barcelona after a 3-0 win against Deportivo La Coruña. He claimed a \"black hand\" was behind refereeing errors against Real Madrid, especially controversial decisions involving the video assistant referee system. Mourinho stressed he does not question the referees' honesty but pointed to deliberate mistakes in previous matches.",
         "time": "09:11",
         "ts": 1797844312
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The official Saudi Arabian news agency reported on Monday, December 21, that according to a Saudi Ministry of Energy official, following an attack on part of the industrial port dock in Jazan, one Filipino worker was killed and two others were injured. The Saudi Ministry of Energy official added that the attack on Sunday, December 20, caused a limited fire that was contained without disrupting port operations.",
+        "time": "09:12",
+        "ts": 1797844379
       }
     ],
     "language": "en",
-    "packId": "20261221-35",
-    "sequence": 35,
+    "packId": "20261221-36",
+    "sequence": 36,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:13"
+    "updatedAt": "09:17"
   },
   "verified": true
 }
