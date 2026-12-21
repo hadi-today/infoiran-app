@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-37 seq=37 exp=1797931318",
+      "advancedStatus": "pack_id=20261221-38 seq=38 exp=1797931830",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:21",
+      "lastChecked": "09:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 09:21",
+    "expiresAt": "2026-12-22 09:30",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Kianoush Aslani and Hojjat Fekri, Azerbaijani activists, were released from Ardabil prison on Saturday, 28 Azar, after posting a bail of one billion tomans. This was reported by HRANA news agency.",
-        "time": "09:29",
-        "ts": 1797758948
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -910,14 +903,21 @@
         "text": "The official Saudi Arabian news agency reported on Monday, December 21, that according to a Saudi Ministry of Energy official, following an attack on part of the industrial port dock in Jazan, one Filipino worker was killed and two others were injured. The Saudi Ministry of Energy official added that the attack on Sunday, December 20, caused a limited fire that was contained without disrupting port operations.",
         "time": "09:12",
         "ts": 1797844379
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Saeed Shahghaleh, a political prisoner, is serving the twenty-sixth year of his life sentence and was recently transferred from Qom prison to Qezel Hesar prison in Karaj. He is held without segregation according to the nature of crimes in the ward for prisoners accused of violent crimes. This information was reported to HRANA news agency by a knowledgeable source.",
+        "time": "09:26",
+        "ts": 1797845162
       }
     ],
     "language": "en",
-    "packId": "20261221-37",
-    "sequence": 37,
+    "packId": "20261221-38",
+    "sequence": 38,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:21"
+    "updatedAt": "09:30"
   },
   "verified": true
 }
