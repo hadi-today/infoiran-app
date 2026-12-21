@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-51 seq=51 exp=1797936526",
+      "advancedStatus": "pack_id=20261221-52 seq=52 exp=1797936787",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:48",
+      "lastChecked": "10:53",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 10:48",
+    "expiresAt": "2026-12-22 10:53",
     "items": [
       {
         "channel": "HRANA",
@@ -926,6 +926,13 @@
         "ts": 1797849626
       },
       {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Today, a group of retired telecommunications workers held a protest in the cities of Sanandaj, Kermanshah, and Tehran. The retirees demanded the implementation of regulation 89/24, enforcement of Administrative Justice Court ruling 9235, adjustment of salaries, and attention to their livelihood and healthcare issues.",
+        "time": "10:42",
+        "ts": 1797849767
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "Prince Reza Pahlavi wrote in a message on the occasion of Yalda Night that this night symbolizes the victory of light over darkness and reminds that even the longest and darkest nights have an end. He added that the light of Iran originates from the ancient history and culture and the unity of the nation, and today's struggle to reclaim the homeland is another manifestation of the historical resilience of the Iranian people. He also emphasized that national celebrations are pillars of Iranian identity and tonight we commemorate Yalda with the memory of the homeland's heroic martyrs.",
@@ -934,11 +941,11 @@
       }
     ],
     "language": "en",
-    "packId": "20261221-51",
-    "sequence": 51,
+    "packId": "20261221-52",
+    "sequence": 52,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:48"
+    "updatedAt": "10:53"
   },
   "verified": true
 }
