@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-101 seq=101 exp=1797954209",
+      "advancedStatus": "pack_id=20261221-102 seq=102 exp=1797954692",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:43",
+      "lastChecked": "15:51",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 15:43",
+    "expiresAt": "2026-12-22 15:51",
     "items": [
       {
         "channel": "Iran International",
@@ -910,14 +910,21 @@
         "text": "The Ministry of Education has issued a directive banning the admission of blind individuals to Farhangian University. This decision has prevented candidates like Reza Kashfi, who despite scoring well in interviews, was rejected during medical examinations. Soheil Moeini considers this restriction contrary to equal rights laws and Iran's commitments under the Convention on the Rights of Persons with Disabilities.",
         "time": "15:35",
         "ts": 1797867357
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A man in Baharestan killed a guard dog with a cold weapon in the street following family disputes with his father-in-law, reportedly to show power. The suspect was arrested by the police after this act and a legal case was filed against him.",
+        "time": "15:48",
+        "ts": 1797868134
       }
     ],
     "language": "en",
-    "packId": "20261221-101",
-    "sequence": 101,
+    "packId": "20261221-102",
+    "sequence": 102,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:43"
+    "updatedAt": "15:51"
   },
   "verified": true
 }
