@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-02 seq=2 exp=1797899185",
+      "advancedStatus": "pack_id=20261221-03 seq=3 exp=1797900107",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:26",
+      "lastChecked": "00:41",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 00:26",
+    "expiresAt": "2026-12-22 00:41",
     "items": [
       {
         "channel": "Iran International",
@@ -987,14 +987,21 @@
         "text": "Videos released on social media show a strange scene of a collision between a trailer and a bus on Sunday, 29 Azar, at kilometer five of the Qaen-Birjand axis. The Red Crescent Society announced that this incident has so far had no fatalities or injuries.",
         "time": "00:22",
         "ts": 1797812559
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Isaac Herzog, President of Israel, said his country has extended a hand of friendship and peace to its neighbors. He wrote on the social network X that he expects Arab neighbors to do the same. Herzog also said regarding the new Israeli government led by Gadi Eisenkot that there are opportunities to advance relations with Lebanon, Syria, and certainly to advance the peace plan in Gaza.",
+        "time": "00:40",
+        "ts": 1797813651
       }
     ],
     "language": "en",
-    "packId": "20261221-02",
-    "sequence": 2,
+    "packId": "20261221-03",
+    "sequence": 3,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:26"
+    "updatedAt": "00:41"
   },
   "verified": true
 }
