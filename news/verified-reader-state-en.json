@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261221-40 seq=40 exp=1797932076",
+      "advancedStatus": "pack_id=20261221-41 seq=41 exp=1797932335",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:34",
+      "lastChecked": "09:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-21",
-    "expiresAt": "2026-12-22 09:34",
+    "expiresAt": "2026-12-22 09:38",
     "items": [
       {
         "channel": "Iran International",
@@ -917,14 +917,21 @@
         "text": "Videos received by Iran International show that a group of Iranians living in Scotland gathered on Sunday, 29 Azar, on the eve of Yalda night in the city of Glasgow and shouted \"Stop the executions.\"",
         "time": "09:30",
         "ts": 1797845456
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Farhang Foundation held the Yalda Night ceremony at UCLA in Los Angeles for the fourteenth year. The event featured Iranian music, storytelling, and Shahnameh recitations, providing an opportunity to honor ancient Iranian traditions and pass this cultural heritage to new generations of Iranians abroad.",
+        "time": "09:36",
+        "ts": 1797845761
       }
     ],
     "language": "en",
-    "packId": "20261221-40",
-    "sequence": 40,
+    "packId": "20261221-41",
+    "sequence": 41,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:34"
+    "updatedAt": "09:38"
   },
   "verified": true
 }
