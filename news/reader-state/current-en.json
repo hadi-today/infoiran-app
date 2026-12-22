@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261222-59 seq=59 exp=1798025685",
+      "advancedStatus": "pack_id=20261222-61 seq=61 exp=1798026768",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:34",
+      "lastChecked": "11:52",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-22",
-    "expiresAt": "2026-12-23 11:34",
+    "expiresAt": "2026-12-23 11:52",
     "items": [
       {
         "channel": "Iran International",
@@ -854,14 +854,28 @@
         "text": "The detention order for Majid Saeedi, a photojournalist imprisoned in Kerman prison, has been extended for another month. He continues to be held in solitary confinement. This was reported by the HRANA news agency.",
         "time": "11:32",
         "ts": 1797939178
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Soheil Arabi, a political prisoner, was transferred from Ward 5 of Tehran's Great Prison to another ward that holds non-political crime inmates. This transfer was made without respecting the principle of crime segregation. This issue has caused concern among his relatives.",
+        "time": "11:48",
+        "ts": 1797940102
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A released video shows the daughter of the late Mehdi Eskandarian commemorating her father on Yalda night and saying: \"This is the first Yalda night without my dad by my side.\" Mehdi Eskandarian, 44 years old, was killed on 19 Dey 1404 in Fardis, Alborz province.",
+        "time": "11:49",
+        "ts": 1797940148
       }
     ],
     "language": "en",
-    "packId": "20261222-59",
-    "sequence": 59,
+    "packId": "20261222-61",
+    "sequence": 61,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:34"
+    "updatedAt": "11:52"
   },
   "verified": true
 }
