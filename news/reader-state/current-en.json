@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261222-111 seq=111 exp=1798045866",
+      "advancedStatus": "pack_id=20261222-112 seq=112 exp=1798046517",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:11",
+      "lastChecked": "17:21",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-22",
-    "expiresAt": "2026-12-23 17:11",
+    "expiresAt": "2026-12-23 17:21",
     "items": [
       {
         "channel": "Iran International",
@@ -875,14 +875,21 @@
         "text": "The Israeli army announced on Tuesday, 1 Dey, that in an airstrike on Monday, 30 Azar, in Deir al-Balah in central Gaza Strip, Mohammed Salah al-Aydi, one of the commanders of Hamas's military wing, was killed. The Israeli army said al-Aydi was a member of Hamas's money transfer network and transferred tens of millions of shekels to the group's military wing. The Israeli army accused al-Aydi of advancing terrorist plans and attempting to rebuild Hamas's capabilities, calling these actions a violation of the ceasefire.",
         "time": "17:10",
         "ts": 1797959411
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "At least three protests were held today, the first of Dey month. A group of citizens in Sanandaj gathered in front of the city municipality protesting what was described as the mayor's insult to a worker. Also, some citizens in Zahedan protested the distribution method of support packages, and refrigerated truck drivers at Rimdan border went on strike over disorder in scheduling.",
+        "time": "17:21",
+        "ts": 1797960070
       }
     ],
     "language": "en",
-    "packId": "20261222-111",
-    "sequence": 111,
+    "packId": "20261222-112",
+    "sequence": 112,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:11"
+    "updatedAt": "17:21"
   },
   "verified": true
 }
