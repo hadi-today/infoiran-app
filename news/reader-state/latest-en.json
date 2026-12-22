@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261222-83 seq=83 exp=1798036262",
+      "advancedStatus": "pack_id=20261222-84 seq=84 exp=1798036515",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:31",
+      "lastChecked": "14:35",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-22",
-    "expiresAt": "2026-12-23 14:31",
+    "expiresAt": "2026-12-23 14:35",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "The prosecutor of Savadkuh announced that several citizens were identified and arrested in connection with the protests of Dey 1404 and the recent war in this county. The judicial official did not mention the number of arrested citizens.",
-        "time": "14:32",
-        "ts": 1797863528
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Benjamin Netanyahu, former Prime Minister of Israel, said in the country's parliament that he had ordered a large-scale attack on Iran, but the new government canceled the operation. He emphasized that he supports any action by the current government against the Islamic Republic.",
-        "time": "14:32",
-        "ts": 1797863552
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -854,14 +840,21 @@
         "text": "Yesterday, a number of citizens gathered at the Tharallah Branch One of the Relief Committee in District Two of Zahedan. These individuals protested the non-distribution of support packages and said some families returned home without receiving them despite waiting for hours. According to them, the support packages prepared by donors for underprivileged families were not properly distributed among the needy.",
         "time": "14:29",
         "ts": 1797949769
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Hamidreza Jalaipour, a reformist activist and university professor close to the government of Pezeshkian, in an interview called on the government to learn from the December protests and be prepared to suppress the next possible wave of protests. He also thanked the police for creating a security atmosphere and setting up checkpoints after the protests and military attacks, and said Ali Khamenei \"single-handedly\" strengthened the Islamic Republic's security apparatus.",
+        "time": "14:31",
+        "ts": 1797949863
       }
     ],
     "language": "en",
-    "packId": "20261222-83",
-    "sequence": 83,
+    "packId": "20261222-84",
+    "sequence": 84,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:31"
+    "updatedAt": "14:35"
   },
   "verified": true
 }
