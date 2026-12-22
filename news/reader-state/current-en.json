@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261222-112 seq=112 exp=1798046517",
+      "advancedStatus": "pack_id=20261222-113 seq=113 exp=1798046979",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:21",
+      "lastChecked": "17:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-22",
-    "expiresAt": "2026-12-23 17:21",
+    "expiresAt": "2026-12-23 17:29",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "An Israeli Prime Minister's Office official told Al Jazeera that Gadi Eisenkot considers the destruction of the Islamic Republic's nuclear program as his goal and prioritizes eliminating enriched uranium. The official added that Eisenkot prefers full coordination with the US before any military action against the Islamic Republic. Eisenkot also believes Hamas must be eliminated as a military and governing entity within 18 months, either through a peace plan or by the Israeli army.",
-        "time": "17:29",
-        "ts": 1797874172
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -882,14 +875,21 @@
         "text": "At least three protests were held today, the first of Dey month. A group of citizens in Sanandaj gathered in front of the city municipality protesting what was described as the mayor's insult to a worker. Also, some citizens in Zahedan protested the distribution method of support packages, and refrigerated truck drivers at Rimdan border went on strike over disorder in scheduling.",
         "time": "17:21",
         "ts": 1797960070
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Today, Tuesday 1 Dey, three workers trapped while working in a fuel storage tank at a station on the Qazvin to Rasht road were rescued by firefighters. One of the workers was transferred to the hospital for treatment.",
+        "time": "17:27",
+        "ts": 1797960455
       }
     ],
     "language": "en",
-    "packId": "20261222-112",
-    "sequence": 112,
+    "packId": "20261222-113",
+    "sequence": 113,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:21"
+    "updatedAt": "17:29"
   },
   "verified": true
 }
