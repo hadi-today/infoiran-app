@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261222-62 seq=62 exp=1798027410",
+      "advancedStatus": "pack_id=20261222-64 seq=64 exp=1798028906",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:03",
+      "lastChecked": "12:28",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-22",
-    "expiresAt": "2026-12-23 12:03",
+    "expiresAt": "2026-12-23 12:28",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "On the evening of Sunday, 29 Azar, it was reported that following unregulated shooting by Intelligence Department forces at a vehicle in Iranshahr county, three citizens from one family were injured and transferred to the hospital.",
-        "time": "12:14",
-        "ts": 1797855240
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -861,14 +854,28 @@
         "text": "Yesterday, a landmine explosion in the border area of the village of 'Khan Mohammad Chah' in Mirjaveh County resulted in the death of a citizen.",
         "time": "12:01",
         "ts": 1797940912
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Citizens of Bamposht, Sirkan, and surrounding villages of Saravan protested on Tuesday, 1 Dey, against the untimely distribution of kerosene and flour and demanded urgent action from responsible authorities. Despite a sharp drop in temperature, the kerosene and flour quotas have not yet been supplied, and many families face difficulties. These areas lack gas infrastructure, and some citizens have to buy kerosene from the free market at multi-million costs.",
+        "time": "12:08",
+        "ts": 1797941280
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A released video shows Erfan Moghiseh's brother addressing him at a Yalda night ceremony, saying: \"Brother, happy Yalda night to the brave men of Iran.\" This 20-year-old protester was killed on 18 Dey in Tehran.",
+        "time": "12:25",
+        "ts": 1797942332
       }
     ],
     "language": "en",
-    "packId": "20261222-62",
-    "sequence": 62,
+    "packId": "20261222-64",
+    "sequence": 64,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:03"
+    "updatedAt": "12:28"
   },
   "verified": true
 }
