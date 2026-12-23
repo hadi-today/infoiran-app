@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-09 seq=9 exp=1798081286",
+      "advancedStatus": "pack_id=20261223-10 seq=10 exp=1798082143",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "03:01",
+      "lastChecked": "03:15",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 03:01",
+    "expiresAt": "2026-12-24 03:15",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Axios reported, citing three sources directly informed on the matter, that Reza Shahabi Farahani, a chemical industry activist killed in an explosion in Safadasht near Tehran, was leading the Islamic Republic's chemical weapons project. Iranian media reported a bomb exploded as his car passed, killing Shahabi Farahani and his driver. The governor of Malard said investigations showed Shahabi Farahani was killed in a targeted attack, and no country or organization has claimed responsibility yet, but political analysts suspect Israel as the main culprit.",
-        "time": "03:06",
-        "ts": 1797908764
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -868,14 +861,21 @@
         "text": "Clint Eastwood, the famous American actor and director, died at the age of 96. Suzy Arons, Eastwood's representative, stated that he passed away at his farm in Carmel, California. Eastwood received four Oscars and his professional career spanned seven decades.",
         "time": "02:58",
         "ts": 1797994730
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohammadreza Bahrami, assistant minister and director general of South Asia at the Ministry of Foreign Affairs of the Islamic Republic, met with Amir Khan Muttaqi, the Taliban's foreign minister, during a trip to Kabul. They emphasized the importance of expanding Tehran-Kabul relations and utilizing all available capacities to strengthen interactions between the two countries. The meeting also included discussions on regional developments and stressed the importance of continued consultation and cooperation among regional countries to maintain stability and lasting security.",
+        "time": "03:14",
+        "ts": 1797995688
       }
     ],
     "language": "en",
-    "packId": "20261223-09",
-    "sequence": 9,
+    "packId": "20261223-10",
+    "sequence": 10,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "03:01"
+    "updatedAt": "03:15"
   },
   "verified": true
 }
