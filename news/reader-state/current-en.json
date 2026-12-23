@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-15 seq=15 exp=1798086017",
+      "advancedStatus": "pack_id=20261223-16 seq=16 exp=1798086232",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:20",
+      "lastChecked": "04:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 04:20",
+    "expiresAt": "2026-12-24 04:23",
     "items": [
       {
         "channel": "Iran International",
@@ -889,14 +889,21 @@
         "text": "The Iran Human Rights Organization announced that at least 136 arrested protesters related to the December 1404 protests and eight detainees from the 40-day war face the risk of execution. The organization noted that at least eight of these individuals are women and five were under 18 at the time of the alleged crimes. It also stated that since 27 Esfand 1404 [Gregorian: 2026-03-18], the Islamic Republic has executed 41 protesters and warned that the risk of executions will increase in the coming weeks.",
         "time": "04:16",
         "ts": 1797999373
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Iran Human Rights Organization reported the risk of execution for at least 136 protesters in 15 provinces, five of whom were under 18 years old at the time of the alleged crimes.",
+        "time": "04:22",
+        "ts": 1797999724
       }
     ],
     "language": "en",
-    "packId": "20261223-15",
-    "sequence": 15,
+    "packId": "20261223-16",
+    "sequence": 16,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:20"
+    "updatedAt": "04:23"
   },
   "verified": true
 }
