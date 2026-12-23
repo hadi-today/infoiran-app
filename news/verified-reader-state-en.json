@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-13 seq=13 exp=1798085321",
+      "advancedStatus": "pack_id=20261223-14 seq=14 exp=1798085567",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:08",
+      "lastChecked": "04:12",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 04:08",
+    "expiresAt": "2026-12-24 04:12",
     "items": [
       {
         "channel": "Iran International",
@@ -875,14 +875,21 @@
         "text": "Donald Trump said after meeting with Gadi Eisenkot that the United States is in a strong military position against the Islamic Republic, but currently has no immediate plan for action.",
         "time": "04:07",
         "ts": 1797998863
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mike Waltz, the US representative to the United Nations, said Iran's nuclear program has been destroyed and the 'axis of resistance' is in its worst condition in decades. He added that Iran's economy is severely troubled and the Islamic Republic attacks civilian ships and infrastructure. Waltz also said Iraq is confronting Tehran-backed militias and Lebanon has sat at the negotiating table with Israel for the first time in decades.",
+        "time": "04:08",
+        "ts": 1797998918
       }
     ],
     "language": "en",
-    "packId": "20261223-13",
-    "sequence": 13,
+    "packId": "20261223-14",
+    "sequence": 14,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:08"
+    "updatedAt": "04:12"
   },
   "verified": true
 }
