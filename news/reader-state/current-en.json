@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-45 seq=45 exp=1798104901",
+      "advancedStatus": "pack_id=20261223-46 seq=46 exp=1798105147",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:35",
+      "lastChecked": "09:39",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 09:35",
+    "expiresAt": "2026-12-24 09:39",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video to Iran International saying that they held the Yalda Night ceremony in memory of the immortal martyrs of the national revolution: \"Their memory is alive in the hearts of all Iranians.\"",
-        "time": "09:35",
-        "ts": 1797932122
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Amir Hatami, Commander-in-Chief of the Islamic Republic Army, stated that the war is not over yet and has taken a different form. He said if the next war occurs, they will strike harder and added that all US bases in the region have suffered severe damage. Hatami also said the enemy is at a loss to restore the previous situation in the Strait of Hormuz and is seeking to increase economic pressure on the people.",
-        "time": "09:38",
-        "ts": 1797932320
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -826,14 +812,21 @@
         "text": "Some viewers of Iran International have reported the cutting or reduction of ration cards, subsidies, and other government support payments and the lack of possibility to register complaints. Some of them, despite being heads of households, having illnesses, or being covered by welfare, have been deprived of receiving these supports. More details are provided in an interview with Leila Saadati, a member of the Iran International editorial team.",
         "time": "09:08",
         "ts": 1798016902
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Vahid Zabihi, a citizen from Sabzevar, remains in detention without a clear status in Sabzevar prison 22 days after his arrest. According to Harana News Agency, he was arrested by security forces on 11 Azar in one of Sabzevar's streets.",
+        "time": "09:34",
+        "ts": 1798018481
       }
     ],
     "language": "en",
-    "packId": "20261223-45",
-    "sequence": 45,
+    "packId": "20261223-46",
+    "sequence": 46,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:35"
+    "updatedAt": "09:39"
   },
   "verified": true
 }
