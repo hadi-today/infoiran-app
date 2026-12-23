@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-131 seq=131 exp=1798139072",
+      "advancedStatus": "pack_id=20261223-133 seq=133 exp=1798139611",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:04",
+      "lastChecked": "19:13",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 19:04",
+    "expiresAt": "2026-12-24 19:13",
     "items": [
       {
         "channel": "HRANA",
@@ -840,14 +840,28 @@
         "text": "A video shows that the father of Navid Behboudi, a protester killed in Aban 98, says at his grave on Yalda night: \"I hope this year is the last Yalda of the fake clerical regime.\"",
         "time": "19:01",
         "ts": 1798052479
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "About 60 workers of the Sazeh Sim Pouyesh factory in Kalibar county have been dismissed in two stages since the beginning of Azar month, after the end of their temporary work contracts. According to the workers, the employment status of other workers in this unit is uncertain and there are concerns about further layoffs.",
+        "time": "19:03",
+        "ts": 1798052587
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohsen Mortazavi, head of Rafsanjan Emergency, announced on the evening of Wednesday, 2 Dey, that more than 42 participants in the 'Itikaf' ceremony in several mosques in this county were poisoned by carbon monoxide gas. The 'Itikaf' ceremony in the mosques has been stopped, and fire and safety forces are inspecting the mosques. Earlier reports said that in three separate incidents during the 'Itikaf' ceremony, 73 people were poisoned by carbon monoxide gas in mosques in Qarchak, Fariman, and Zirkuh.",
+        "time": "19:12",
+        "ts": 1798053129
       }
     ],
     "language": "en",
-    "packId": "20261223-131",
-    "sequence": 131,
+    "packId": "20261223-133",
+    "sequence": 133,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:04"
+    "updatedAt": "19:13"
   },
   "verified": true
 }
