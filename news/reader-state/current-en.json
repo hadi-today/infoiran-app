@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-117 seq=117 exp=1798132732",
+      "advancedStatus": "pack_id=20261223-118 seq=118 exp=1798132977",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:18",
+      "lastChecked": "17:22",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 17:18",
+    "expiresAt": "2026-12-24 17:22",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "At least three protests were held today, the first of Dey month. A group of citizens in Sanandaj gathered in front of the city municipality protesting what was described as the mayor's insult to a worker. Also, some citizens in Zahedan protested the distribution method of support packages, and refrigerated truck drivers at Rimdan border went on strike over disorder in scheduling.",
-        "time": "17:21",
-        "ts": 1797960070
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -847,14 +840,21 @@
         "text": "Rouhollah Rahimpour, a journalist and political analyst, referred to Gadi Eisenkot's statements about the Islamic Republic's chemical weapons program and said Tehran's failure to use the Strait of Hormuz as leverage and damage to nuclear facilities may push the Islamic Republic toward changing its deterrence doctrine and using unconventional weapons, including chemical weapons, as deterrent and offensive tools.",
         "time": "17:16",
         "ts": 1798046161
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Trump and Eisenkot agreed to form a joint strategic working group on the Islamic Republic. Eisenkot expressed concern about Tehran's chemical weapons program and did not consider the overthrow of the government a military objective of the war.",
+        "time": "17:20",
+        "ts": 1798046423
       }
     ],
     "language": "en",
-    "packId": "20261223-117",
-    "sequence": 117,
+    "packId": "20261223-118",
+    "sequence": 118,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:18"
+    "updatedAt": "17:22"
   },
   "verified": true
 }
