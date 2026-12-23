@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-138 seq=138 exp=1798142422",
+      "advancedStatus": "pack_id=20261223-140 seq=140 exp=1798143463",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:00",
+      "lastChecked": "20:17",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 20:00",
+    "expiresAt": "2026-12-24 20:17",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "BBC reported that a court in Argentina found six members of Diego Maradona's medical team guilty for their role in his death in 2020 and sentenced them to three to ten years in prison. Three main defendants were found guilty of murder with \"possible intent.\" Prosecutors said Maradona's death was preventable and the medical team failed to provide necessary care.",
-        "time": "20:15",
-        "ts": 1797970531
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -854,14 +847,21 @@
         "text": "Cristiano Ronaldo reached 38 career trophies with Al Nassr's victory in the Saudi Super Cup. This is the 41-year-old Portuguese forward's second official title since joining Al Nassr. Ronaldo previously won multiple trophies with Sporting Portugal, Manchester United, Real Madrid, Juventus, and the Portugal national team.",
         "time": "19:51",
         "ts": 1798055519
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Trump said that currently there is no plan to attack the Islamic Republic. These statements were made in the audio version 24 with Fardad Farahzad.",
+        "time": "20:08",
+        "ts": 1798056499
       }
     ],
     "language": "en",
-    "packId": "20261223-138",
-    "sequence": 138,
+    "packId": "20261223-140",
+    "sequence": 140,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:00"
+    "updatedAt": "20:17"
   },
   "verified": true
 }
