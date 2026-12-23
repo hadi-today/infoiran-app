@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-57 seq=57 exp=1798110474",
+      "advancedStatus": "pack_id=20261223-58 seq=58 exp=1798110962",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:07",
+      "lastChecked": "11:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 11:07",
+    "expiresAt": "2026-12-24 11:16",
     "items": [
       {
         "channel": "HRANA",
@@ -805,14 +805,21 @@
         "text": "Donald Trump said after meeting with Gadi Eisenkot that he currently has \"no immediate plan\" regarding Iran. Trump said the situation in Iran is very bad and the two sides also discussed Hamas and Hezbollah. Eisenkot described his meeting with Trump as very good and met with other US officials as well.",
         "time": "11:06",
         "ts": 1798023989
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Ehsan Zabihzadeh, spokesperson for the electricity industry, said that planned power outages for the residential sector will be implemented daily for two hours from Saturday to Thursday nationwide, and will not be implemented on Fridays and holidays. He added that this program is not specific to any city or region and aims to maintain the stability of the power grid and the continuity of production and industry. Zabihzadeh also said that damages caused by wartime conditions have limited the fuel supply to power plants, and managing residential electricity consumption helps continue production.",
+        "time": "11:12",
+        "ts": 1798024336
       }
     ],
     "language": "en",
-    "packId": "20261223-57",
-    "sequence": 57,
+    "packId": "20261223-58",
+    "sequence": 58,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:07"
+    "updatedAt": "11:16"
   },
   "verified": true
 }
