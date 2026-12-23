@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-01 seq=1 exp=1798070452",
+      "advancedStatus": "pack_id=20261223-02 seq=2 exp=1798070474",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:00",
+      "lastChecked": "00:01",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 00:00",
+    "expiresAt": "2026-12-24 00:01",
     "items": [
       {
         "channel": "Iran International",
@@ -833,14 +833,21 @@
         "text": "Adi Eizenkot, Prime Minister of Israel, called Donald Trump, President of the United States, the \"best friend of Israel\" and appreciated his role in ensuring the security and welfare of the country. Eizenkot described his conversation with Trump as \"very good\" and expressed hope that the cooperation between the two countries would lead to a better future for the people of the US, Israel, the region, and future generations. He also expressed gratitude on behalf of the people of Israel for Trump's support during times of war and peace.",
         "time": "23:56",
         "ts": 1797983776
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Donald Trump, the President of the United States, stated that there is \"no immediate plan\" regarding Iran and the US is \"not seeking any immediate action.\" He said Iran is in a very bad condition with an inflation rate of 301 percent. Gadi Eisenkot, the Prime Minister of Israel, called Trump \"Israel's best friend\" and appreciated his role in securing the country.",
+        "time": "23:57",
+        "ts": 1797983860
       }
     ],
     "language": "en",
-    "packId": "20261223-01",
-    "sequence": 1,
+    "packId": "20261223-02",
+    "sequence": 2,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:00"
+    "updatedAt": "00:01"
   },
   "verified": true
 }
