@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-124 seq=124 exp=1798135498",
+      "advancedStatus": "pack_id=20261223-125 seq=125 exp=1798135522",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:04",
+      "lastChecked": "18:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 18:04",
+    "expiresAt": "2026-12-24 18:05",
     "items": [
       {
         "channel": "Iran International",
@@ -826,14 +826,21 @@
         "text": "The sister of the deceased Mohammad Alizadeh lit a candle in his memory on Yalda night and called the name of the deceased \"eternal.\" Mohammad Alizadeh, 40 years old and father of two children, was killed on 18 Dey 1404 in the Haft-Hoz area of Tehran.",
         "time": "18:02",
         "ts": 1798048937
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The New York Times reported that American artificial intelligence chips have been found in drones targeting United States forces. The report states that the Islamic Republic of Iran has also gained access to Nvidia chips. It remains unclear how this technology reached Iran and what impact it has on the drone capabilities of the Islamic Republic.",
+        "time": "18:03",
+        "ts": 1798049018
       }
     ],
     "language": "en",
-    "packId": "20261223-124",
-    "sequence": 124,
+    "packId": "20261223-125",
+    "sequence": 125,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:04"
+    "updatedAt": "18:05"
   },
   "verified": true
 }
