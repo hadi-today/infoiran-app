@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-151 seq=151 exp=1798154308",
+      "advancedStatus": "pack_id=20261223-152 seq=152 exp=1798154829",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:18",
+      "lastChecked": "23:27",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 23:18",
+    "expiresAt": "2026-12-24 23:27",
     "items": [
       {
         "channel": "Iran International",
@@ -875,14 +875,21 @@
         "text": "Donald Trump, the President of the United States, stated that an immediate attack on Iran is not on Washington's agenda, but options for dealing with the Islamic Republic are still under consideration. He said that in a meeting with Gadi Eisenkot, the Prime Minister of Israel, they agreed on setting red lines and developing a joint operational plan against the Islamic Republic.",
         "time": "23:16",
         "ts": 1798067816
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "According to reported statistics, at least 187 people were poisoned during I'tikaf ceremonies in mosques across 7 provinces in Iran. Most of the poisoned individuals in the mosque of Bozjani village in Fariman were children and adolescents. I'tikaf ceremonies in some mosques in Qarchak and Rafsanjan were suspended and re-inspections of the mosques began.",
+        "time": "23:22",
+        "ts": 1798068155
       }
     ],
     "language": "en",
-    "packId": "20261223-151",
-    "sequence": 151,
+    "packId": "20261223-152",
+    "sequence": 152,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:18"
+    "updatedAt": "23:27"
   },
   "verified": true
 }
