@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-06 seq=6 exp=1798078258",
+      "advancedStatus": "pack_id=20261223-07 seq=7 exp=1798079537",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "02:10",
+      "lastChecked": "02:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 02:10",
+    "expiresAt": "2026-12-24 02:32",
     "items": [
       {
         "channel": "Iran International",
@@ -847,14 +847,21 @@
         "text": "Donald Trump, President of the United States, said at a joint press conference with the Israeli Prime Minister that he believes Israel will return part of Syrian territory to Syria. Trump expressed confidence that relations between the two countries will improve and called Ahmad al-Shar'a \"one of the great success stories in the Middle East.\" He did not specify which part of Syrian territory he meant to be returned.",
         "time": "02:09",
         "ts": 1797991746
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Telegram channel Daneshjuyan Motahed reported that Masih Maherani, an accounting student at Isfahan National Skill University, has been arrested and his relatives have been unaware of his condition for about a month. So far, no information has been released about his detention location or the charges against him. Daneshjuyan Motahed warned about the risk of continued detention for his physical and mental health.",
+        "time": "02:28",
+        "ts": 1797992912
       }
     ],
     "language": "en",
-    "packId": "20261223-06",
-    "sequence": 6,
+    "packId": "20261223-07",
+    "sequence": 7,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "02:10"
+    "updatedAt": "02:32"
   },
   "verified": true
 }
