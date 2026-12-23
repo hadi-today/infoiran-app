@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261223-12 seq=12 exp=1798083439",
+      "advancedStatus": "pack_id=20261223-13 seq=13 exp=1798085321",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "03:37",
+      "lastChecked": "04:08",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-23",
-    "expiresAt": "2026-12-24 03:37",
+    "expiresAt": "2026-12-24 04:08",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Supreme Court confirmed the death sentences of Saeed Ramazanpour and Esmail Dowlatabadi-Nejad, detainees from the January 1404 protests. Hengaw also reported the confirmation of the death sentence of Homayoun Shabankareh, an artist and environmental activist.",
-        "time": "03:46",
-        "ts": 1797911184
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -875,14 +868,21 @@
         "text": "Kim Jong-un announced the approval of new measures to strengthen North Korea's nuclear capabilities and stated that the expansion of the country's nuclear arsenal will continue.",
         "time": "03:33",
         "ts": 1797996813
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Donald Trump said after meeting with Gadi Eisenkot that the United States is in a strong military position against the Islamic Republic, but currently has no immediate plan for action.",
+        "time": "04:07",
+        "ts": 1797998863
       }
     ],
     "language": "en",
-    "packId": "20261223-12",
-    "sequence": 12,
+    "packId": "20261223-13",
+    "sequence": 13,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "03:37"
+    "updatedAt": "04:08"
   },
   "verified": true
 }
