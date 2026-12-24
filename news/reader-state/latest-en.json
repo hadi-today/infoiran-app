@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-86 seq=86 exp=1798218402",
+      "advancedStatus": "pack_id=20261224-87 seq=87 exp=1798218427",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:06",
+      "lastChecked": "17:07",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 17:06",
+    "expiresAt": "2026-12-25 17:07",
     "items": [
       {
         "channel": "HRANA",
@@ -791,14 +791,21 @@
         "text": "With the arrival of Christmas, the streets and squares of Berlin have become hosts to citizens and tourists with lighting, traditional markets, local foods, and winter entertainments; celebrations rooted in Germany's long-standing traditions.",
         "time": "17:02",
         "ts": 1798131740
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Benjamin Netanyahu, former Prime Minister of Israel, said on Thursday, 3rd of Dey, during a press conference in the Israeli parliament that he hopes Israel will not abandon the military option against the Islamic Republic. He added that Israel first acted independently against Iran's nuclear program and then informed Donald Trump and asked the US to join the operation. Netanyahu said Israel carried out another operation after observing Ali Khamenei's efforts to rebuild and transfer the nuclear program deep underground, striking Iranian scientists and nuclear facilities.",
+        "time": "17:02",
+        "ts": 1798131760
       }
     ],
     "language": "en",
-    "packId": "20261224-86",
-    "sequence": 86,
+    "packId": "20261224-87",
+    "sequence": 87,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:06"
+    "updatedAt": "17:07"
   },
   "verified": true
 }
