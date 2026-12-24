@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-10 seq=10 exp=1798171135",
+      "advancedStatus": "pack_id=20261224-11 seq=11 exp=1798172351",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "03:58",
+      "lastChecked": "04:19",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,29 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 03:58",
+    "expiresAt": "2026-12-25 04:19",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Donald Trump said after meeting with Gadi Eisenkot that the United States is in a strong military position against the Islamic Republic, but currently has no immediate plan for action.",
-        "time": "04:07",
-        "ts": 1797998863
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mike Waltz, the US representative to the United Nations, said Iran's nuclear program has been destroyed and the 'axis of resistance' is in its worst condition in decades. He added that Iran's economy is severely troubled and the Islamic Republic attacks civilian ships and infrastructure. Waltz also said Iraq is confronting Tehran-backed militias and Lebanon has sat at the negotiating table with Israel for the first time in decades.",
-        "time": "04:08",
-        "ts": 1797998918
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Iran Human Rights Organization announced that at least 136 arrested protesters related to the December 1404 protests and eight detainees from the 40-day war face the risk of execution. The organization noted that at least eight of these individuals are women and five were under 18 at the time of the alleged crimes. It also stated that since 27 Esfand 1404 [Gregorian: 2026-03-18], the Islamic Republic has executed 41 protesters and warned that the risk of executions will increase in the coming weeks.",
-        "time": "04:16",
-        "ts": 1797999373
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -882,14 +861,21 @@
         "text": "Hamidreza Vesali announced that his brother, Amir Ali Vesali, was arrested due to his activities and to obtain information about a medical team and injured protesters, and was sentenced to death. He called on the public and human rights organizations to work to overturn this sentence.",
         "time": "03:57",
         "ts": 1798084640
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Pegah Bani-Hashemi, a senior legal researcher at the University of Chicago, said that diplomatic pressures, sanctions on involved officials, and the use of universal jurisdiction could help stop executions in Iran. She referred to the judicial and security prosecution of independent lawyers.",
+        "time": "04:16",
+        "ts": 1798085781
       }
     ],
     "language": "en",
-    "packId": "20261224-10",
-    "sequence": 10,
+    "packId": "20261224-11",
+    "sequence": 11,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "03:58"
+    "updatedAt": "04:19"
   },
   "verified": true
 }
