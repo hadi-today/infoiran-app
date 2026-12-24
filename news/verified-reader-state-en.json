@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-115 seq=115 exp=1798237985",
+      "advancedStatus": "pack_id=20261224-116 seq=116 exp=1798238746",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:33",
+      "lastChecked": "22:45",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 22:33",
+    "expiresAt": "2026-12-25 22:45",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Alireza Nourizadeh said that contrary to Naeem Qassem's claim, the protests by Hezbollah supporters do not represent a consensus of the Lebanese people and Hezbollah has prevented the return of calm. He added that the Islamic Republic, amid an economic crisis and near the anniversary of the Dey massacre, seeks to reopen the Lebanon front against Israel.",
-        "time": "22:38",
-        "ts": 1798065485
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -763,14 +756,21 @@
         "text": "Avigdor Lieberman, Israel's defense minister, said in an interview that Israel prefers diplomacy to counter Iran's ballistic missile threat but will take any necessary action. He stated regarding the possibility of Iran transferring nuclear and missile equipment deeper underground that Israel will do whatever is necessary. Lieberman added that Iran's missile threat is not only directed at Israel but is a concern for the entire global community, and Tehran has threatened to target European soil as well.",
         "time": "22:22",
         "ts": 1798150957
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Scott Busent, the US Treasury Secretary, rejected the IRGC's claim about mine-laying in the Strait of Hormuz and said this waterway is open to everyone except the IRGC. He added that their navy has been destroyed and what remains is limited to fishing boats.",
+        "time": "22:45",
+        "ts": 1798152316
       }
     ],
     "language": "en",
-    "packId": "20261224-115",
-    "sequence": 115,
+    "packId": "20261224-116",
+    "sequence": 116,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "22:33"
+    "updatedAt": "22:45"
   },
   "verified": true
 }
