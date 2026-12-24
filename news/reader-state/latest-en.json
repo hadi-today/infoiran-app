@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-81 seq=81 exp=1798214721",
+      "advancedStatus": "pack_id=20261224-82 seq=82 exp=1798215783",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:05",
+      "lastChecked": "16:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 16:05",
+    "expiresAt": "2026-12-25 16:23",
     "items": [
       {
         "channel": "Iran International",
@@ -805,14 +805,21 @@
         "text": "A car explosion in the Al-Mazzeh area of Damascus, near Al-Huda Square, on Thursday, 3rd of Dey, left three dead and seven injured. The Syrian Ministry of Health announced these figures. Security forces are stationed at the scene and are investigating the cause and details of the explosion.",
         "time": "16:00",
         "ts": 1798128004
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Scott Bessent, the US Treasury Secretary, wrote on X on Thursday, 3rd of Dey, that the Iranian government is struggling to maintain its \"fabricated narrative\" and questioned the performance of the Ministry of Oil, referring to frequent power outages and the state of oil exports. Bessent asked why Iran has a Minister of Oil when there is no crude oil on the water and frequent power outages occur. The US Treasury Department released an image showing Hamid Bord, Iran's Oil Minister, stating on 24th of Azar that Iran has \"no problem\" selling oil, but five days later he spoke about the US naval blockade and an emergency plan.",
+        "time": "16:22",
+        "ts": 1798129326
       }
     ],
     "language": "en",
-    "packId": "20261224-81",
-    "sequence": 81,
+    "packId": "20261224-82",
+    "sequence": 82,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:05"
+    "updatedAt": "16:23"
   },
   "verified": true
 }
