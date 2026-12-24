@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-58 seq=58 exp=1798204183",
+      "advancedStatus": "pack_id=20261224-59 seq=59 exp=1798204436",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:09",
+      "lastChecked": "13:13",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 13:09",
+    "expiresAt": "2026-12-25 13:13",
     "items": [
       {
         "channel": "HRANA",
@@ -861,14 +861,21 @@
         "text": "Farzad Ghasemi, a detainee from the nationwide protests of Dey 1404 who has been sentenced to death, is imprisoned in Vakilabad Prison in Mashhad. His case is currently under review at the Supreme Court. According to Harana news agency, the case has been referred to the Supreme Court and is under consideration.",
         "time": "13:07",
         "ts": 1798117657
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Iranology Centers of the University of Tehran announced the resumption of their official activities and stated in a statement that the ideological considerations and regional ambitions of the Islamic Republic are the reasons for sacrificing Iran's national interests. They emphasized that no political expediency is more important than the life, freedom, and future of the people. Ali Shirazi, a member of the Iran International editorial team, explains the contents of this statement, the reasons for the suspension of the Iranology Centers' activities, and their resumption.",
+        "time": "13:09",
+        "ts": 1798117753
       }
     ],
     "language": "en",
-    "packId": "20261224-58",
-    "sequence": 58,
+    "packId": "20261224-59",
+    "sequence": 59,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:09"
+    "updatedAt": "13:13"
   },
   "verified": true
 }
