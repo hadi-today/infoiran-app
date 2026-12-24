@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-73 seq=73 exp=1798210625",
+      "advancedStatus": "pack_id=20261224-74 seq=74 exp=1798211390",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:57",
+      "lastChecked": "15:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 14:57",
+    "expiresAt": "2026-12-25 15:09",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "A report states that Jabbar Gholami, a citizen from Abdanan, was summoned to the Public and Revolutionary Prosecutor's Office of this city on Saturday, 28 Azar. After appearing at the prosecutor's office and presenting his defense, he was released on bail.",
-        "time": "15:02",
-        "ts": 1798038126
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -826,14 +819,21 @@
         "text": "A Ukrainian choir sang Christmas carols at Kyiv metro stations on the evening of Wednesday, 2 Dey. The event took place while a temporary ceasefire for Christmas was scheduled to begin the next day, and concerns continued after Russian attacks on Kyiv and other Ukrainian cities.",
         "time": "14:55",
         "ts": 1798124140
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Abbas Araghchi, the Foreign Minister of the Islamic Republic, said in an interview with Euronews in Tashkent that no sanctions or economic pressure can force the Islamic Republic to surrender and Tehran knows how to counter the US naval blockade. He added that the US has become frustrated in achieving its military goals against the Islamic Republic and has resorted again to increasing sanctions. Araghchi also said Iran cannot be kept under siege and knows how to break the blockade.",
+        "time": "15:07",
+        "ts": 1798124836
       }
     ],
     "language": "en",
-    "packId": "20261224-73",
-    "sequence": 73,
+    "packId": "20261224-74",
+    "sequence": 74,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:57"
+    "updatedAt": "15:09"
   },
   "verified": true
 }
