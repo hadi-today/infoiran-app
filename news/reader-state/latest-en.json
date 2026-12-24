@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-22 seq=22 exp=1798183747",
+      "advancedStatus": "pack_id=20261224-23 seq=23 exp=1798184000",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:29",
+      "lastChecked": "07:33",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 07:29",
+    "expiresAt": "2026-12-25 07:33",
     "items": [
       {
         "channel": "Iran International",
@@ -854,14 +854,21 @@
         "text": "The increase in drug prices following the removal of preferential currency, shortage of some medicines, and insurance coverage limitations have caused serious problems for retirees in covering medical expenses. The vice president of the Union of Veteran Workers stated that retirees' pensions are insufficient for living and medical costs, and the basic supplementary insurance plan lacks drug coverage. He added that the premium for the golden plan, which covers drugs and visits, is about three times that of the basic plan, making it unaffordable for most retirees.",
         "time": "07:26",
         "ts": 1798097212
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Reports from Tabriz, Qarchak, Shiraz, and Mazandaran describe economic crisis and living difficulties. In Tabriz, air pollution above 300 was reported, and in Qarchak there is a gasoline shortage. In Mazandaran, the government is preparing its forces for possible protests around 18 and 19 Dey.",
+        "time": "07:32",
+        "ts": 1798097550
       }
     ],
     "language": "en",
-    "packId": "20261224-22",
-    "sequence": 22,
+    "packId": "20261224-23",
+    "sequence": 23,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:29"
+    "updatedAt": "07:33"
   },
   "verified": true
 }
