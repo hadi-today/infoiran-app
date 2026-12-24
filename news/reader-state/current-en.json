@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-51 seq=51 exp=1798200764",
+      "advancedStatus": "pack_id=20261224-52 seq=52 exp=1798201287",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "12:12",
+      "lastChecked": "12:21",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 12:12",
+    "expiresAt": "2026-12-25 12:21",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "As the armed protests by Hezbollah supporters in Lebanon enter their fourth week, protesters once again blocked routes leading to Beirut International Airport and several main highways.",
-        "time": "12:18",
-        "ts": 1798028296
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Al Arabiya reported new details about a drone attack on a vehicle carrying IRGC members in Iraq. The network quoted an Iraqi driver who survived the attack, stating that all four killed passengers were Iranian advisors.",
-        "time": "12:18",
-        "ts": 1798028328
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -847,14 +833,21 @@
         "text": "Fighter pilots from Sweden, Denmark, Finland, and Norway flew in a formation resembling a Christmas tree to welcome the New Year holidays. During this night flight, the fighters illuminated their flight path by firing light flares. The Swedish Air Force holds this air show every December.",
         "time": "12:09",
         "ts": 1798114174
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Gadi Eisenkot, Prime Minister of Israel, called for a review of relations with Ankara. After meeting with Donald Trump, he expressed concern about the expansion of Ankara's influence in Syria. These remarks came while Israel and Turkey have a history of military cooperation.",
+        "time": "12:16",
+        "ts": 1798114599
       }
     ],
     "language": "en",
-    "packId": "20261224-51",
-    "sequence": 51,
+    "packId": "20261224-52",
+    "sequence": 52,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "12:12"
+    "updatedAt": "12:21"
   },
   "verified": true
 }
