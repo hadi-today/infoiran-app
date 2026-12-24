@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-07 seq=7 exp=1798169404",
+      "advancedStatus": "pack_id=20261224-08 seq=8 exp=1798169901",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "03:30",
+      "lastChecked": "03:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 03:30",
+    "expiresAt": "2026-12-25 03:38",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Kim Jong-un announced the approval of new measures to strengthen North Korea's nuclear capabilities and stated that the expansion of the country's nuclear arsenal will continue.",
-        "time": "03:33",
-        "ts": 1797996813
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -868,14 +861,21 @@
         "text": "Amir Giti, a member of Iran International's editorial team, said that Donald Trump's statement about the Islamic Republic \"reaching the end of the line\" refers to the economic end. He added that the Islamic Republic is even struggling to pay salaries and its windfall oil revenues have run out.",
         "time": "03:28",
         "ts": 1798082916
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The UN independent fact-finding committee warned that the Islamic Republic is using tensions with the US and Israel to intensify repression of opponents. The committee called for an immediate halt to executions, the release of detainees, and holding perpetrators of human rights violations accountable.",
+        "time": "03:35",
+        "ts": 1798083315
       }
     ],
     "language": "en",
-    "packId": "20261224-07",
-    "sequence": 7,
+    "packId": "20261224-08",
+    "sequence": 8,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "03:30"
+    "updatedAt": "03:38"
   },
   "verified": true
 }
