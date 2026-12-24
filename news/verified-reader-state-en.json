@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-121 seq=121 exp=1798241099",
+      "advancedStatus": "pack_id=20261224-122 seq=122 exp=1798241362",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:24",
+      "lastChecked": "23:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 23:24",
+    "expiresAt": "2026-12-25 23:29",
     "items": [
       {
         "channel": "Iran International",
@@ -770,14 +770,21 @@
         "text": "Donald Trump responded to a New York Times report about the Islamic Republic's use of Nvidia chips in its drones by saying these chips are not very good because they do not cause much damage. He added that Iran is collapsing and its navy and air force have been destroyed. Trump also announced the construction of more than 22 factories to produce Tomahawk missiles and THAAD and Patriot systems.",
         "time": "23:21",
         "ts": 1798154488
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Guardian ranked Harry Kane as the top male football player in the world for 2026. Lamin Yamal and Kylian Mbappe were second and third, and Lionel Messi rose 25 places to ninth compared to last year. Cristiano Ronaldo dropped 9 places to 60th.",
+        "time": "23:27",
+        "ts": 1798154844
       }
     ],
     "language": "en",
-    "packId": "20261224-121",
-    "sequence": 121,
+    "packId": "20261224-122",
+    "sequence": 122,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:24"
+    "updatedAt": "23:29"
   },
   "verified": true
 }
