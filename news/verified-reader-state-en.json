@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-59 seq=59 exp=1798204436",
+      "advancedStatus": "pack_id=20261224-61 seq=61 exp=1798205224",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:13",
+      "lastChecked": "13:27",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 13:13",
+    "expiresAt": "2026-12-25 13:27",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Hadi Fallah, a political prisoner in Amol prison, was sent on leave. This leave started on Monday, 30 Azar, for a duration of seven days. He had previously been sentenced to imprisonment and fines by the Ninth Branch of the Mazandaran Provincial Court of Appeal.",
-        "time": "13:20",
-        "ts": 1798032053
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "On the eve of the National Revolution anniversary, citizens' actions for graffiti and installing memorials in memory of the immortal have increased. At the same time, the government has intensified the security atmosphere by increasing the presence of security and military forces in various cities. More details with Mohsen Mahimini, a member of the Iran International editorial team.",
-        "time": "13:22",
-        "ts": 1798032123
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -868,14 +854,28 @@
         "text": "The Iranology Centers of the University of Tehran announced the resumption of their official activities and stated in a statement that the ideological considerations and regional ambitions of the Islamic Republic are the reasons for sacrificing Iran's national interests. They emphasized that no political expediency is more important than the life, freedom, and future of the people. Ali Shirazi, a member of the Iran International editorial team, explains the contents of this statement, the reasons for the suspension of the Iranology Centers' activities, and their resumption.",
         "time": "13:09",
         "ts": 1798117753
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Simultaneous with the intensification of cold, gas and electricity outages have disrupted people's lives, and officials' requests for saving have sparked a wave of criticism on social media. Ayah Dris, a member of the Iran International editorial team, talks about users' reactions to this issue.",
+        "time": "13:13",
+        "ts": 1798118031
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohammad Taghi Naqdali, the representative of Khomeini Shahr people in the Islamic Consultative Assembly, is seen riding a zip line in a video published on social media.",
+        "time": "13:26",
+        "ts": 1798118793
       }
     ],
     "language": "en",
-    "packId": "20261224-59",
-    "sequence": 59,
+    "packId": "20261224-61",
+    "sequence": 61,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:13"
+    "updatedAt": "13:27"
   },
   "verified": true
 }
