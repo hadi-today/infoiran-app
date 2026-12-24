@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-23 seq=23 exp=1798184000",
+      "advancedStatus": "pack_id=20261224-25 seq=25 exp=1798184793",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:33",
+      "lastChecked": "07:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-24",
-    "expiresAt": "2026-12-25 07:33",
+    "expiresAt": "2026-12-25 07:46",
     "items": [
       {
         "channel": "Iran International",
@@ -861,14 +861,28 @@
         "text": "Reports from Tabriz, Qarchak, Shiraz, and Mazandaran describe economic crisis and living difficulties. In Tabriz, air pollution above 300 was reported, and in Qarchak there is a gasoline shortage. In Mazandaran, the government is preparing its forces for possible protests around 18 and 19 Dey.",
         "time": "07:32",
         "ts": 1798097550
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A video shows that continuing the graffiti in support of the kings and the Pahlavi dynasty, a citizen in Semnan has written the slogan \"Long live the king\" on a wall.",
+        "time": "07:36",
+        "ts": 1798097779
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Gadi Eisenkot, the Prime Minister of Israel, said that turning Turkey into an enemy is not in his country's interest and called for a review of relations with Ankara. He also expressed concern about the expansion of Turkey's influence in Syria.",
+        "time": "07:45",
+        "ts": 1798098349
       }
     ],
     "language": "en",
-    "packId": "20261224-23",
-    "sequence": 23,
+    "packId": "20261224-25",
+    "sequence": 25,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:33"
+    "updatedAt": "07:46"
   },
   "verified": true
 }
