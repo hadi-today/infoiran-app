@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-19 seq=19 exp=1798265324",
+      "advancedStatus": "pack_id=20261225-20 seq=20 exp=1798266859",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "06:08",
+      "lastChecked": "06:34",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 06:08",
+    "expiresAt": "2026-12-26 06:34",
     "items": [
       {
         "channel": "Iran International",
@@ -784,14 +784,21 @@
         "text": "The New York Times reported cooperation between the International Organization for Migration and the Trump administration in implementing migrant expulsion policies. Some expelled migrants said the organization pressured them to return to the countries they had fled.",
         "time": "06:04",
         "ts": 1798178650
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The South Korean Customs Service announced that on December 22, unusual access to the passenger customs declaration system was identified, reportedly using artificial intelligence. The agency added that security measures including an immediate emergency blockade were implemented. Personal information of about 860,000 people, including names, birth dates, the first three digits of passport numbers, and customs declaration details, was exposed.",
+        "time": "06:31",
+        "ts": 1798180303
       }
     ],
     "language": "en",
-    "packId": "20261225-19",
-    "sequence": 19,
+    "packId": "20261225-20",
+    "sequence": 20,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "06:08"
+    "updatedAt": "06:34"
   },
   "verified": true
 }
