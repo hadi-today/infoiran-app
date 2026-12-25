@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-03 seq=3 exp=1798247122",
+      "advancedStatus": "pack_id=20261225-04 seq=4 exp=1798247628",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:05",
+      "lastChecked": "01:13",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 01:05",
+    "expiresAt": "2026-12-26 01:13",
     "items": [
       {
         "channel": "Iran International",
@@ -763,14 +763,21 @@
         "text": "The Islamic Revolutionary Guard Corps warned in a Christmas message to the American people that if military attacks against Iran resume, oil and gas production in the Middle East could be disrupted or halted for several years. The military body said the war against Iran has reached a deadlock and the US has no effective option for another attack. The IRGC called on the American people to oppose their government's support for Israel and Washington's warmongering policies.",
         "time": "01:03",
         "ts": 1798160618
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Trump said the chips used in Iranian drones are not very good because they do not cause much damage, and Iran has suffered a severe blow. He also stated that the world's largest oil companies have entered Venezuela and they are making a lot of money, which has compensated for several times the cost of the war. Trump said control of Iranian oil and the Strait of Hormuz is in the hands of the US, and if Iran does not behave properly, it will not last.",
+        "time": "01:12",
+        "ts": 1798161140
       }
     ],
     "language": "en",
-    "packId": "20261225-03",
-    "sequence": 3,
+    "packId": "20261225-04",
+    "sequence": 4,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "01:05"
+    "updatedAt": "01:13"
   },
   "verified": true
 }
