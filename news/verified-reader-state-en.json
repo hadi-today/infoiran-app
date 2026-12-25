@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-62 seq=62 exp=1798291322",
+      "advancedStatus": "pack_id=20261225-63 seq=63 exp=1798291879",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:22",
+      "lastChecked": "13:31",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 13:22",
+    "expiresAt": "2026-12-26 13:31",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mohammad Taghi Naqdali, the representative of Khomeini Shahr people in the Islamic Consultative Assembly, is seen riding a zip line in a video published on social media.",
-        "time": "13:26",
-        "ts": 1798118793
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -728,14 +721,21 @@
         "text": "A source close to Sohail Arabi warned that this political prisoner in Tehran's Great Prison has contracted influenza, lacks sufficient medicine and clothing, and his life is at risk. The source also reported severe cold, food shortages, and beatings of political prisoners in this prison. Sohail Arabi was arrested on 25 Azar at District 8 Prosecutor's Office in Tehran to serve a five-year sentence.",
         "time": "13:11",
         "ts": 1798204314
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "In 2026, amid escalating tensions between the US and the Islamic Republic and an increased likelihood of a widespread war in the region, Pakistan became a key mediator between Washington and Tehran by adopting a balanced foreign policy. Javad Hamadani, a reporter for Iran International, reviewed Pakistan's diplomatic record in 2026 in this report.",
+        "time": "13:29",
+        "ts": 1798205385
       }
     ],
     "language": "en",
-    "packId": "20261225-62",
-    "sequence": 62,
+    "packId": "20261225-63",
+    "sequence": 63,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:22"
+    "updatedAt": "13:31"
   },
   "verified": true
 }
