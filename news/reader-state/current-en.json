@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-01 seq=1 exp=1798244383",
+      "advancedStatus": "pack_id=20261225-02 seq=2 exp=1798245647",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:19",
+      "lastChecked": "00:40",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 00:19",
+    "expiresAt": "2026-12-26 00:40",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A video shows Alireza Nouri's sister standing at her brother's grave in the presence of their family, saying: \"We are certain that light triumphs over darkness.\" This 29-year-old protester was killed by gunfire from Islamic Republic forces in Qazvin on Friday, 19 Dey 1404.",
-        "time": "00:32",
-        "ts": 1798072339
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -763,14 +756,21 @@
         "text": "Donald Trump, the President of the United States, said during a Christmas Eve program at Mar-a-Lago that the Iran war has no cost and the US might earn revenue from Iran as well. He added that the US controls Iranian oil and the Strait of Hormuz. Trump had previously spoken about Venezuela delivering oil to the US and controlling the country's oil reserves.",
         "time": "00:18",
         "ts": 1798157912
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Donald Trump, the President of the United States, defended the military attack on Iran on Thursday, 3rd of Dey, at Mar-a-Lago in Florida, calling critics of the action \"stupid\" and \"ignorant.\" He stated that preventing the Islamic Republic from obtaining nuclear weapons was his reason for defending these attacks and said that if the Islamic Republic does not \"behave properly,\" it will not last long. Trump also said on Christmas night that the United States is on the path to military victory in Iran.",
+        "time": "00:36",
+        "ts": 1798158970
       }
     ],
     "language": "en",
-    "packId": "20261225-01",
-    "sequence": 1,
+    "packId": "20261225-02",
+    "sequence": 2,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:19"
+    "updatedAt": "00:40"
   },
   "verified": true
 }
