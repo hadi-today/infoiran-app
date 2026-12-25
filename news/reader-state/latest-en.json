@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-24 seq=24 exp=1798269463",
+      "advancedStatus": "pack_id=20261225-25 seq=25 exp=1798269976",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:17",
+      "lastChecked": "07:26",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 07:17",
+    "expiresAt": "2026-12-26 07:26",
     "items": [
       {
         "channel": "HRANA",
@@ -791,14 +791,21 @@
         "text": "Turkey's Ministry of Defense confirmed the start of the removal of the Russian S-400 system from its ownership. Reuters reported that transferring this system to Indonesia could lead to the lifting of US sanctions and the sale of F-35 fighters to Ankara. More details in an interview with Farzia Sabti, Iran International reporter.",
         "time": "07:14",
         "ts": 1798182875
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Hesam Bakhshi, a student of dramatic literature at Soore University in Tehran and one of the detainees of the 1404 protests, was sentenced by the First Branch of the Mashhad Revolutionary Court to 26 years in prison and permanent dismissal from government and public services.",
+        "time": "07:25",
+        "ts": 1798183528
       }
     ],
     "language": "en",
-    "packId": "20261225-24",
-    "sequence": 24,
+    "packId": "20261225-25",
+    "sequence": 25,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:17"
+    "updatedAt": "07:26"
   },
   "verified": true
 }
