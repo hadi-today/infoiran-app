@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-99 seq=99 exp=1798310424",
+      "advancedStatus": "pack_id=20261225-100 seq=100 exp=1798310968",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:40",
+      "lastChecked": "18:49",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 18:40",
+    "expiresAt": "2026-12-26 18:49",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "An explosion of a landmine near the village of Samideh in Dehloran County resulted in injuries to two citizens, including a 32-year-old man and a 20-year-old woman.",
-        "time": "18:46",
-        "ts": 1798137979
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -742,14 +735,21 @@
         "text": "Today, Friday 4 Dey, military forces at the Nikshahr crossroads on the transit route of Mokht, without stopping or prior warning, threw a spike under a fuel carrier vehicle. This action led to a traffic accident, the vehicle catching fire, and the death of two fuel carriers.",
         "time": "18:37",
         "ts": 1798223847
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A man was sentenced to 10 years in prison for the charge of killing his wife and placing her body in front of their children, by Branch 8 of the Tehran Criminal Court, with the forgiveness of the children.",
+        "time": "18:46",
+        "ts": 1798224372
       }
     ],
     "language": "en",
-    "packId": "20261225-99",
-    "sequence": 99,
+    "packId": "20261225-100",
+    "sequence": 100,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:40"
+    "updatedAt": "18:49"
   },
   "verified": true
 }
