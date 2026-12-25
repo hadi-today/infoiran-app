@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-92 seq=92 exp=1798304425",
+      "advancedStatus": "pack_id=20261225-93 seq=93 exp=1798304974",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:00",
+      "lastChecked": "17:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,29 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 17:00",
+    "expiresAt": "2026-12-26 17:09",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "With the arrival of Christmas, the streets and squares of Berlin have become hosts to citizens and tourists with lighting, traditional markets, local foods, and winter entertainments; celebrations rooted in Germany's long-standing traditions.",
-        "time": "17:02",
-        "ts": 1798131740
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Benjamin Netanyahu, former Prime Minister of Israel, said on Thursday, 3rd of Dey, during a press conference in the Israeli parliament that he hopes Israel will not abandon the military option against the Islamic Republic. He added that Israel first acted independently against Iran's nuclear program and then informed Donald Trump and asked the US to join the operation. Netanyahu said Israel carried out another operation after observing Ali Khamenei's efforts to rebuild and transfer the nuclear program deep underground, striking Iranian scientists and nuclear facilities.",
-        "time": "17:02",
-        "ts": 1798131760
-      },
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Esmaeil Khodayari, a resident of Takestan who was imprisoned in Choubinder Prison in Qazvin, was released under electronic monitoring on Sunday, 29 Azar. He will serve the remaining three-month sentence outside prison with travel restrictions. This news was reported by HRANA news agency.",
-        "time": "17:04",
-        "ts": 1798131879
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -770,14 +749,21 @@
         "text": "In three incidents in the cities of Sabzevar, Tehran, and Mashhad, two workers died and two firefighters were injured. One worker died in a fire and another due to a fall from height. Two firefighters suffered burns while extinguishing the fire.",
         "time": "16:55",
         "ts": 1798217748
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The Human Rights Activists in Iran published the preliminary version of the annual human rights report for 2026 on December 25, 2026. The report is based on the review of 17,424 registered reports from January 1 to December 23, 2026. It covers the suppression of the nationwide protests in Dey 1404 and the military attacks by the US and Israel on Iran as separate chapters, confirming at least 7,068 deaths during the protests and 3,620 deaths during the military attacks.",
+        "time": "17:00",
+        "ts": 1798218042
       }
     ],
     "language": "en",
-    "packId": "20261225-92",
-    "sequence": 92,
+    "packId": "20261225-93",
+    "sequence": 93,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:00"
+    "updatedAt": "17:09"
   },
   "verified": true
 }
