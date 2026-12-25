@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-111 seq=111 exp=1798315533",
+      "advancedStatus": "pack_id=20261225-112 seq=112 exp=1798316301",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:05",
+      "lastChecked": "20:18",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 20:05",
+    "expiresAt": "2026-12-26 20:18",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -644,13 +644,19 @@
         "text": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال در جمعه چهارم خرداد، صف طولانی خودروها را برای دریافت گازوئیل در محمدشهر نشان می‌دهد.",
         "time": "20:05",
         "ts": 1798229109
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "گزارش شده است که آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی توافق کرده‌اند. این موضوع در نسخه صوتی برنامه ۲۴ با فرداد فرحزاد مطرح شده است.",
+        "time": "20:13",
+        "ts": 1798229638
       }
     ],
-    "packId": "20261225-111",
-    "sequence": 111,
+    "packId": "20261225-112",
+    "sequence": 112,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "20:05"
+    "updatedAt": "20:18"
   },
   "verified": true
 }
