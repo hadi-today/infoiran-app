@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-79 seq=79 exp=1798301356",
+      "advancedStatus": "pack_id=20261225-80 seq=80 exp=1798301652",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:09",
+      "lastChecked": "16:14",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 16:09",
+    "expiresAt": "2026-12-26 16:14",
     "items": [
       {
         "channel": "Iran International",
@@ -721,14 +721,21 @@
         "text": "Rouhollah Motafakker Azad, a member of the Iranian Parliament's presidium, on Friday, 4th of Dey, called on citizens of neighboring countries to keep away from American forces to protect their lives. He added that the Islamic Republic will warn the people of the region to keep away from American forces to avoid harm. This parliament member also accused the United States of violating international laws.",
         "time": "16:04",
         "ts": 1798214640
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "On Thursday, 3rd of Dey, videos of Iranian passengers stranded at airports in Thailand were published. Mahan Airlines flights to Thailand have been suspended due to the aviation authorities in Thailand not issuing permits. Iranian officials have given different reasons for this restriction, while the Thai government cited safety concerns and secondary US sanctions as reasons for the decision.",
+        "time": "16:12",
+        "ts": 1798215171
       }
     ],
     "language": "en",
-    "packId": "20261225-79",
-    "sequence": 79,
+    "packId": "20261225-80",
+    "sequence": 80,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:09"
+    "updatedAt": "16:14"
   },
   "verified": true
 }
