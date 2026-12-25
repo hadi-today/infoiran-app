@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-86 seq=86 exp=1798302538",
+      "advancedStatus": "pack_id=20261225-87 seq=87 exp=1798302544",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:28",
+      "lastChecked": "16:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 16:28",
+    "expiresAt": "2026-12-26 16:29",
     "items": [
       {
         "channel": "Iran International",
@@ -737,6 +737,13 @@
         "ts": 1798215298
       },
       {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Majid Roshannejad, a political prisoner, is serving his sentence in Tehran Grand Prison without the observance of the principle of separation of crimes. Despite suffering from heart disease, he has been deprived of specialized medical care and transfer to a hospital outside the prison. This situation has increased his family's concerns about his health condition.",
+        "time": "16:21",
+        "ts": 1798215718
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "Al Hadath sources reported on Friday, 4 Dey, that Mohammadreza Bahrami, deputy foreign minister of the Islamic Republic, conducted unannounced negotiations during his trip to Pakistan. Bahrami met with several government and security officials of Pakistan. Al Hadath sources said border challenges amid the implementation of the Islamic Republic's economic isolation policy were among the topics of discussion.",
@@ -745,11 +752,11 @@
       }
     ],
     "language": "en",
-    "packId": "20261225-86",
-    "sequence": 86,
+    "packId": "20261225-87",
+    "sequence": 87,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:28"
+    "updatedAt": "16:29"
   },
   "verified": true
 }
