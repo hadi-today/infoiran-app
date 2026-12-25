@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-96 seq=96 exp=1798308329",
+      "advancedStatus": "pack_id=20261225-97 seq=97 exp=1798308589",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:05",
+      "lastChecked": "18:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 18:05",
+    "expiresAt": "2026-12-26 18:09",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -638,13 +638,19 @@
         "text": "یک کاسب با ارسال ویدیویی در خصوص گرانی‌های روزافزون، اقلام بهداشتی و خوراکی مغاز‌ه‌اش را نشان می‌دهد که در مدت کوتاهی قیمت آنها افزایش یافته است.",
         "time": "18:02",
         "ts": 1798221740
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "گزارش شده است که صحنه‌سازی در مارالاگو انجام شده است و حمله‌ای که پنج بار عقب افتاده بود، این‌بار اجتناب‌ناپذیر است.",
+        "time": "18:05",
+        "ts": 1798221950
       }
     ],
-    "packId": "20261225-96",
-    "sequence": 96,
+    "packId": "20261225-97",
+    "sequence": 97,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "18:05"
+    "updatedAt": "18:09"
   },
   "verified": true
 }
