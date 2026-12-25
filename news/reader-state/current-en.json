@@ -1,27 +1,20 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261224-124 seq=124 exp=1798242879",
+      "advancedStatus": "pack_id=20261225-01 seq=1 exp=1798244383",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:54",
+      "lastChecked": "00:19",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
     }
   ],
   "pack": {
-    "date": "2026-12-24",
-    "expiresAt": "2026-12-25 23:54",
+    "date": "2026-12-25",
+    "expiresAt": "2026-12-26 00:19",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Donald Trump announced the start of a Christmas ceasefire between Russia and Ukraine and said both countries agreed to the ceasefire at his request. Volodymyr Zelensky stated the agreement includes three 48-hour ceasefire periods and Ukraine will respond to any ceasefire violations. The Russian Ministry of Defense ordered a complete halt to attacks until December 26 and warned it will respond if the ceasefire is violated.",
-        "time": "00:06",
-        "ts": 1798070762
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -763,14 +756,21 @@
         "text": "Haider al-Aboudi, spokesperson for the Iraqi government, said repeated attacks on oil tankers in Iraq's territorial waters over the past few days have caused more than $700 million in damage. He added that an Iraqi delegation will travel to Tehran within two days to announce Baghdad's opposition to targeting Iraq's economy and infrastructure. Al-Aboudi said 13 drones targeted the oil tankers and the origin of these attacks was outside Iraqi territory.",
         "time": "23:53",
         "ts": 1798156396
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Donald Trump, the President of the United States, said during a Christmas Eve program at Mar-a-Lago that the Iran war has no cost and the US might earn revenue from Iran as well. He added that the US controls Iranian oil and the Strait of Hormuz. Trump had previously spoken about Venezuela delivering oil to the US and controlling the country's oil reserves.",
+        "time": "00:18",
+        "ts": 1798157912
       }
     ],
     "language": "en",
-    "packId": "20261224-124",
-    "sequence": 124,
+    "packId": "20261225-01",
+    "sequence": 1,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:54"
+    "updatedAt": "00:19"
   },
   "verified": true
 }
