@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261225-105 seq=105 exp=1798312858",
+      "advancedStatus": "pack_id=20261225-106 seq=106 exp=1798313137",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:20",
+      "lastChecked": "19:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-25",
-    "expiresAt": "2026-12-26 19:20",
+    "expiresAt": "2026-12-26 19:25",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Council for Organizing Protests of Informal Oil Workers reported that contract workers of Zagros Jonoubi Company at the Varavi gas pressure boosting station in Lamerd, Fars Province, stopped work and gathered on the morning of Thursday, 3 Dey, protesting employment discrimination, wage inequality, delayed payments, and job instability. The council demanded timely payment of wages, appropriate benefits, overtime, \"war pay,\" and registration of employment information in the Sapna system. The council also called on oil industry workers to stand against discriminatory policies and the administrative oil headquarters' actions.",
-        "time": "19:24",
-        "ts": 1798140254
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -742,14 +735,21 @@
         "text": "The Tehran Football Board announced that due to worsening air pollution, all football activities in Tehran province, including training and matches, are canceled on Saturday the 5th and Sunday the 6th of Dey. This decision was made considering the cancellation of sports activities due to air pollution, and all active teams in Tehran province will not be allowed to hold training or matches during these two days. The schedule for the continuation of the matches will be announced in the coming days.",
         "time": "19:17",
         "ts": 1798226230
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Today, Friday 4 Dey, a number of workers at the Janja Copper Mine in Nimroz County went on strike for the fourth consecutive day in protest against unpaid wages and benefits.",
+        "time": "19:23",
+        "ts": 1798226591
       }
     ],
     "language": "en",
-    "packId": "20261225-105",
-    "sequence": 105,
+    "packId": "20261225-106",
+    "sequence": 106,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:20"
+    "updatedAt": "19:25"
   },
   "verified": true
 }
