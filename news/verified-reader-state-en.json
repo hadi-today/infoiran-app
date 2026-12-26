@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261226-46 seq=46 exp=1798368182",
+      "advancedStatus": "pack_id=20261226-47 seq=47 exp=1798368450",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:43",
+      "lastChecked": "10:47",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-26",
-    "expiresAt": "2026-12-27 10:43",
+    "expiresAt": "2026-12-27 10:47",
     "items": [
       {
         "channel": "Iran International",
@@ -749,14 +749,21 @@
         "text": "The Deputy of Primary Education at the Ministry of Education announced the identification of about 38,000 students who had dropped out of school in the country. According to him, these students have returned to the education cycle after being identified.",
         "time": "10:29",
         "ts": 1798280956
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "According to the annual report by the Statistical Body of the Human Rights Activists in Iran, in 2026, death sentences for 76 people with political-security charges were executed. 41 people (54%) of these executions were related to the protests of Dey 1404. Alborz province had the highest share of executions with 22 people.",
+        "time": "10:43",
+        "ts": 1798281810
       }
     ],
     "language": "en",
-    "packId": "20261226-46",
-    "sequence": 46,
+    "packId": "20261226-47",
+    "sequence": 47,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:43"
+    "updatedAt": "10:47"
   },
   "verified": true
 }
