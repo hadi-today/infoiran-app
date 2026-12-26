@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261226-05 seq=5 exp=1798339283",
+      "advancedStatus": "pack_id=20261226-06 seq=6 exp=1798339551",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "02:41",
+      "lastChecked": "02:45",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-26",
-    "expiresAt": "2026-12-27 02:41",
+    "expiresAt": "2026-12-27 02:45",
     "items": [
       {
         "channel": "Iran International",
@@ -714,14 +714,21 @@
         "text": "The Hengaw Human Rights Organization reported that at least 91 protesters from December 1404 are at risk of execution. The Human Rights site Harana wrote that in 2026, at least 1,303 people were executed in Iran and 59,712 were arrested due to civil, ideological, or political activities. Also, at least 258 people were sentenced to death and death sentences for 86 people were confirmed by the Supreme Court.",
         "time": "01:55",
         "ts": 1798250158
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Iran Human Rights Campaign reported that Ali Aghababai, a protester from Dey 1404, has been sentenced to death and 11 years in prison. The campaign also stated that at least four other defendants in the so-called Kordabad case face a serious risk of death sentences. There is a high likelihood of heavy prison sentences for other detainees in this case.",
+        "time": "02:44",
+        "ts": 1798253061
       }
     ],
     "language": "en",
-    "packId": "20261226-05",
-    "sequence": 5,
+    "packId": "20261226-06",
+    "sequence": 6,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "02:41"
+    "updatedAt": "02:45"
   },
   "verified": true
 }
