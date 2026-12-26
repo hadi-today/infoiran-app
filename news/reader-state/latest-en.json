@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261226-116 seq=116 exp=1798403654",
+      "advancedStatus": "pack_id=20261226-117 seq=117 exp=1798405105",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:34",
+      "lastChecked": "20:58",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-26",
-    "expiresAt": "2026-12-27 20:34",
+    "expiresAt": "2026-12-27 20:58",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Shahed Alavi, a member of Iran International's editorial team, referred to the annual report by Harana on the human rights situation in Iran and the statistics of executions, arrests, torture, and flogging. He said behind each of these statistics, there is a human life that has been harmed under the pressure of the Islamic Republic.",
-        "time": "20:58",
-        "ts": 1798232295
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -798,14 +791,21 @@
         "text": "Agence France-Presse reported on Saturday, 5 Dey, that the US military transferred 19 military refueling aircraft to the state of Florida in the past 24 hours. This movement coincides with speculation about a possible US military operation against Cuba. A spokesperson for the US Southern Command declined to confirm or deny the movement of military equipment for operational security reasons.",
         "time": "20:31",
         "ts": 1798317113
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Protesters in Tel Aviv blocked the Ayalon highway during a rally against the Eisenkot government by lighting fires and throwing fireworks. Columns of smoke rose from the fires and a large crowd occupied the highway. Israeli security forces were present and tried to control the situation.",
+        "time": "20:55",
+        "ts": 1798318503
       }
     ],
     "language": "en",
-    "packId": "20261226-116",
-    "sequence": 116,
+    "packId": "20261226-117",
+    "sequence": 117,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:34"
+    "updatedAt": "20:58"
   },
   "verified": true
 }
