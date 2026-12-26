@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261226-67 seq=67 exp=1798378710",
+      "advancedStatus": "pack_id=20261226-68 seq=68 exp=1798379222",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:38",
+      "lastChecked": "13:47",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-26",
-    "expiresAt": "2026-12-27 13:38",
+    "expiresAt": "2026-12-27 13:47",
     "items": [
       {
         "channel": "HRANA",
@@ -791,14 +791,21 @@
         "text": "Iranians living in Stockholm have been continuously holding gatherings, protest performances, and awareness programs for nearly a year to bring the voice of the Iranian people to the global community. Every Saturday, they hold marches with thousands of participants in the Swedish capital to reflect the demands of the Iranian people.",
         "time": "13:35",
         "ts": 1798292111
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The historic BHV Marais store in Paris announced that after 170 years, it will cease operations on Sunday, December 27 due to financial problems and disputes with the building owner.",
+        "time": "13:44",
+        "ts": 1798292660
       }
     ],
     "language": "en",
-    "packId": "20261226-67",
-    "sequence": 67,
+    "packId": "20261226-68",
+    "sequence": 68,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:38"
+    "updatedAt": "13:47"
   },
   "verified": true
 }
