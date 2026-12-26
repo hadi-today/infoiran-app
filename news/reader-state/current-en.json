@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261226-08 seq=8 exp=1798342097",
+      "advancedStatus": "pack_id=20261226-09 seq=9 exp=1798343132",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "03:28",
+      "lastChecked": "03:45",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-26",
-    "expiresAt": "2026-12-27 03:28",
+    "expiresAt": "2026-12-27 03:45",
     "items": [
       {
         "channel": "Iran International",
@@ -721,14 +721,21 @@
         "text": "Gadi Eisenkot announced an agreement with the US to form a strategic assembly regarding the goals of the war with the Islamic Republic and also secret meetings with Benjamin Netanyahu. Haaretz wrote that the two countries have agreed on red lines for a possible military action.",
         "time": "03:27",
         "ts": 1798255633
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Shahram Kholdi says the formation of the joint strategic forum between the US and Israel moves the two countries away from the policy of overthrowing the Islamic Republic and closer to a containment strategy. He added that if Tehran intensifies efforts to develop unconventional weapons, the closeness between Eisenkot and Trump will not last.",
+        "time": "03:42",
+        "ts": 1798256571
       }
     ],
     "language": "en",
-    "packId": "20261226-08",
-    "sequence": 8,
+    "packId": "20261226-09",
+    "sequence": 9,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "03:28"
+    "updatedAt": "03:45"
   },
   "verified": true
 }
