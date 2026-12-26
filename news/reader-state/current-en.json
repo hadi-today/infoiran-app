@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261226-32 seq=32 exp=1798358905",
+      "advancedStatus": "pack_id=20261226-33 seq=33 exp=1798359697",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:08",
+      "lastChecked": "08:21",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-26",
-    "expiresAt": "2026-12-27 08:08",
+    "expiresAt": "2026-12-27 08:21",
     "items": [
       {
         "channel": "HRANA",
@@ -756,14 +756,21 @@
         "text": "Abdolkareem Gorgij, a 22-year-old resident of Chabahar, has been detained by security forces for nearly a month on the route from Chabahar to Dashtiari, and his place of detention remains unknown.",
         "time": "08:05",
         "ts": 1798272326
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Only one hour after the end of the 48-hour Christmas ceasefire, explosions were heard in Kyiv and the city's mayor confirmed a Russian missile attack. This attack occurred while both sides accused each other of violating the ceasefire during the truce.",
+        "time": "08:17",
+        "ts": 1798273065
       }
     ],
     "language": "en",
-    "packId": "20261226-32",
-    "sequence": 32,
+    "packId": "20261226-33",
+    "sequence": 33,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:08"
+    "updatedAt": "08:21"
   },
   "verified": true
 }
