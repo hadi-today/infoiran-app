@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261226-02 seq=2 exp=1798331231",
+      "advancedStatus": "pack_id=20261226-03 seq=3 exp=1798333483",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:27",
+      "lastChecked": "01:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-26",
-    "expiresAt": "2026-12-27 00:27",
+    "expiresAt": "2026-12-27 01:04",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Donald Trump, the President of the United States, defended the military attack on Iran on Thursday, 3rd of Dey, at Mar-a-Lago in Florida, calling critics of the action \"stupid\" and \"ignorant.\" He stated that preventing the Islamic Republic from obtaining nuclear weapons was his reason for defending these attacks and said that if the Islamic Republic does not \"behave properly,\" it will not last long. Trump also said on Christmas night that the United States is on the path to military victory in Iran.",
-        "time": "00:36",
-        "ts": 1798158970
-      },
-      {
-        "channel": "Vahid Online",
-        "language": "en",
-        "text": "The Islamic Revolutionary Guard Corps warned in a Christmas message to the American people that if military attacks against Iran resume, oil and gas production in the Middle East could be disrupted or halted for several years. The military body said the war against Iran has reached a deadlock and the US has no effective option for another attack. The IRGC called on the American people to oppose their government's support for Israel and Washington's warmongering policies.",
-        "time": "01:03",
-        "ts": 1798160618
-      },
       {
         "channel": "Vahid Online",
         "language": "en",
@@ -735,14 +721,21 @@
         "text": "Farzin Nadimi, a senior defense and security researcher, said that the increase in anti-ship missiles, drones, and submarines has increased the vulnerability of aircraft carriers in the Persian Gulf, but it does not mean the loss of their strategic value.",
         "time": "00:01",
         "ts": 1798243261
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The US Food and Drug Administration (FDA) has agreed to an expedited review of an experimental mRNA vaccine for advanced skin cancer (melanoma). This vaccine is fully personalized based on the genetic mutations of each patient's tumor and reduces the risk of disease recurrence after surgery by up to 42%. The FDA is scheduled to decide on the approval of this vaccine by July 28 of next year.",
+        "time": "01:03",
+        "ts": 1798247025
       }
     ],
     "language": "en",
-    "packId": "20261226-02",
-    "sequence": 2,
+    "packId": "20261226-03",
+    "sequence": 3,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:27"
+    "updatedAt": "01:04"
   },
   "verified": true
 }
