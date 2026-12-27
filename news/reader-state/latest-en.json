@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261227-110 seq=110 exp=1798481293",
+      "advancedStatus": "pack_id=20261227-112 seq=112 exp=1798481841",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:08",
+      "lastChecked": "18:17",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-27",
-    "expiresAt": "2026-12-28 18:08",
+    "expiresAt": "2026-12-28 18:17",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The first two episodes of the new Harry Potter series produced by HBO aired on Christmas and attracted fans' attention. The series features new actors, loyalty to the book texts, and attention to details not present in the movies. Some fans described this adaptation as exciting, magical, and even better than the Harry Potter films.",
-        "time": "18:16",
-        "ts": 1798308998
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -819,14 +812,28 @@
         "text": "In Iran, the solidarity and collective effort of citizens led to the rescue of two trapped and neglected cats in Tehran. The first cat had been trapped inside a car for more than two years according to some reports, and the second cat was stuck in a storage room. Dozens of people quickly mobilized and did not stop until both cats were rescued.",
         "time": "18:04",
         "ts": 1798394663
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A video received by Iran International shows that a group of Iranians residing in Germany demonstrated in support of Prince Reza Pahlavi on Saturday, 5th of Dey, in the streets of Düsseldorf.",
+        "time": "18:04",
+        "ts": 1798394677
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Axios reported that Vance, the US Vice President, and Scott Bessent, the Treasury Secretary, early this month sent a written message to Iran proposing that direct negotiations begin within days to prevent escalation of tensions. The message was prepared after two meetings at the White House and represents the US government's effort to break the diplomatic deadlock with Iran. A source familiar with the message said it was delivered to Iran around December 10, but it is unclear whether there was any response.",
+        "time": "18:11",
+        "ts": 1798395114
       }
     ],
     "language": "en",
-    "packId": "20261227-110",
-    "sequence": 110,
+    "packId": "20261227-112",
+    "sequence": 112,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:08"
+    "updatedAt": "18:17"
   },
   "verified": true
 }
