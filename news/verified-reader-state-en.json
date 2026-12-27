@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261227-122 seq=122 exp=1798484746",
+      "advancedStatus": "pack_id=20261227-123 seq=123 exp=1798484981",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:05",
+      "lastChecked": "19:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-27",
-    "expiresAt": "2026-12-28 19:05",
+    "expiresAt": "2026-12-28 19:09",
     "items": [
       {
         "channel": "Iran International",
@@ -847,14 +847,21 @@
         "text": "A video sent to Iran International shows protesters in Dorud, Lorestan province, burning an image of Mojtaba Khamenei on a government banner.",
         "time": "19:03",
         "ts": 1798398219
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Shayan Hasani Maneshadi, a Bahá'í citizen residing in Kerman, remains detained in the Intelligence Department's detention center in Kerman after 12 days of arrest and has had no contact with his family. The family's efforts to learn about his condition have been unsuccessful. Officials have stated that he is under the control of the Ministry of Intelligence and is not allowed to make requests.",
+        "time": "19:07",
+        "ts": 1798398426
       }
     ],
     "language": "en",
-    "packId": "20261227-122",
-    "sequence": 122,
+    "packId": "20261227-123",
+    "sequence": 123,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:05"
+    "updatedAt": "19:09"
   },
   "verified": true
 }
