@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261227-27 seq=27 exp=1798444823",
+      "advancedStatus": "pack_id=20261227-28 seq=28 exp=1798445341",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:00",
+      "lastChecked": "08:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-27",
-    "expiresAt": "2026-12-28 08:00",
+    "expiresAt": "2026-12-28 08:09",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Abdolkareem Gorgij, a 22-year-old resident of Chabahar, has been detained by security forces for nearly a month on the route from Chabahar to Dashtiari, and his place of detention remains unknown.",
-        "time": "08:05",
-        "ts": 1798272326
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -756,14 +749,21 @@
         "text": "Videos received show that a group of land buyers in the new city of Hashtgerd, related to the Negin Azam housing project, gathered on Saturday, 5th of Dey, in front of the criminal court in Tehran and demanded attention to the delivery of housing.",
         "time": "07:59",
         "ts": 1798358366
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The \"Jumeira\" cafe restaurant in Ahvaz was sealed by order of the Public Places Supervision Department from the evening of Friday, 4 Dey. Authorities have not provided an official explanation for this action as of the report time. This news was reported by Harana News Agency.",
+        "time": "08:05",
+        "ts": 1798358710
       }
     ],
     "language": "en",
-    "packId": "20261227-27",
-    "sequence": 27,
+    "packId": "20261227-28",
+    "sequence": 28,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:00"
+    "updatedAt": "08:09"
   },
   "verified": true
 }
