@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261227-31 seq=31 exp=1798447051",
+      "advancedStatus": "pack_id=20261227-32 seq=32 exp=1798447783",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:37",
+      "lastChecked": "08:49",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-27",
-    "expiresAt": "2026-12-28 08:37",
+    "expiresAt": "2026-12-28 08:49",
     "items": [
       {
         "channel": "Iran International",
@@ -770,14 +770,21 @@
         "text": "Hamed Ebrahimi, a citizen from Kamyaran, was sentenced by Branch 101 of the Criminal Court Two of this city to three months and one day in prison and 80 lashes.",
         "time": "08:34",
         "ts": 1798360460
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A coalition led by Saudi Arabia announced it targeted four ships involved in transporting important cargoes for the Houthis through Yemen's Ras Issa port. The coalition released images of the attack on these ships and added that they entered Yemeni waters without permission and violated UN inspection regulations. The Houthis are considered proxy groups of the Islamic Republic in the region and have received financial, military, and arms support from Tehran for years.",
+        "time": "08:49",
+        "ts": 1798361353
       }
     ],
     "language": "en",
-    "packId": "20261227-31",
-    "sequence": 31,
+    "packId": "20261227-32",
+    "sequence": 32,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:37"
+    "updatedAt": "08:49"
   },
   "verified": true
 }
