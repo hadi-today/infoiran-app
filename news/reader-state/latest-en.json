@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261227-11 seq=11 exp=1798434304",
+      "advancedStatus": "pack_id=20261227-12 seq=12 exp=1798434550",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "05:05",
+      "lastChecked": "05:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-27",
-    "expiresAt": "2026-12-28 05:05",
+    "expiresAt": "2026-12-28 05:09",
     "items": [
       {
         "channel": "Iran International",
@@ -749,14 +749,21 @@
         "text": "The monthly cost of food and housing for a working-class family in Tehran has reached at least 73 million tomans, while many workers earn 25 to 30 million tomans per month. Farmarz Tofighi stated that the cost of meeting the minimum needs of a working-class family has reached about 110 million tomans per month by mid-Azar, with 48 to 50 million tomans allocated to food. The monthly rent for a residential unit in low-income areas of Tehran is at least 25 million tomans.",
         "time": "05:02",
         "ts": 1798347743
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The outbreak of Ebola in the Democratic Republic of Congo has increased concerns about the spread of the disease. The World Health Organization has stated that insecurity and attacks on medical centers have disrupted the identification and treatment of patients and the prevention of virus transmission.",
+        "time": "05:04",
+        "ts": 1798347871
       }
     ],
     "language": "en",
-    "packId": "20261227-11",
-    "sequence": 11,
+    "packId": "20261227-12",
+    "sequence": 12,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "05:05"
+    "updatedAt": "05:09"
   },
   "verified": true
 }
