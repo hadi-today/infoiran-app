@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261227-49 seq=49 exp=1798455050",
+      "advancedStatus": "pack_id=20261227-50 seq=50 exp=1798455313",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:50",
+      "lastChecked": "10:55",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-27",
-    "expiresAt": "2026-12-28 10:50",
+    "expiresAt": "2026-12-28 10:55",
     "items": [
       {
         "channel": "Iran International",
@@ -798,14 +798,21 @@
         "text": "Ata Hosseinian, an economic and energy journalist, says that removing the budget for importing gasoline and diesel could lead to shortages, rationing, and drip-feed fuel supply. He also said the government will likely increase gasoline prices to compensate for part of the budget deficit.",
         "time": "10:46",
         "ts": 1798368410
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Fadahossein Maleki, a member of the National Security and Foreign Policy Commission of the parliament, referred to recent events in Iraq and said the fate of Saddam Hussein should be a \"complete mirror\" for Ali Al-Zaidi, the Prime Minister of Iraq. He mentioned the possibility of a civil war in Iraq and urged the Prime Minister to stop the arrest of Kata'ib Hezbollah commanders and other groups. Maleki added that the Islamic Republic does not interfere in Iraq's internal affairs but is ready to help if requested.",
+        "time": "10:50",
+        "ts": 1798368627
       }
     ],
     "language": "en",
-    "packId": "20261227-49",
-    "sequence": 49,
+    "packId": "20261227-50",
+    "sequence": 50,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:50"
+    "updatedAt": "10:55"
   },
   "verified": true
 }
