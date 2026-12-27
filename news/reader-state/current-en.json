@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261227-125 seq=125 exp=1798485486",
+      "advancedStatus": "pack_id=20261227-126 seq=126 exp=1798485957",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:18",
+      "lastChecked": "19:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-27",
-    "expiresAt": "2026-12-28 19:18",
+    "expiresAt": "2026-12-28 19:25",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Secretary-General of Amnesty International reported that thousands of protesters were killed on the 18th and 19th of Dey, and the militarized crackdown by the government involved the arrest of tens of thousands and the execution of dozens of protesters. Forough Kanani, a sociology researcher, explains the importance of recalling these events on the anniversary of the crackdown and the global community's performance over the past year.",
-        "time": "19:20",
-        "ts": 1798312829
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -854,14 +847,21 @@
         "text": "Al Wasl football team from the UAE defeated Al Nassr Saudi Arabia 2-1 in Riyadh with Mehdi Taremi's brilliance. Taremi assisted the first goal and scored the second for Al Wasl. With this win, Al Wasl reached 12 points and rose to fourth place in the AFC Champions League West Zone standings.",
         "time": "19:14",
         "ts": 1798398883
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Due to worsening air pollution, schools and kindergartens in 11 counties of East Azerbaijan and elementary schools in Alborz will be non-attendance on Tuesday. The odd-even traffic scheme will be implemented from home in Tehran and Karaj, but schools in Tehran province will be in-person. An interview with Ehsan Daneshvar, senior energy and environment expert.",
+        "time": "19:22",
+        "ts": 1798399344
       }
     ],
     "language": "en",
-    "packId": "20261227-125",
-    "sequence": 125,
+    "packId": "20261227-126",
+    "sequence": 126,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:18"
+    "updatedAt": "19:25"
   },
   "verified": true
 }
