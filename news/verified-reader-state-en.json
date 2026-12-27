@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261227-26 seq=26 exp=1798444103",
+      "advancedStatus": "pack_id=20261227-27 seq=27 exp=1798444823",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:48",
+      "lastChecked": "08:00",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-27",
-    "expiresAt": "2026-12-28 07:48",
+    "expiresAt": "2026-12-28 08:00",
     "items": [
       {
         "channel": "HRANA",
@@ -749,14 +749,21 @@
         "text": "Hezbollah confirmed the killing of Mohammad Ali Sharaf, known as Bilal Abu Isa, the head of the group's military staff. The Israeli army also reported the killing of Shakib Awawi, a member of the leadership and head of Hamas's staff in the West Bank.",
         "time": "07:47",
         "ts": 1798357651
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Videos received show that a group of land buyers in the new city of Hashtgerd, related to the Negin Azam housing project, gathered on Saturday, 5th of Dey, in front of the criminal court in Tehran and demanded attention to the delivery of housing.",
+        "time": "07:59",
+        "ts": 1798358366
       }
     ],
     "language": "en",
-    "packId": "20261227-26",
-    "sequence": 26,
+    "packId": "20261227-27",
+    "sequence": 27,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:48"
+    "updatedAt": "08:00"
   },
   "verified": true
 }
