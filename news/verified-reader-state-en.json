@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261227-104 seq=104 exp=1798479547",
+      "advancedStatus": "pack_id=20261227-105 seq=105 exp=1798480265",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:39",
+      "lastChecked": "17:51",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-27",
-    "expiresAt": "2026-12-28 17:39",
+    "expiresAt": "2026-12-28 17:51",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mehdi Mahdavi-Azad said on the program \"Cheshmandaz\" that Khamenei remained hopeful for Bashar al-Assad's return even after his fall and the formation of a new government in Syria; a hope that, according to him, like other dreams of the resistance axis and the illusion of the Islamic Republic's deterrence, was shattered. He referred to Mojtaba Khamenei's rise to power and said the new leader of the Islamic Republic is much more hardline, fundamentalist, and inflexible than his father.",
-        "time": "17:44",
-        "ts": 1798307050
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -798,14 +791,21 @@
         "text": "San'an Farast, a citizen from Oshnavieh, was transferred today to Naqadeh prison to serve a 16-month prison sentence.",
         "time": "17:31",
         "ts": 1798392709
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Contrary to Iran's international commitments under the Convention on the Rights of the Child and obligations regarding the non-use of children in military affairs, 5,178 students from Kerman province and Abdanan county were sent to the camp known as \"Rahian-e Noor\".",
+        "time": "17:49",
+        "ts": 1798393761
       }
     ],
     "language": "en",
-    "packId": "20261227-104",
-    "sequence": 104,
+    "packId": "20261227-105",
+    "sequence": 105,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:39"
+    "updatedAt": "17:51"
   },
   "verified": true
 }
