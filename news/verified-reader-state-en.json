@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261227-75 seq=75 exp=1798466498",
+      "advancedStatus": "pack_id=20261227-76 seq=76 exp=1798466752",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:01",
+      "lastChecked": "14:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-27",
-    "expiresAt": "2026-12-28 14:01",
+    "expiresAt": "2026-12-28 14:05",
     "items": [
       {
         "channel": "Iran International",
@@ -758,6 +758,13 @@
         "ts": 1798377479
       },
       {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The director general of environmental protection of Bushehr province reported the issuance of four green verdicts in the public court of Bushkan district, a part of Dashtestan county.",
+        "time": "13:58",
+        "ts": 1798379927
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "Gadi Eisenkot, the Prime Minister of Israel, praised the recent military operations against senior commanders of Hezbollah and Hamas and emphasized the continuation of these operations in the near future.",
@@ -766,11 +773,11 @@
       }
     ],
     "language": "en",
-    "packId": "20261227-75",
-    "sequence": 75,
+    "packId": "20261227-76",
+    "sequence": 76,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:01"
+    "updatedAt": "14:05"
   },
   "verified": true
 }
