@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261228-99 seq=99 exp=1798562228",
+      "advancedStatus": "pack_id=20261228-100 seq=100 exp=1798562489",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:37",
+      "lastChecked": "16:41",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-28",
-    "expiresAt": "2026-12-29 16:37",
+    "expiresAt": "2026-12-29 16:41",
     "items": [
       {
         "channel": "HRANA",
@@ -898,6 +898,13 @@
         "ts": 1798475257
       },
       {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The death sentences of four prisoners previously convicted of drug-related crimes and intentional murder were carried out in the prisons of Hamedan, Taybad, and Damghan. These executions took place between 25 Azar and 6 Dey 1405. The identities of these prisoners, Hossein Manafi, Jalal Shahbaz, Abolfazl Elyasi, and Abolghasem Bayat, were confirmed by Harana.",
+        "time": "16:29",
+        "ts": 1798475360
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "A citizen sent a video to Iran International showing a bundle of banknotes and said: \"I worked and saved money, now with all these banknotes I can only buy half a kilo of tomatoes.\"",
@@ -906,11 +913,11 @@
       }
     ],
     "language": "en",
-    "packId": "20261228-99",
-    "sequence": 99,
+    "packId": "20261228-100",
+    "sequence": 100,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:37"
+    "updatedAt": "16:41"
   },
   "verified": true
 }
