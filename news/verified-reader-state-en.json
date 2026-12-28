@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261228-65 seq=65 exp=1798551046",
+      "advancedStatus": "pack_id=20261228-66 seq=66 exp=1798551311",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:30",
+      "lastChecked": "13:35",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-28",
-    "expiresAt": "2026-12-29 13:30",
+    "expiresAt": "2026-12-29 13:35",
     "items": [
       {
         "channel": "HRANA",
@@ -833,14 +833,21 @@
         "text": "Videos received by Iran International show that student protests continued on the sixth of Dey in Isfahan and Birjand. In Birjand, police officers arrested a protesting student in front of the governor's office. The voice of one officer is heard threatening to beat the students to death.",
         "time": "13:29",
         "ts": 1798464559
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A citizen said in a video to Iran International that for years they closed due to air pollution and now they close due to energy shortages. He added that with the rulers of the Islamic Republic, the situation remains the same.",
+        "time": "13:33",
+        "ts": 1798464822
       }
     ],
     "language": "en",
-    "packId": "20261228-65",
-    "sequence": 65,
+    "packId": "20261228-66",
+    "sequence": 66,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:30"
+    "updatedAt": "13:35"
   },
   "verified": true
 }
