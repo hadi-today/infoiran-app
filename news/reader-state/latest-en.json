@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261228-51 seq=51 exp=1798543187",
+      "advancedStatus": "pack_id=20261228-52 seq=52 exp=1798543450",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:19",
+      "lastChecked": "11:24",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-28",
-    "expiresAt": "2026-12-29 11:19",
+    "expiresAt": "2026-12-29 11:24",
     "items": [
       {
         "channel": "HRANA",
@@ -826,14 +826,21 @@
         "text": "Today, a number of retired telecommunications workers in cities such as Tehran, Sanandaj, Bandar Abbas, and Ilam held marches and protest gatherings, demanding attention to their demands.",
         "time": "11:15",
         "ts": 1798456535
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Iranian National Olympic Committee election assembly began with Alireza Dabir's objection to Mahdi Ali-Nejad's presence in the presidium and the sports minister's reaction. The sports minister defended Ali-Nejad's presence, and Mehdi Taj withdrew from the competition for membership in the executive board. Taj cited his responsibility in the football federation as the reason for his withdrawal.",
+        "time": "11:23",
+        "ts": 1798456987
       }
     ],
     "language": "en",
-    "packId": "20261228-51",
-    "sequence": 51,
+    "packId": "20261228-52",
+    "sequence": 52,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:19"
+    "updatedAt": "11:24"
   },
   "verified": true
 }
