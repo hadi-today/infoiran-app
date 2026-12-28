@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261228-102 seq=102 exp=1798563736",
+      "advancedStatus": "pack_id=20261228-104 seq=104 exp=1798564000",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:02",
+      "lastChecked": "17:06",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-28",
-    "expiresAt": "2026-12-29 17:02",
+    "expiresAt": "2026-12-29 17:06",
     "items": [
       {
         "channel": "HRANA",
@@ -917,14 +917,28 @@
         "text": "In Mordad 1405, Neda Jalilian, a 26-year-old woman, was killed in Malekan, and her husband tried to portray her death as suicide, but forensic medicine revealed otherwise. About a year earlier, Zahra Shekari, a 17-year-old girl in Kerman, died under suspicious circumstances, and her family declared her death a suicide and prevented investigations. These cases raise questions about how women's deaths are recorded as suicide or murder and highlight the importance of forensic and judicial investigations.",
         "time": "16:54",
         "ts": 1798476863
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Tasnim News Agency reported that Hossein Marashi, Secretary-General of the Executives of Construction Party, recently had a secret meeting in Turkey with Steve Witkoff, Donald Trump's special envoy. Tasnim wrote that Marashi and Witkoff discussed a plan for trading one million barrels of oil. Until the news was published, Marashi and the Executives of Construction Party had not provided information about this meeting.",
+        "time": "16:58",
+        "ts": 1798477135
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "One year after Sunday, 7 Dey 1404, the day protests began, the program with Kambiz Hosseini returns tonight. The program will discuss the period between these two Deys and people's daily lives during these 365 days. Audience members can anonymously participate via WhatsApp and record their stories.",
+        "time": "17:01",
+        "ts": 1798477302
       }
     ],
     "language": "en",
-    "packId": "20261228-102",
-    "sequence": 102,
+    "packId": "20261228-104",
+    "sequence": 104,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:02"
+    "updatedAt": "17:06"
   },
   "verified": true
 }
