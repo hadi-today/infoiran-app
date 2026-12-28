@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261228-122 seq=122 exp=1798569742",
+      "advancedStatus": "pack_id=20261228-123 seq=123 exp=1798569985",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:42",
+      "lastChecked": "18:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-28",
-    "expiresAt": "2026-12-29 18:42",
+    "expiresAt": "2026-12-29 18:46",
     "items": [
       {
         "channel": "HRANA",
@@ -903,14 +903,21 @@
         "text": "The 2026 Globe Soccer Awards ceremony in Dubai featured Kylian Mbappé being named the best player and forward of the year. Cristiano Ronaldo received the \"Greatest Football Player in History\" award and presented it to Mbappé. Mbappé said every child must fight for their dreams and named winning the UEFA Champions League with Real Madrid as one of his goals.",
         "time": "18:37",
         "ts": 1798483046
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Hanna Neumann, head of the European Parliament delegation for relations with Iran, stated that two men were convicted for assisting the Islamic Republic's intelligence agency in surveilling journalists residing in the UK. She described this action as an example of \"transnational repression\" and said the surveillance was part of a plan to silence critics of the Islamic Republic abroad. Neumann has called on the European Union to take action against this repression.",
+        "time": "18:42",
+        "ts": 1798483371
       }
     ],
     "language": "en",
-    "packId": "20261228-122",
-    "sequence": 122,
+    "packId": "20261228-123",
+    "sequence": 123,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:42"
+    "updatedAt": "18:46"
   },
   "verified": true
 }
