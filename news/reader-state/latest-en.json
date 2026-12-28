@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261228-85 seq=85 exp=1798556533",
+      "advancedStatus": "pack_id=20261228-87 seq=87 exp=1798557509",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:02",
+      "lastChecked": "15:18",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-28",
-    "expiresAt": "2026-12-29 15:02",
+    "expiresAt": "2026-12-29 15:18",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Despite 205 days since the arrest of Parsa Najafi, a Bahá'í citizen residing in Isfahan, he remains in indefinite detention in Dastgerd prison in this city. According to Harana News Agency, Parsa Najafi is still in detention and uncertainty. He announced in mid-Azar during a phone call with his family that he had been transferred to Dastgerd prison in Isfahan.",
-        "time": "15:17",
-        "ts": 1798384662
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -889,14 +882,21 @@
         "text": "Naser (Kamal) Naseri, Ahmad Naseri, and Mohammad Naseri, citizens from Bukan, were released yesterday on bail from one of the security detention centers of the county's intelligence department.",
         "time": "14:56",
         "ts": 1798469796
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Kepler announced that Cuba's maritime oil imports, which exceeded 100,000 barrels per day several times between 2017 and 2023, have now dropped to almost zero. The company added that fuel shortages, nationwide power outages, and economic pressures have intensified the humanitarian crisis in Cuba. It also stated that Cuba's nickel and cobalt reserves may play an important role in North America's critical mineral supply chain.",
+        "time": "14:58",
+        "ts": 1798469901
       }
     ],
     "language": "en",
-    "packId": "20261228-85",
-    "sequence": 85,
+    "packId": "20261228-87",
+    "sequence": 87,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:02"
+    "updatedAt": "15:18"
   },
   "verified": true
 }
