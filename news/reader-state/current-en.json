@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261228-89 seq=89 exp=1798558491",
+      "advancedStatus": "pack_id=20261228-90 seq=90 exp=1798559007",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:34",
+      "lastChecked": "15:43",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-28",
-    "expiresAt": "2026-12-29 15:34",
+    "expiresAt": "2026-12-29 15:43",
     "items": [
       {
         "channel": "Iran International",
@@ -875,14 +875,21 @@
         "text": "The spokesperson of the Ministry of Foreign Affairs of the Islamic Republic rejected the US proposal for direct negotiations without lifting sanctions and blockade. Media affiliated with the IRGC and experts close to the government say Washington's goal in publishing the Vans and Bassett letter is to pave the way for a third military attack on Iran. A report by Mojtaba Pourmohsen.",
         "time": "15:30",
         "ts": 1798471832
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Dan Keen, chairman of the US Joint Chiefs of Staff, said on Tuesday, 7th of Dey, that four F-35 fighters attacked an arms facility in Cuba. He added that all planes returned to their bases after the operation and Cuban forces did not fire at American planes or ships. Keen stated the objectives of the operation were to destroy Cuba's unmanned weapons capability and defend the Guantanamo naval base.",
+        "time": "15:40",
+        "ts": 1798472404
       }
     ],
     "language": "en",
-    "packId": "20261228-89",
-    "sequence": 89,
+    "packId": "20261228-90",
+    "sequence": 90,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:34"
+    "updatedAt": "15:43"
   },
   "verified": true
 }
