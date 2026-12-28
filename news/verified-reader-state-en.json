@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261228-120 seq=120 exp=1798569456",
+      "advancedStatus": "pack_id=20261228-121 seq=121 exp=1798569731",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:37",
+      "lastChecked": "18:42",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-28",
-    "expiresAt": "2026-12-29 18:37",
+    "expiresAt": "2026-12-29 18:42",
     "items": [
       {
         "channel": "HRANA",
@@ -889,14 +889,21 @@
         "text": "A citizen sent a video to Iran International saying that on Tuesday, 7th of Dey, the electricity in their area in Pardis was cut off and there is no gas either: \"We really don't know what to do in this cold anymore.\"",
         "time": "18:35",
         "ts": 1798482905
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Sohrab Bakhtiari-Zadeh, head coach of Esteghlal, considered the match against Kheybar Khorramabad important for both teams and said Esteghlal can defeat their opponent by maintaining calm and focus. He regarded the use of scoring opportunities as a decisive factor and mentioned the impact of Takhti Stadium's atmosphere. Bakhtiari-Zadeh emphasized that both teams have sufficient knowledge of each other's strengths and weaknesses.",
+        "time": "18:37",
+        "ts": 1798483046
       }
     ],
     "language": "en",
-    "packId": "20261228-120",
-    "sequence": 120,
+    "packId": "20261228-121",
+    "sequence": 121,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:37"
+    "updatedAt": "18:42"
   },
   "verified": true
 }
