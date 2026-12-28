@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261228-24 seq=24 exp=1798531225",
+      "advancedStatus": "pack_id=20261228-25 seq=25 exp=1798531474",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:00",
+      "lastChecked": "08:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-28",
-    "expiresAt": "2026-12-29 08:00",
+    "expiresAt": "2026-12-29 08:04",
     "items": [
       {
         "channel": "خبرگزاری هرانا",
@@ -746,13 +746,19 @@
         "text": "مرکز عملیات تجارت دریایی بریتانیا اعلام کرد یک نفتکش شنبه ۵ دی هنگام خروج از تنگه هرمز با یک پرتابه ناشناس هدف قرار گرفته است. همه خدمه سالم‌اند و نفتکش توانست به مسیرش ادامه دهد. این مرکز از کشتی‌ها خواست با احتیاط عبور کنند و هر فعالیت مشکوکی را گزارش دهند.",
         "time": "07:55",
         "ts": 1798444507
+      },
+      {
+        "channel": "خبرگزاری هرانا",
+        "text": "رضا سلگی، زندانی سیاسی و یکی از بازداشت‌شدگان اعتراضات دی‌ماه ۱۴۰۴، در زندان ملایر به دو سال حبس محکوم شده است. هرانا گزارش داده که درخواست تحمل دوران محکومیت تحت نظارت پابند الکترونیکی توسط قاضی رد شده است.",
+        "time": "07:56",
+        "ts": 1798444577
       }
     ],
-    "packId": "20261228-24",
-    "sequence": 24,
+    "packId": "20261228-25",
+    "sequence": 25,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "08:00"
+    "updatedAt": "08:04"
   },
   "verified": true
 }
