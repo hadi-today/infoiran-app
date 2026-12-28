@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261228-29 seq=29 exp=1798533382",
+      "advancedStatus": "pack_id=20261228-30 seq=30 exp=1798533878",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:36",
+      "lastChecked": "08:44",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-28",
-    "expiresAt": "2026-12-29 08:36",
+    "expiresAt": "2026-12-29 08:44",
     "items": [
       {
         "channel": "Iran International",
@@ -868,14 +868,21 @@
         "text": "Today, a group of retired telecommunications workers held a protest in the cities of Kermanshah and Bijar. The retirees demanded the implementation of regulation 89/24, enforcement of Administrative Justice Court ruling 9235, salary adjustments, and attention to their livelihood and medical issues.",
         "time": "08:32",
         "ts": 1798446724
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The New York Times reported, citing several informed sources, that Donald Trump's administration pressured senior Cuban leaders in recent months to leave the country and go into exile in Turkey. Cuban officials rejected the proposal because, given the ongoing US-Iran conflict, they did not find Washington's threat of military force credible. The Trump administration intensified sanctions and imposed an oil blockade on Cuba in an effort to remove its leaders, worsening Cuba's humanitarian crisis.",
+        "time": "08:43",
+        "ts": 1798447429
       }
     ],
     "language": "en",
-    "packId": "20261228-29",
-    "sequence": 29,
+    "packId": "20261228-30",
+    "sequence": 30,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:36"
+    "updatedAt": "08:44"
   },
   "verified": true
 }
