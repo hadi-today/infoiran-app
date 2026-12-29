@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261229-122 seq=122 exp=1798672613",
+      "advancedStatus": "pack_id=20261229-123 seq=123 exp=1798673094",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:16",
+      "lastChecked": "23:24",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-29",
-    "expiresAt": "2026-12-30 23:16",
+    "expiresAt": "2026-12-30 23:24",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The US attack on Cuba triggered a wave of international reactions. Russia, China, and several European and Latin American countries condemned the attack. In contrast, Argentina and Colombia supported the action.",
-        "time": "23:19",
-        "ts": 1798499947
-      },
       {
         "channel": "Vahid Online",
         "language": "en",
@@ -735,14 +728,21 @@
         "text": "Yemeni Houthis, a proxy group of the Islamic Republic, issued a statement demanding the immediate evacuation of all Saudi Arabian ports in the Red Sea. The statement named seven ports: Jeddah, King Abdullah, Yanbu, King Fahd, Rabigh, Jizan, and Neom. This warning was issued following intensified clashes between the Houthis and the Saudi-led coalition.",
         "time": "23:14",
         "ts": 1798586041
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Alessandro Del Piero, former Italian football star, proposed at the World Sports Summit in Dubai to reduce the number of football players to 10 per team and make the game freer and more joyful. He said some matches have become overly tactical and really boring. Also, Peter Schmeichel called for a return to the past and the removal of video assistant referees.",
+        "time": "23:21",
+        "ts": 1798586514
       }
     ],
     "language": "en",
-    "packId": "20261229-122",
-    "sequence": 122,
+    "packId": "20261229-123",
+    "sequence": 123,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:16"
+    "updatedAt": "23:24"
   },
   "verified": true
 }
