@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261229-90 seq=90 exp=1798652790",
+      "advancedStatus": "pack_id=20261229-92 seq=92 exp=1798653049",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:46",
+      "lastChecked": "17:50",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-29",
-    "expiresAt": "2026-12-30 17:46",
+    "expiresAt": "2026-12-30 17:50",
     "items": [
       {
         "channel": "Iran International",
@@ -728,14 +728,28 @@
         "text": "Seven workers were poisoned due to carbon monoxide gas leakage at a company on the Boein Zahra road axis. Also, a construction worker fell into an elevator shaft and was injured yesterday in Dezful.",
         "time": "17:28",
         "ts": 1798565303
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "A number of workers at the Godarkhosh Dam project in Mehran County complain about job uncertainty for local workers and non-payment of more than five months of wages. They demand payment of their dues and clarification of their employment status. Additionally, 10 to 15 retired workers from Wagon Pars Arak have not yet received part of their end-of-service benefits.",
+        "time": "17:45",
+        "ts": 1798566316
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Niusha Sarami discussed Trump's recent statements about Iran and consultations with Israel regarding the continuation of the war in the audio version of Titrawal.",
+        "time": "17:48",
+        "ts": 1798566519
       }
     ],
     "language": "en",
-    "packId": "20261229-90",
-    "sequence": 90,
+    "packId": "20261229-92",
+    "sequence": 92,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:46"
+    "updatedAt": "17:50"
   },
   "verified": true
 }
