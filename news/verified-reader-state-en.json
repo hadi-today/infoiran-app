@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261229-74 seq=74 exp=1798647155",
+      "advancedStatus": "pack_id=20261229-75 seq=75 exp=1798647405",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:12",
+      "lastChecked": "16:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-29",
-    "expiresAt": "2026-12-30 16:12",
+    "expiresAt": "2026-12-30 16:16",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The December protests started at Aladdin Passage in Tehran. This passage is one of the mobile phone markets in Iran. Farzad Moazami Goodarzi spoke about the days when the flame of one of the largest protest movements in Iran's history began.",
-        "time": "16:13",
-        "ts": 1798474402
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -756,14 +749,21 @@
         "text": "Vasily Nebenzya, Russia's permanent representative to the United Nations, said on Tuesday, 8 Dey, at a Security Council meeting that the military attack on the Islamic Republic this year has been added to the list of military interventions by the US and its allies. Nebenzya referred to previous attacks on Yugoslavia, Iraq, and Libya, saying that the excuses and geographic areas change, but the policy of forcibly changing the governments of independent countries continues.",
         "time": "16:07",
         "ts": 1798560469
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "On the morning of Tuesday, 8 Dey, a group of retired oil industry workers held a protest in front of the Oil Industry Retirement Fund building in Ahvaz. They demanded full payment according to their salary cards, full implementation of Article 10, and fulfillment of their other demands.",
+        "time": "16:14",
+        "ts": 1798560879
       }
     ],
     "language": "en",
-    "packId": "20261229-74",
-    "sequence": 74,
+    "packId": "20261229-75",
+    "sequence": 75,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:12"
+    "updatedAt": "16:16"
   },
   "verified": true
 }
