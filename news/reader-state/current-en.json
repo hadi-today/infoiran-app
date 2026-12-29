@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261229-115 seq=115 exp=1798664051",
+      "advancedStatus": "pack_id=20261229-116 seq=116 exp=1798668148",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:54",
+      "lastChecked": "22:02",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-29",
-    "expiresAt": "2026-12-30 20:54",
+    "expiresAt": "2026-12-30 22:02",
     "items": [
       {
         "channel": "Iran International",
@@ -721,14 +721,21 @@
         "text": "According to a video received by Iran International, a group of Iranians residing in the UK lit candles on Monday, 7th of Dey, at Hyde Park Corner in London in memory of the martyrs of the National Revolution.",
         "time": "20:30",
         "ts": 1798576256
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Israeli army announced on Tuesday, 8th of Dey, that in recent attacks in the northern Gaza Strip, five Hamas members, including two military commanders and one of the perpetrators of the October 7 attack, were killed. According to the army, these individuals were planning attacks against Israeli military and civilians and attempting to rebuild Hamas's military capabilities. The Israeli army described these activities as systematic violations of the ceasefire agreement and stated that measures were taken to reduce harm to civilians.",
+        "time": "21:58",
+        "ts": 1798581539
       }
     ],
     "language": "en",
-    "packId": "20261229-115",
-    "sequence": 115,
+    "packId": "20261229-116",
+    "sequence": 116,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:54"
+    "updatedAt": "22:02"
   },
   "verified": true
 }
