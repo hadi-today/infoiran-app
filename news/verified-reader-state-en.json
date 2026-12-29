@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261229-86 seq=86 exp=1798651303",
+      "advancedStatus": "pack_id=20261229-87 seq=87 exp=1798651556",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:21",
+      "lastChecked": "17:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-29",
-    "expiresAt": "2026-12-30 17:21",
+    "expiresAt": "2026-12-30 17:25",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Three workers died and five others were injured in work accidents in the cities of Tabriz, Hamedan, Famenin, and Mashhad. The deceased included a construction worker in Tabriz, a miner in Hamedan, and a bus driver in Famenin.",
-        "time": "17:23",
-        "ts": 1798478633
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -742,14 +735,21 @@
         "text": "A number of Iranians residing in Italy participated on Tuesday, 8 Dey, in a gathering titled \"No to Execution\" in Milan. The gathering was held in protest against the issuance and implementation of death sentences and in support of Amir Ali Vesali and other prisoners sentenced to death.",
         "time": "17:06",
         "ts": 1798563977
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Axios reported, citing two informed American sources, that JD Vance, the US Vice President, is scheduled to meet Alon, Israel's National Security Advisor, on Tuesday, 8th of Dey, in Cincinnati to discuss next steps in the Iran war. According to these sources, Donald Trump is still considering the possibility of resuming large-scale military operations in Iran in the coming weeks. Kan network also reported, citing an Israeli source, that the meeting between Vance and Alon is planned for Tuesday evening.",
+        "time": "17:24",
+        "ts": 1798565094
       }
     ],
     "language": "en",
-    "packId": "20261229-86",
-    "sequence": 86,
+    "packId": "20261229-87",
+    "sequence": 87,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:21"
+    "updatedAt": "17:25"
   },
   "verified": true
 }
