@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261230-134 seq=134 exp=1798759415",
+      "advancedStatus": "pack_id=20261230-135 seq=135 exp=1798759686",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:23",
+      "lastChecked": "23:28",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-30",
-    "expiresAt": "2026-12-31 23:23",
+    "expiresAt": "2026-12-31 23:28",
     "items": [
       {
         "channel": "Iran International",
@@ -805,14 +805,21 @@
         "text": "Morad Vaisi, senior analyst at Iran International, said that Benjamin Netanyahu in his speech in the Israeli parliament spoke about a plan for an independent Israeli attack on the Islamic Republic aimed at overthrowing the government. Vaisi added that this plan was updated several times but the formation of Gadi Eizenkot's government prevented its implementation.",
         "time": "23:19",
         "ts": 1798672746
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Morad Veysi, a senior analyst at Iran International, said: \"Reports received from various cities in Iran indicate an intensification of the security atmosphere and the deployment of suppression forces in the streets; an action that shows the Islamic Republic's fear of the anniversary of the Dey protests and the possibility of a new uprising.\"",
+        "time": "23:26",
+        "ts": 1798673169
       }
     ],
     "language": "en",
-    "packId": "20261230-134",
-    "sequence": 134,
+    "packId": "20261230-135",
+    "sequence": 135,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:23"
+    "updatedAt": "23:28"
   },
   "verified": true
 }
