@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261230-30 seq=30 exp=1798705436",
+      "advancedStatus": "pack_id=20261230-31 seq=31 exp=1798705941",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:23",
+      "lastChecked": "08:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-30",
-    "expiresAt": "2026-12-31 08:23",
+    "expiresAt": "2026-12-31 08:32",
     "items": [
       {
         "channel": "Iran International",
@@ -805,14 +805,21 @@
         "text": "On Tuesday, 9th of Dey, simultaneously with the continuation of the bazaar merchants' strike, student protests expanded in Tehran universities. Polytechnic students left the university and marched towards Enghelab Street. Reports also came from several cities about direct shootings by officers at protesters.",
         "time": "08:21",
         "ts": 1798618915
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The interrogation session of Mojtaba Lotfi, a writer and student of Ayatollah Montazeri, was held on Tuesday, 8 Dey, at the Special Clergy Prosecutor's Office in Qom. He was charged with propaganda against the regime, spreading falsehoods, insulting the founder of the Islamic Republic and the Supreme Leader, and defaming the clergy, and was released on bail.",
+        "time": "08:29",
+        "ts": 1798619362
       }
     ],
     "language": "en",
-    "packId": "20261230-30",
-    "sequence": 30,
+    "packId": "20261230-31",
+    "sequence": 31,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:23"
+    "updatedAt": "08:32"
   },
   "verified": true
 }
