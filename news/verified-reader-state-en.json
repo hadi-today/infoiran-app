@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261230-37 seq=37 exp=1798707257",
+      "advancedStatus": "pack_id=20261230-38 seq=38 exp=1798707532",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:54",
+      "lastChecked": "08:58",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-30",
-    "expiresAt": "2026-12-31 08:54",
+    "expiresAt": "2026-12-31 08:58",
     "items": [
       {
         "channel": "Iran International",
@@ -826,14 +826,21 @@
         "text": "Snowfall in Urmia on Wednesday 9 Dey has made the streets and passages slippery and caused difficulties for vehicle traffic. Vehicles slip while moving on the streets, creating scenes similar to sliding. The slipperiness of the passages has made driving difficult for citizens.",
         "time": "08:52",
         "ts": 1798620765
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The UK Maritime Trade Operations Center reported on Wednesday, 9 Dey, that a car-carrying ship was targeted and caught fire five nautical miles east of Fujairah in the UAE. The center mentioned that authorities have started investigations into the incident and urged passing ships to navigate cautiously.",
+        "time": "08:55",
+        "ts": 1798620922
       }
     ],
     "language": "en",
-    "packId": "20261230-37",
-    "sequence": 37,
+    "packId": "20261230-38",
+    "sequence": 38,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:54"
+    "updatedAt": "08:58"
   },
   "verified": true
 }
