@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261230-128 seq=128 exp=1798755088",
+      "advancedStatus": "pack_id=20261230-129 seq=129 exp=1798756150",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:11",
+      "lastChecked": "22:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-30",
-    "expiresAt": "2026-12-31 22:11",
+    "expiresAt": "2026-12-31 22:29",
     "items": [
       {
         "channel": "Iran International",
@@ -812,14 +812,21 @@
         "text": "An advisor to the commander of the IRGC said at a nighttime gathering in Tehran that the enemy is in a complete military deadlock. Mohammad Reza Naqdi stated that the enemy has no courage to attack by land and enemy ships at sea have turned into floating prisons. He added that the enemy has no successful military strategy and their only hope is to create division and conflict inside Iran.",
         "time": "22:10",
         "ts": 1798668625
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Reuters reported, quoting Jessica Tisch, New York Police Commissioner, that following the US military operation in Iran, security and counterterrorism measures have been intensified for the New Year's Eve celebration in Times Square. The Mayor of New York predicted that about one million people will attend the event. City officials have planned additional security measures ahead of this large gathering.",
+        "time": "22:26",
+        "ts": 1798669571
       }
     ],
     "language": "en",
-    "packId": "20261230-128",
-    "sequence": 128,
+    "packId": "20261230-129",
+    "sequence": 129,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "22:11"
+    "updatedAt": "22:29"
   },
   "verified": true
 }
