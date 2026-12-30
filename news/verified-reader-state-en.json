@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261230-115 seq=115 exp=1798744401",
+      "advancedStatus": "pack_id=20261230-116 seq=116 exp=1798744669",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:13",
+      "lastChecked": "19:17",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-30",
-    "expiresAt": "2026-12-31 19:13",
+    "expiresAt": "2026-12-31 19:17",
     "items": [
       {
         "channel": "HRANA",
@@ -777,14 +777,21 @@
         "text": "Consultations between the US and Israel on continuing the war with the Islamic Republic have entered a new phase. In a three-hour meeting attended by JD Vance, the head of Israel's National Security Council, the US Deputy Joint Chiefs of Staff Steve Witekoff, and senior intelligence and treasury officials, this issue was discussed. The US Treasury announced that since Shahrivar, it has sanctioned more than 319 targets related to the Islamic Republic and blocked hundreds of millions of dollars in cryptocurrency assets.",
         "time": "19:10",
         "ts": 1798657820
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mehdi Mahdavi-Azad said on the program \"Cheshmandaz\" that the option of a renewed attack on the Islamic Republic is seriously being considered at the White House and Donald Trump is making a final decision about it. Israeli sources have reported the issuance of an order for an immediate air operation that may take place within the next three weeks.",
+        "time": "19:12",
+        "ts": 1798657946
       }
     ],
     "language": "en",
-    "packId": "20261230-115",
-    "sequence": 115,
+    "packId": "20261230-116",
+    "sequence": 116,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:13"
+    "updatedAt": "19:17"
   },
   "verified": true
 }
