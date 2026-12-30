@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261230-122 seq=122 exp=1798748053",
+      "advancedStatus": "pack_id=20261230-123 seq=123 exp=1798748325",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:14",
+      "lastChecked": "20:18",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-30",
-    "expiresAt": "2026-12-31 20:14",
+    "expiresAt": "2026-12-31 20:18",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Iran International reported that during the Dey protests, several people were killed by the government. This issue was raised in the audio version of Cheshmandaz.",
-        "time": "20:17",
-        "ts": 1798575453
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -798,14 +791,21 @@
         "text": "The newspaper AS reported that Erling Haaland has once again been listed as a potential option for Barcelona. The financial case against Manchester City and the possibility of heavy sanctions against the club have increased speculation about the future of the Norwegian striker. Barcelona is still monitoring Haaland's situation and has not closed the case of signing a striker for the team's future.",
         "time": "20:10",
         "ts": 1798661438
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Masoud Pezeshkian, head of the Islamic Republic government, said at a ceremony honoring medalists that the Azadi Stadium will be built but more vital issues must be addressed. He also called for balance between the salaries of football players and other athletes.",
+        "time": "20:17",
+        "ts": 1798661877
       }
     ],
     "language": "en",
-    "packId": "20261230-122",
-    "sequence": 122,
+    "packId": "20261230-123",
+    "sequence": 123,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:14"
+    "updatedAt": "20:18"
   },
   "verified": true
 }
