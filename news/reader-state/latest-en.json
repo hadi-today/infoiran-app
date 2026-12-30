@@ -1,27 +1,20 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261229-127 seq=127 exp=1798674747",
+      "advancedStatus": "pack_id=20261230-01 seq=1 exp=1798677286",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:52",
+      "lastChecked": "00:34",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
     }
   ],
   "pack": {
-    "date": "2026-12-29",
-    "expiresAt": "2026-12-30 23:52",
+    "date": "2026-12-30",
+    "expiresAt": "2026-12-31 00:34",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The US Central Command (CENTCOM) announced on Tuesday, 7th of Dey, that its forces destroyed an Iranian unmanned vessel suspected of attempting to lay mines in the Strait of Hormuz. According to CENTCOM, the vessel was launched by the Islamic Revolutionary Guard Corps and was destroyed in an airstrike by US forces.",
-        "time": "00:21",
-        "ts": 1798503678
-      },
       {
         "channel": "Vahid Online",
         "language": "en",
@@ -742,14 +735,21 @@
         "text": "Ghazal from Qasr-e Shirin said that one of their relatives was killed and they were forced to remain silent. She added that One Iran hears their voice. This issue was raised in a program from Iran International TV.",
         "time": "23:48",
         "ts": 1798588102
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The \"Tehran Tank Man\" is an unknown individual who, during the 1404 Iran uprising, lowered his head, covered it with his jacket, and sat in front of special unit motorcyclists on Jomhouri Street, opposite Aladdin Passage in Tehran. His image was widely shared on social media and quickly became a symbol of this uprising. His action reminded many of the famous \"Tank Man\" image from the Tiananmen Square protests in China.",
+        "time": "00:30",
+        "ts": 1798590654
       }
     ],
     "language": "en",
-    "packId": "20261229-127",
-    "sequence": 127,
+    "packId": "20261230-01",
+    "sequence": 1,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:52"
+    "updatedAt": "00:34"
   },
   "verified": true
 }
