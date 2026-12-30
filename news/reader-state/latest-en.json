@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261230-80 seq=80 exp=1798727536",
+      "advancedStatus": "pack_id=20261230-81 seq=81 exp=1798727830",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:32",
+      "lastChecked": "14:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-30",
-    "expiresAt": "2026-12-31 14:32",
+    "expiresAt": "2026-12-31 14:37",
     "items": [
       {
         "channel": "Vahid Online",
@@ -861,14 +861,21 @@
         "text": "An unknown projectile hit a car-carrying ship in the Sea of Oman near the coast of Fujairah, causing a fire on the ship. The incident occurred on Wednesday, 9 Dey, five miles east of Fujairah. The UK Maritime Trade Operations stated that all crew members are safe and no environmental pollution has been reported following the incident.",
         "time": "14:29",
         "ts": 1798640990
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A video sent to Iran International shows a kilometer-long queue of heavy vehicles waiting to receive diesel in Dookouhak, Shiraz, on Tuesday, 8th of Dey.",
+        "time": "14:33",
+        "ts": 1798641198
       }
     ],
     "language": "en",
-    "packId": "20261230-80",
-    "sequence": 80,
+    "packId": "20261230-81",
+    "sequence": 81,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:32"
+    "updatedAt": "14:37"
   },
   "verified": true
 }
