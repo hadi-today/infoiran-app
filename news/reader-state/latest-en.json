@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261230-123 seq=123 exp=1798748325",
+      "advancedStatus": "pack_id=20261230-124 seq=124 exp=1798749172",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:18",
+      "lastChecked": "20:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-30",
-    "expiresAt": "2026-12-31 20:18",
+    "expiresAt": "2026-12-31 20:32",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mehdi Tartaar, Persepolis coach, said after his team topped the league at the end of the first half of the season that this is not the end and a difficult path lies ahead. He asked fans to give the young team a chance and thanked them for their patience and trust. Persepolis finished the first half with 36 points and in first place.",
-        "time": "20:27",
-        "ts": 1798576026
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "According to a video received by Iran International, a group of Iranians residing in the UK lit candles on Monday, 7th of Dey, at Hyde Park Corner in London in memory of the martyrs of the National Revolution.",
-        "time": "20:30",
-        "ts": 1798576256
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -798,14 +784,21 @@
         "text": "Masoud Pezeshkian, head of the Islamic Republic government, said at a ceremony honoring medalists that the Azadi Stadium will be built but more vital issues must be addressed. He also called for balance between the salaries of football players and other athletes.",
         "time": "20:17",
         "ts": 1798661877
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A video received by Iran International shows protesters in Khorramabad writing the slogan \"Long live the Shah\" on the wall of a public street.",
+        "time": "20:32",
+        "ts": 1798662728
       }
     ],
     "language": "en",
-    "packId": "20261230-123",
-    "sequence": 123,
+    "packId": "20261230-124",
+    "sequence": 124,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:18"
+    "updatedAt": "20:32"
   },
   "verified": true
 }
