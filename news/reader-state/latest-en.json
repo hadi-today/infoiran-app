@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-36 seq=36 exp=1798795135",
+      "advancedStatus": "pack_id=20261231-37 seq=37 exp=1798795408",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:18",
+      "lastChecked": "09:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 09:18",
+    "expiresAt": "2027-01-01 09:23",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "From the beginning of this year until 28 Azar, at least 9 incidents related to industrial machinery have occurred in Khorasan Razavi province, in which six workers have died and three others have been injured.",
-        "time": "09:20",
-        "ts": 1798622443
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -749,14 +742,21 @@
         "text": "Abbas Araghchi, the Foreign Minister of the Islamic Republic, said the US government is not serious about ending the war and that there is \"a lot of confusion\" in Washington. He announced that the armed forces of the Islamic Republic are \"fully prepared\" to confront any new attacks on Iran. Araghchi added that if the US is serious about ending the war and tensions, there is a way to reach an agreement.",
         "time": "09:16",
         "ts": 1798708560
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohammad Javad Akbarin, a member of the Iran International editorial team, says Hezbollah has taken protests to the Central Bank after failing to stop the investigation into the explosives smuggling case. According to him, the killing of senior commanders has also forced the group to undertake a security review, but no signs of success are seen.",
+        "time": "09:20",
+        "ts": 1798708849
       }
     ],
     "language": "en",
-    "packId": "20261231-36",
-    "sequence": 36,
+    "packId": "20261231-37",
+    "sequence": 37,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:18"
+    "updatedAt": "09:23"
   },
   "verified": true
 }
