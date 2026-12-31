@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-37 seq=37 exp=1798795408",
+      "advancedStatus": "pack_id=20261231-38 seq=38 exp=1798795956",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:23",
+      "lastChecked": "09:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 09:23",
+    "expiresAt": "2027-01-01 09:32",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Teymour Hosseini, head of the Rahvar police, reported that about 20,000 people die annually and 300,000 are injured due to traffic accidents in the country. He stated that every year between 15,000 to 20,000 people also become disabled as a result of these incidents. Hosseini identified traffic violations as the cause of the accidents.",
-        "time": "09:28",
-        "ts": 1798622900
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mohammad Mokhber, advisor and assistant to Mojtaba Khamenei, said at the 9 Dey ceremony in Tehran that the Islamic Republic's doctrine is to preserve Hormuz and break the siege. He added that Iran's geography is sanction-proof and sanctions can be turned into an opportunity. Mokhber called for comprehensive readiness to confront a \"hybrid war\" in economic, security, and media fields.",
-        "time": "09:28",
-        "ts": 1798622912
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -749,14 +735,21 @@
         "text": "Mohammad Javad Akbarin, a member of the Iran International editorial team, says Hezbollah has taken protests to the Central Bank after failing to stop the investigation into the explosives smuggling case. According to him, the killing of senior commanders has also forced the group to undertake a security review, but no signs of success are seen.",
         "time": "09:20",
         "ts": 1798708849
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "According to Persepolis club announcement, Yasin Salmani terminated his contract by mutual agreement with the club managers and left the team. Salmani played in 30 matches and scored one goal during his five years at Persepolis.",
+        "time": "09:28",
+        "ts": 1798709307
       }
     ],
     "language": "en",
-    "packId": "20261231-37",
-    "sequence": 37,
+    "packId": "20261231-38",
+    "sequence": 38,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:23"
+    "updatedAt": "09:32"
   },
   "verified": true
 }
