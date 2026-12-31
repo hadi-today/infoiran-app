@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-101 seq=101 exp=1798822377",
+      "advancedStatus": "pack_id=20261231-102 seq=102 exp=1798822641",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:52",
+      "lastChecked": "16:57",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 16:52",
+    "expiresAt": "2027-01-01 16:57",
     "items": [
       {
         "channel": "Iran International",
@@ -805,14 +805,21 @@
         "text": "The sit-in of workers at the Ilam Cement Factory protesting unpaid wages, delayed demands, and working conditions has entered its second week.",
         "time": "16:50",
         "ts": 1798735823
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Rouhollah Rahimpour, a journalist and political analyst, said the official narrative of the Islamic Republic about the killing of protesters in Dey 1404 has not been accepted due to contradictions and people's direct experience of repression. He emphasized that the government faces a society that has rejected its narrative, and this narrative isolation deprives the Islamic Republic of people's support at critical moments such as war.",
+        "time": "16:54",
+        "ts": 1798736087
       }
     ],
     "language": "en",
-    "packId": "20261231-101",
-    "sequence": 101,
+    "packId": "20261231-102",
+    "sequence": 102,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:52"
+    "updatedAt": "16:57"
   },
   "verified": true
 }
