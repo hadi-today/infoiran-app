@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-50 seq=50 exp=1798803281",
+      "advancedStatus": "pack_id=20261231-51 seq=51 exp=1798803820",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:34",
+      "lastChecked": "11:43",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 11:34",
+    "expiresAt": "2027-01-01 11:43",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Iran International obtained exclusive information about the identities of 19 members of the IRGC cyber division who were killed in targeted Israeli strikes on two buildings in eastern Tehran. They were involved in the electronic guidance of IRGC missiles and drones and were responsible for cyberattacks on Israeli infrastructure.",
-        "time": "11:40",
-        "ts": 1798630809
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -763,14 +756,21 @@
         "text": "The head of the emergency department at Arak University of Medical Sciences announced that from the 1st to the 8th of Dey, 372 emergency missions related to cardiac and respiratory patients were recorded. Of these, 201 missions were for cardiac patients and 171 for respiratory patients. He warned about the worsening of cardiac and respiratory problems caused by increased air pollutants, especially among the elderly, children, and patients with heart and lung diseases.",
         "time": "11:31",
         "ts": 1798716678
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "As Hong Kong prepared to welcome the year 2027, 5,000 drones lit up the sky over Victoria Harbor on the evening of Wednesday, 9th of Dey. The show, titled \"Treasures of Chinese Culture,\" depicted images of traditional opera, martial arts, ancient calligraphy, and traditional Chinese paintings. The event, which drew a large crowd to the shore, set a record for the highest number of drones in a single show in Hong Kong.",
+        "time": "11:43",
+        "ts": 1798717382
       }
     ],
     "language": "en",
-    "packId": "20261231-50",
-    "sequence": 50,
+    "packId": "20261231-51",
+    "sequence": 51,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:34"
+    "updatedAt": "11:43"
   },
   "verified": true
 }
