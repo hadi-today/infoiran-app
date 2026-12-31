@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-34 seq=34 exp=1798794822",
+      "advancedStatus": "pack_id=20261231-35 seq=35 exp=1798795113",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:13",
+      "lastChecked": "09:18",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 09:13",
+    "expiresAt": "2027-01-01 09:18",
     "items": [
       {
         "channel": "HRANA",
@@ -735,14 +735,21 @@
         "text": "Some Iran International viewers considered the published image of Mojtaba Khamenei to be AI-generated and pointed to the condition of the hands and the mismatch of the carpet and cushions. More details are in an interview with Leila Saadati, a member of the Iran International editorial team.",
         "time": "09:11",
         "ts": 1798708301
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Azizollah Dastvar, head of the traffic police in Yazd province, announced that according to the seven-month statistics of 1405, motorcyclists constitute 53% of the urban traffic accident fatalities in this province. He also said that nationwide, about 41% of urban traffic accident fatalities were motorcyclists, and Yazd province ranks sixth in the country with a rate higher than the national average in this regard.",
+        "time": "09:12",
+        "ts": 1798708355
       }
     ],
     "language": "en",
-    "packId": "20261231-34",
-    "sequence": 34,
+    "packId": "20261231-35",
+    "sequence": 35,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:13"
+    "updatedAt": "09:18"
   },
   "verified": true
 }
