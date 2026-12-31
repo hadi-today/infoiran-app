@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-38 seq=38 exp=1798795956",
+      "advancedStatus": "pack_id=20261231-39 seq=39 exp=1798796501",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:32",
+      "lastChecked": "09:41",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 09:32",
+    "expiresAt": "2027-01-01 09:41",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Hamidreza Hajibabaei, the deputy speaker of the parliament, said at the December 30 ceremony in Shahr-e Kord that the United States has made efforts in the Strait of Hormuz but has failed in its goal to prevent Iran from dominating the strait. He added that the United States also failed in economic issues and applying pressures, and was unsuccessful in creating internal divisions in Iran through cyberspace. Hajibabaei also said that the United States has been forced to go to Lebanon and Iraq and use all its resources, even attacking Cuba to compensate for its failures in Iran.",
-        "time": "09:40",
-        "ts": 1798623607
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -742,14 +735,21 @@
         "text": "According to Persepolis club announcement, Yasin Salmani terminated his contract by mutual agreement with the club managers and left the team. Salmani played in 30 matches and scored one goal during his five years at Persepolis.",
         "time": "09:28",
         "ts": 1798709307
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Israel's Ministry of Defense announced that the Iron Dome air defense system with new capabilities to counter threats on land and sea was successfully tested. The test was conducted in cooperation with the Missile Defense Organization and Rafael Industries, examining the system's ability to counter rocket attacks, cruise missiles, and drones. Moshe Patel said the Iron Dome successfully met all stringent test requirements.",
+        "time": "09:40",
+        "ts": 1798710056
       }
     ],
     "language": "en",
-    "packId": "20261231-38",
-    "sequence": 38,
+    "packId": "20261231-39",
+    "sequence": 39,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:32"
+    "updatedAt": "09:41"
   },
   "verified": true
 }
