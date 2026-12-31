@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-84 seq=84 exp=1798815889",
+      "advancedStatus": "pack_id=20261231-85 seq=85 exp=1798815914",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:04",
+      "lastChecked": "15:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 15:04",
+    "expiresAt": "2027-01-01 15:05",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Ehsan Bi Azar Tehrani, a cleric and custodian of Emamzadeh Saleh Tajrish, announced signing a contract with Esteghlal Club as the technical manager of the club's boxing team. He announced the start of cooperation with Esteghlal on Instagram and spoke of adopting a different approach for youth championships in boxing. Bi Azar has no coaching or technical management background in boxing.",
-        "time": "15:04",
-        "ts": 1798643091
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -812,14 +805,21 @@
         "text": "Donald Trump, the President of the United States, held a meeting on Wednesday night at Mar-a-Lago with cabinet officials and National Security Council advisers to discuss next steps regarding Iran, including the possibility of resuming military operations against the Islamic Republic. Reuters reported that the possibility of a large-scale military action against the Iranian government was among the topics on the agenda of this meeting.",
         "time": "15:01",
         "ts": 1798729279
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The publication of a photo of Mojtaba Khamenei in state media sparked reactions from some citizens. They said the image is fake and created with artificial intelligence. These citizens emphasized that publishing fabricated images attributed to Mojtaba Khamenei does not answer questions about whether he is alive.",
+        "time": "15:03",
+        "ts": 1798729407
       }
     ],
     "language": "en",
-    "packId": "20261231-84",
-    "sequence": 84,
+    "packId": "20261231-85",
+    "sequence": 85,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:04"
+    "updatedAt": "15:05"
   },
   "verified": true
 }
