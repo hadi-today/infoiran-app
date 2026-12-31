@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-132 seq=132 exp=1798845014",
+      "advancedStatus": "pack_id=20261231-133 seq=133 exp=1798845272",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:10",
+      "lastChecked": "23:14",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 23:10",
+    "expiresAt": "2027-01-01 23:14",
     "items": [
       {
         "channel": "Iran International",
@@ -819,14 +819,21 @@
         "text": "Alireza Kiani said in episode 26 of the program \"Fereydoun\" that the US naval blockade is bringing the Islamic regime to its knees. He sarcastically mentioned the US Navy's efforts to fulfill Ali Khamenei's wish.",
         "time": "23:09",
         "ts": 1798758545
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "David Barnea, former head of Mossad, defended a plan he developed to overthrow the Islamic Republic in an interview with Israel's Channel 12 and said he still believes the plan can be successful. He emphasized the necessity of accelerating the fall of the Islamic Republic and is aware of the costs of such an action. Barnea also said he currently does not know the location of about 400 kilograms of Iran's uranium, and the nuclear threat from the Islamic Republic remains.",
+        "time": "23:13",
+        "ts": 1798758814
       }
     ],
     "language": "en",
-    "packId": "20261231-132",
-    "sequence": 132,
+    "packId": "20261231-133",
+    "sequence": 133,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:10"
+    "updatedAt": "23:14"
   },
   "verified": true
 }
