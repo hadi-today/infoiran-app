@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-124 seq=124 exp=1798840388",
+      "advancedStatus": "pack_id=20261231-125 seq=125 exp=1798840917",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "21:53",
+      "lastChecked": "22:01",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 21:53",
+    "expiresAt": "2027-01-01 22:01",
     "items": [
       {
         "channel": "Iran International",
@@ -805,14 +805,21 @@
         "text": "An Axios reporter reported that according to two Arab officials, the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt, and Pakistan intend to travel to Tehran on Sunday to engage with senior Iranian officials in efforts to break the deadlock in negotiations between the US and Iran.",
         "time": "21:50",
         "ts": 1798753829
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Benjamin Netanyahu, former Prime Minister of Israel, said in recent months he told Donald Trump that not only should a decisive blow be dealt to the Islamic Republic, but the groundwork for overthrowing this regime should also be laid. He added that the only way to permanently end the threat of the Islamic Republic is the overthrow of the regime, and he had prepared the Israeli army for joint military action with the US or an independent Israeli attack. Netanyahu also said he does not know about Trump's current decision regarding military action.",
+        "time": "22:00",
+        "ts": 1798754448
       }
     ],
     "language": "en",
-    "packId": "20261231-124",
-    "sequence": 124,
+    "packId": "20261231-125",
+    "sequence": 125,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "21:53"
+    "updatedAt": "22:01"
   },
   "verified": true
 }
