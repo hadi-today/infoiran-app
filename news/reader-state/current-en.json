@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-52 seq=52 exp=1798804093",
+      "advancedStatus": "pack_id=20261231-53 seq=53 exp=1798804644",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:48",
+      "lastChecked": "11:57",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 11:48",
+    "expiresAt": "2027-01-01 11:57",
     "items": [
       {
         "channel": "HRANA",
@@ -756,14 +756,21 @@
         "text": "As Hong Kong prepared to welcome the year 2027, 5,000 drones lit up the sky over Victoria Harbor on the evening of Wednesday, 9th of Dey. The show, titled \"Treasures of Chinese Culture,\" depicted images of traditional opera, martial arts, ancient calligraphy, and traditional Chinese paintings. The event, which drew a large crowd to the shore, set a record for the highest number of drones in a single show in Hong Kong.",
         "time": "11:43",
         "ts": 1798717382
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Mostafa Tajzadeh, a political prisoner in Evin prison, was transferred to Sina Hospital in Tehran due to severe pain, swelling, and bruising in his right leg. His wife stated that after one of his cellmates contracted a contagious disease, tests were conducted which led to the diagnosis of another disease in Tajzadeh. Doctors will decide on the treatment process after performing a PET scan.",
+        "time": "11:55",
+        "ts": 1798718102
       }
     ],
     "language": "en",
-    "packId": "20261231-52",
-    "sequence": 52,
+    "packId": "20261231-53",
+    "sequence": 53,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:48"
+    "updatedAt": "11:57"
   },
   "verified": true
 }
