@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-91 seq=91 exp=1798819131",
+      "advancedStatus": "pack_id=20261231-92 seq=92 exp=1798819423",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:58",
+      "lastChecked": "16:03",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 15:58",
+    "expiresAt": "2027-01-01 16:03",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Esteghlal football team unexpectedly lost to Kheybar Khorramabad yesterday and could not finish the season as leaders. This result came while Sohrab Bakhtiarizadeh's team had not lost in this Premier League season. Explanations by Mazdak Mirzaei, Iran International.",
-        "time": "16:02",
-        "ts": 1798646523
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -812,14 +805,21 @@
         "text": "The US Central Command, CENTCOM, announced that in 2026 it seized nearly $475 million in cryptocurrency assets linked to the Islamic Republic. These assets were connected to the Central Bank of the Islamic Republic and are now being distributed among US military personnel and families affected by attacks supported by the Islamic Republic. The CENTCOM commander said these actions were taken to cut off financial resources used by the IRGC.",
         "time": "15:55",
         "ts": 1798732525
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Isfahan was one of the main centers of protests in Iran, and therefore, the bloody suppression of protesters in this city was also very intense. Azadeh Akbari, a reporter for Iran International, interviewed Erfan Nabian, who was present and injured in the protests in Isfahan.",
+        "time": "16:02",
+        "ts": 1798732936
       }
     ],
     "language": "en",
-    "packId": "20261231-91",
-    "sequence": 91,
+    "packId": "20261231-92",
+    "sequence": 92,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:58"
+    "updatedAt": "16:03"
   },
   "verified": true
 }
