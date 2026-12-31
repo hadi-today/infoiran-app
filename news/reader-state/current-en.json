@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-32 seq=32 exp=1798794257",
+      "advancedStatus": "pack_id=20261231-34 seq=34 exp=1798794822",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:04",
+      "lastChecked": "09:13",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 09:04",
+    "expiresAt": "2027-01-01 09:13",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Leila Saadati, a member of Iran International's editorial team, reviews audience messages about internet disruptions and increased security atmosphere in several cities. Audiences have reported increased checkpoints, installation of surveillance cameras, and vehicle inspections, and have commemorated the memory of martyrs.",
-        "time": "09:13",
-        "ts": 1798621990
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -728,14 +721,28 @@
         "text": "A citizen sent a video to Iran International showing the widespread presence of security forces on Tabarsi Boulevard in Mashhad during the national revolution anniversary days on the evening of Wednesday, 9th of Dey.",
         "time": "09:00",
         "ts": 1798707612
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Masoud Pezeshkian, the head of the Islamic Republic government, said the government has started energy saving from itself and the temperature at his workplace, office, and home is below 10 degrees. He added that if people did not save energy, the government would have to cut gas supply to several provinces. Pezeshkian said gas saving has reached 70 million cubic meters daily and the government is planning to increase gas delivery to industries.",
+        "time": "09:00",
+        "ts": 1798707630
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Some Iran International viewers considered the published image of Mojtaba Khamenei to be AI-generated and pointed to the condition of the hands and the mismatch of the carpet and cushions. More details are in an interview with Leila Saadati, a member of the Iran International editorial team.",
+        "time": "09:11",
+        "ts": 1798708301
       }
     ],
     "language": "en",
-    "packId": "20261231-32",
-    "sequence": 32,
+    "packId": "20261231-34",
+    "sequence": 34,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:04"
+    "updatedAt": "09:13"
   },
   "verified": true
 }
