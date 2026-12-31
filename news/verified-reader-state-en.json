@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-73 seq=73 exp=1798812737",
+      "advancedStatus": "pack_id=20261231-74 seq=74 exp=1798812994",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:12",
+      "lastChecked": "14:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 14:12",
+    "expiresAt": "2027-01-01 14:16",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "A cafe named \"Avan\" in Borazjan city, Bushehr province, was sealed by the Public Places Supervision Department. This was reported by the HRANA news agency.",
-        "time": "14:13",
-        "ts": 1798639986
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -777,14 +770,21 @@
         "text": "Several Lebanese political and civil figures described the rallies and demonstrations held in Tehran in support of Hezbollah as \"useless shows\" in an interview with Iran International. Illy Mahfouz, leader of the Lebanese Change Movement, said these gatherings are directed and organized. He added that anyone who knows the Iranian people understands that every rial sent from Iran to benefit the country's arms is actually taken from the tables of hungry Iranians and spent in places that neither benefit the people nor bring change.",
         "time": "14:08",
         "ts": 1798726138
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Biar Abu Assi, former minister and Lebanese parliament member, said he has no doubt that opponents of the government in Iran cannot hold such gatherings freely. He added that Hezbollah and the Islamic Republic claim to defend the people but in practice use the people and the streets to protect themselves, their weapons, and their projects.",
+        "time": "14:15",
+        "ts": 1798726503
       }
     ],
     "language": "en",
-    "packId": "20261231-73",
-    "sequence": 73,
+    "packId": "20261231-74",
+    "sequence": 74,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:12"
+    "updatedAt": "14:16"
   },
   "verified": true
 }
