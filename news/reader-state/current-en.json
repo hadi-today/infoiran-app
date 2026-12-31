@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20261231-60 seq=60 exp=1798809258",
+      "advancedStatus": "pack_id=20261231-61 seq=61 exp=1798809541",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "13:14",
+      "lastChecked": "13:19",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2026-12-31",
-    "expiresAt": "2027-01-01 13:14",
+    "expiresAt": "2027-01-01 13:19",
     "items": [
       {
         "channel": "Iran International",
@@ -735,14 +735,21 @@
         "text": "CNN reported, citing three US officials, that Donald Trump is seriously considering another attack on Iran, with the underground nuclear facility of Kuh-e-Kalang near Natanz as a possible target. Trump held a meeting with senior security and military officials on Wednesday, 9 Dey, to discuss next steps regarding Iran. A security source from the Islamic Republic said another US attack would lead to a painful, full-scale, and transregional war.",
         "time": "13:10",
         "ts": 1798722612
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Ali Hossein Ghazizadeh, a member of Iran International's editorial board, referred to a New York Times report about investigations into Ali Shamkhani regarding the disclosure of Khamenei's meeting and said that considering the killing of senior intelligence and security officials of the Islamic Republic in the 40-day war, rebuilding the system's intelligence structure in such a short time is not possible.",
+        "time": "13:17",
+        "ts": 1798723023
       }
     ],
     "language": "en",
-    "packId": "20261231-60",
-    "sequence": 60,
+    "packId": "20261231-61",
+    "sequence": 61,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "13:14"
+    "updatedAt": "13:19"
   },
   "verified": true
 }
