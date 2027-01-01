@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-146 seq=146 exp=1798931843",
+      "advancedStatus": "pack_id=20270101-147 seq=147 exp=1798931900",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:17",
+      "lastChecked": "23:18",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:17",
+    "expiresAt": "2027-01-02 23:18",
     "items": [
       {
         "channel": "Iran International",
@@ -973,14 +973,21 @@
         "text": "Axios cited US and Israeli officials reporting joint strikes on Iran. The Sun reported the operation is called “True Alliance”; the official name has not been independently verified.",
         "time": "23:16",
         "ts": 1798845382
+      },
+      {
+        "channel": "InfoIran",
+        "language": "en",
+        "text": "An initial report received by InfoIran indicates that an area outside the city of Qom has been struck. Further details and the extent of damage have not been independently verified.",
+        "time": "23:18",
+        "ts": 1798845500
       }
     ],
     "language": "en",
-    "packId": "20270101-146",
-    "sequence": 146,
+    "packId": "20270101-147",
+    "sequence": 147,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:17"
+    "updatedAt": "23:18"
   },
   "verified": true
 }
