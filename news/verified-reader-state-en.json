@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-89 seq=89 exp=1798903448",
+      "advancedStatus": "pack_id=20270101-90 seq=90 exp=1798903943",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:24",
+      "lastChecked": "15:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 15:24",
+    "expiresAt": "2027-01-02 15:32",
     "items": [
-      {
-        "channel": "Vahid Online",
-        "language": "en",
-        "text": "Masoud Pezeshkian announced in a meeting in Gilan province that the government has lost the revenue from selling 1,750,000 barrels of oil daily and even with funding, importing gasoline is not possible. The president of the fourteenth government of the Islamic Republic confirmed that the oil sales route is closed and the government can no longer sell oil.",
-        "time": "15:29",
-        "ts": 1798730975
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -854,14 +847,21 @@
         "text": "With the start of the new year, snowfall and strong winds following Storm Eric affected parts of Britain. Drone images from the Brecon Beacons area in Wales show the ground and heights covered with snow. The UK Meteorological Office has issued warnings about ice and snowfall in parts of the country.",
         "time": "15:23",
         "ts": 1798817012
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Yesterday, a 34-year-old man in Lahijan killed his 30-year-old ex-wife. The accused then attempted suicide and was transferred to a medical center.",
+        "time": "15:29",
+        "ts": 1798817373
       }
     ],
     "language": "en",
-    "packId": "20270101-89",
-    "sequence": 89,
+    "packId": "20270101-90",
+    "sequence": 90,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:24"
+    "updatedAt": "15:32"
   },
   "verified": true
 }
