@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-140 seq=140 exp=1798931247",
+      "advancedStatus": "pack_id=20270101-141 seq=141 exp=1798931309",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:07",
+      "lastChecked": "23:08",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:07",
+    "expiresAt": "2027-01-02 23:08",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -812,13 +812,19 @@
         "text": "گزارش‌های اولیه دریافتی اینفوایران از شنیده شدن صداهای بسیار شدید انفجار در گرگان، بندرعباس، بوشهر و اصفهان حکایت دارند. این گزارش‌ها هنوز مستقلاً تأیید نشده‌اند.",
         "time": "23:07",
         "ts": 1798844847
+      },
+      {
+        "channel": "اینفوایران",
+        "text": "به گزارش صداوسیمای جمهوری اسلامی، ایران حملاتی علیه اهداف آمریکایی و اسرائیلی در منطقه انجام داده است. اینفوایران هنوز این ادعا را مستقلاً تأیید نکرده است.",
+        "time": "23:08",
+        "ts": 1798844909
       }
     ],
-    "packId": "20270101-140",
-    "sequence": 140,
+    "packId": "20270101-141",
+    "sequence": 141,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "23:07"
+    "updatedAt": "23:08"
   },
   "verified": true
 }
