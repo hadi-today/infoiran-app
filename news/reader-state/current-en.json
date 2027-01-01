@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-120 seq=120 exp=1798918634",
+      "advancedStatus": "pack_id=20270101-121 seq=121 exp=1798919103",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:37",
+      "lastChecked": "19:45",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 19:37",
+    "expiresAt": "2027-01-02 19:45",
     "items": [
       {
         "channel": "Iran International",
@@ -882,14 +882,21 @@
         "text": "A video received by Iran International shows that on Thursday, 10 Dey, a heavy security atmosphere prevailed around the Baghrizvan Cemetery in Isfahan.",
         "time": "19:35",
         "ts": 1798832104
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Kan network reported that Israel is on the highest alert for a possible attack on Iran. Gadi Eisenkot will redefine the operation's goals, and overthrowing the Islamic Republic government will not be the target. Israeli officials said the operation will only target military objectives and if the US takes military action, Israel must participate.",
+        "time": "19:43",
+        "ts": 1798832623
       }
     ],
     "language": "en",
-    "packId": "20270101-120",
-    "sequence": 120,
+    "packId": "20270101-121",
+    "sequence": 121,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:37"
+    "updatedAt": "19:45"
   },
   "verified": true
 }
