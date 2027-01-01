@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-54 seq=54 exp=1798887811",
+      "advancedStatus": "pack_id=20270101-55 seq=55 exp=1798888332",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:03",
+      "lastChecked": "11:12",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 11:03",
+    "expiresAt": "2027-01-02 11:12",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Iraqi Prime Minister's Office announced that Kata'ib Hezbollah and three other armed militias have joined the process of monopolizing weapons under government control. These groups will organize their status within the framework of the sovereignty document and Iraqi laws. Some Iraqi journalists have expressed doubts about the dissolution of armed groups and the success of the disarmament process.",
-        "time": "11:09",
-        "ts": 1798715366
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -868,14 +861,21 @@
         "text": "Erling Haaland, Manchester City's Norwegian striker, spoke about his meeting with David Beckham and Beckham's reaction to the Manchester City jersey he gave him. Haaland said Beckham did not like the jersey much because he does not like City. Haaland also explained his motivation for starting a YouTube channel and showing his daily life.",
         "time": "10:57",
         "ts": 1798801067
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Regulatory Authority for Audio-Visual Media in Cyberspace (SATRA) stopped the broadcast of a series due to the use of a song that had previously been licensed. Ali Sartipi, the director of Filmnet, said this decision was made after officials considered parts of the song criticizing Vladimir Putin, the President of Russia, as an insult to him.",
+        "time": "11:11",
+        "ts": 1798801873
       }
     ],
     "language": "en",
-    "packId": "20270101-54",
-    "sequence": 54,
+    "packId": "20270101-55",
+    "sequence": 55,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:03"
+    "updatedAt": "11:12"
   },
   "verified": true
 }
