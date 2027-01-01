@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-131 seq=131 exp=1798929442",
+      "advancedStatus": "pack_id=20270101-132 seq=132 exp=1798929927",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:37",
+      "lastChecked": "22:45",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 22:37",
+    "expiresAt": "2027-01-02 22:45",
     "items": [
       {
         "channel": "Iran International",
@@ -889,14 +889,21 @@
         "text": "It was reported that an explosion sound was heard near Abhar (Zanjan). Also, an explosion sound was reported in Qazvin.",
         "time": "22:36",
         "ts": 1798842975
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A reporter from the Islamic Republic of Iran Broadcasting reported an explosion in the Javadiyeh area of Mashhad, near the shrine of the eighth Shia Imam, and stated that several people were injured in the incident. According to the report, two to three buildings caught fire, and firefighters are extinguishing the fire and providing assistance at the scene. The cause of the explosion, the exact number of injured, and the extent of possible damages have not yet been announced.",
+        "time": "22:42",
+        "ts": 1798843353
       }
     ],
     "language": "en",
-    "packId": "20270101-131",
-    "sequence": 131,
+    "packId": "20270101-132",
+    "sequence": 132,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "22:37"
+    "updatedAt": "22:45"
   },
   "verified": true
 }
