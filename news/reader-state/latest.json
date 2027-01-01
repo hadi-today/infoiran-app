@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-48 seq=48 exp=1798886027",
+      "advancedStatus": "pack_id=20270101-49 seq=49 exp=1798886262",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:33",
+      "lastChecked": "10:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 10:33",
+    "expiresAt": "2027-01-02 10:37",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -734,13 +734,19 @@
         "text": "روایت اعتراضات دی‌ماه؛ مروری بر سیر رویدادها، از آغاز اعتصاب‌ها تا گسترش اعتراضات.",
         "time": "10:30",
         "ts": 1798799423
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "جمعه ۱۱ دی کوه‌های اطراف سد کرج در استان البرز پس از بارش برف سفیدپوش شدند. پوشش برف بر ارتفاعات منطقه، چشم‌اندازی زمستانی و زیبا در اطراف این سد ایجاد کرده است.",
+        "time": "10:33",
+        "ts": 1798799624
       }
     ],
-    "packId": "20270101-48",
-    "sequence": 48,
+    "packId": "20270101-49",
+    "sequence": 49,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "10:33"
+    "updatedAt": "10:37"
   },
   "verified": true
 }
