@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-142 seq=142 exp=1798931375",
+      "advancedStatus": "pack_id=20270101-143 seq=143 exp=1798931612",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:09",
+      "lastChecked": "23:13",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:09",
+    "expiresAt": "2027-01-02 23:13",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -818,13 +818,19 @@
         "text": "به گزارش صداوسیمای جمهوری اسلامی، ایران حملاتی علیه اهداف آمریکایی و اسرائیلی در منطقه انجام داده است. اینفوایران هنوز این ادعا را مستقلاً تأیید نکرده است.",
         "time": "23:08",
         "ts": 1798844909
+      },
+      {
+        "channel": "وحید آنلاین",
+        "text": "آکسیوس گزارش داد که تلاش کردند مجتبی خامنه‌ای را ترور کنند.",
+        "time": "23:11",
+        "ts": 1798845117
       }
     ],
-    "packId": "20270101-142",
-    "sequence": 142,
+    "packId": "20270101-143",
+    "sequence": 143,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "23:09"
+    "updatedAt": "23:13"
   },
   "verified": true
 }
