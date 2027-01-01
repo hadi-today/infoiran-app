@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-160 seq=160 exp=1798933256",
+      "advancedStatus": "pack_id=20270101-161 seq=161 exp=1798933347",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:40",
+      "lastChecked": "23:42",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:40",
+    "expiresAt": "2027-01-02 23:42",
     "items": [
       {
         "channel": "Iran International",
@@ -1059,6 +1059,13 @@
         "ts": 1798846620
       },
       {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Israeli army announced that it has launched a joint military operation with the United States against the Islamic Republic called \"True Alliance.\" In the initial attacks, missile launch sites and air defense systems in central and western Iran were targeted. The operation aims to weaken the Islamic Republic's nuclear program and disrupt efforts to rebuild it.",
+        "time": "23:39",
+        "ts": 1798846779
+      },
+      {
         "channel": "InfoIran",
         "language": "en",
         "text": "Iraqi sources report strikes on sites affiliated with the Popular Mobilization Forces in Wasit and Karbala provinces. Details and responsibility for the strikes have not been independently verified.",
@@ -1067,11 +1074,11 @@
       }
     ],
     "language": "en",
-    "packId": "20270101-160",
-    "sequence": 160,
+    "packId": "20270101-161",
+    "sequence": 161,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:40"
+    "updatedAt": "23:42"
   },
   "verified": true
 }
