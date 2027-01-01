@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-100 seq=100 exp=1798910237",
+      "advancedStatus": "pack_id=20270101-101 seq=101 exp=1798910727",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:17",
+      "lastChecked": "17:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 17:17",
+    "expiresAt": "2027-01-02 17:25",
     "items": [
       {
         "channel": "Iran International",
@@ -826,14 +826,21 @@
         "text": "The director general of crisis management in Yazd province announced that a police helicopter with 2 occupants disappeared in the mountains of Mehriz county. The helicopter lost contact on Friday afternoon due to bad weather conditions. It is still unclear whether the helicopter crashed or made an emergency landing, and the exact location of the incident is unknown.",
         "time": "17:16",
         "ts": 1798823785
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Declassified documents from US intelligence agencies provided by the White House to Reuters show that Cuba and Nicaragua rely on China to develop their drone programs and seek specialized parts, training, and technical support from Russia.",
+        "time": "17:23",
+        "ts": 1798824222
       }
     ],
     "language": "en",
-    "packId": "20270101-100",
-    "sequence": 100,
+    "packId": "20270101-101",
+    "sequence": 101,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:17"
+    "updatedAt": "17:25"
   },
   "verified": true
 }
