@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-21 seq=21 exp=1798874410",
+      "advancedStatus": "pack_id=20270101-22 seq=22 exp=1798874933",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:20",
+      "lastChecked": "07:28",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 07:20",
+    "expiresAt": "2027-01-02 07:28",
     "items": [
       {
         "channel": "Iran International",
@@ -826,14 +826,21 @@
         "text": "The San Antonio Spurs basketball team defeated the Charlotte Hornets with the brilliance of Victor Wembanyama and set a new historic record, remaining firmly at the top of the Western Conference. Wembanyama scored 31 points, grabbed 13 rebounds, and made 4 blocks, marking his nineteenth consecutive game with over 25 points. The Spurs hold the top spot in the Western Conference with 30 wins out of 36 games.",
         "time": "07:16",
         "ts": 1798787781
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "The police commander of Esfarayen announced the arrest of seven citizens due to their activities in cyberspace. He stated that the reason for their arrest was the publication of content with themes of \"insulting the sacred.\"",
+        "time": "07:26",
+        "ts": 1798788414
       }
     ],
     "language": "en",
-    "packId": "20270101-21",
-    "sequence": 21,
+    "packId": "20270101-22",
+    "sequence": 22,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:20"
+    "updatedAt": "07:28"
   },
   "verified": true
 }
