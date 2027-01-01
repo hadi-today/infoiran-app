@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-07 seq=7 exp=1798861306",
+      "advancedStatus": "pack_id=20270101-08 seq=8 exp=1798862072",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "03:41",
+      "lastChecked": "03:54",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 03:41",
+    "expiresAt": "2027-01-02 03:54",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Houshang Hasan-Yari said Turkey must convince the US Congress that removing the S-400 does not threaten F-35 fighters. He added this move displeases Moscow but will not seriously affect Turkey-Russia relations due to economic and energy cooperation.",
-        "time": "03:46",
-        "ts": 1798688796
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Donald Trump and Pete Hegseth spoke about a decisive victory for the US and the weakening of the Islamic Republic's military power. However, The Washington Post reported that the US intelligence agencies' assessment of the Islamic Republic's military power does not align with the narrative of these two officials.",
-        "time": "03:48",
-        "ts": 1798688906
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -840,14 +826,21 @@
         "text": "Shahram Kholdi, a researcher of Middle Eastern history and international relations, considered the possible trip of foreign ministers from five regional countries to Tehran as a sign of the formation of an \"emergency diplomacy.\" He also examined the possibility of Israel's role in the reported explosions in Bandar Abbas and the impact of developments in the US Congress on the negotiations.",
         "time": "03:41",
         "ts": 1798774868
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Reza Arab, a political analyst, discussed the increased strategic and institutional coordination between the US and Israel regarding the Islamic Republic in an interview with Iran International. He said the two countries are assessing more achievable goals for the possible next phase of the conflict, and Israel may present a specific plan to Washington.",
+        "time": "03:54",
+        "ts": 1798775643
       }
     ],
     "language": "en",
-    "packId": "20270101-07",
-    "sequence": 7,
+    "packId": "20270101-08",
+    "sequence": 8,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "03:41"
+    "updatedAt": "03:54"
   },
   "verified": true
 }
