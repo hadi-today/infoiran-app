@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-156 seq=156 exp=1798932871",
+      "advancedStatus": "pack_id=20270101-157 seq=157 exp=1798933020",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:34",
+      "lastChecked": "23:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:34",
+    "expiresAt": "2027-01-02 23:37",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -896,13 +896,19 @@
         "text": "گزارش اولیه دریافتی اینفوایران از شنیده شدن صدای هواپیماهای نظامی در ارومیه حکایت دارد. این گزارش هنوز مستقلاً تأیید نشده است.",
         "time": "23:34",
         "ts": 1798846471
+      },
+      {
+        "channel": "اینفوایران",
+        "text": "گزارش اولیه دریافتی اینفوایران از شنیده شدن صدای انفجار در کرمانشاه حکایت دارد. علت و جزئیات حادثه هنوز مستقلاً تأیید نشده‌اند.",
+        "time": "23:37",
+        "ts": 1798846620
       }
     ],
-    "packId": "20270101-156",
-    "sequence": 156,
+    "packId": "20270101-157",
+    "sequence": 157,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "23:34"
+    "updatedAt": "23:37"
   },
   "verified": true
 }
