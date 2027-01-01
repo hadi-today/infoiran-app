@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-45 seq=45 exp=1798884218",
+      "advancedStatus": "pack_id=20270101-46 seq=46 exp=1798885494",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:03",
+      "lastChecked": "10:24",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 10:03",
+    "expiresAt": "2027-01-02 10:24",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Avigdor Lieberman, Israel's Defense Minister, said the country's policy is not to be surprised and that they are prepared for any development and possible scenario. He stated that the Home Front Command's guidelines have not changed and urged people to follow only official instructions. It was also reported that some areas in central Israel have opened public shelters.",
-        "time": "10:04",
-        "ts": 1798711482
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -847,14 +840,21 @@
         "text": "Esteghlal club announced it has reached a preliminary agreement with Sardar Azmoun, the Iranian national football team striker, and Shabab Al-Ahli club of the UAE. Mostafa Motedine, Esteghlal's CEO, traveled to the UAE and negotiated with Azmoun and Shabab Al-Ahli officials about the transfer conditions. Negotiations to finalize the transfer continue, and if remaining issues are resolved, Azmoun's joining Esteghlal will enter the final stage.",
         "time": "10:01",
         "ts": 1798797686
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Ali Alipour, the father of Babak Alipour, an executed political prisoner, remains in judicial limbo in Lakan Prison in Rasht after 74 days of detention. This news was confirmed to the HRANA news agency by a source close to the Alipour family.",
+        "time": "10:20",
+        "ts": 1798798815
       }
     ],
     "language": "en",
-    "packId": "20270101-45",
-    "sequence": 45,
+    "packId": "20270101-46",
+    "sequence": 46,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:03"
+    "updatedAt": "10:24"
   },
   "verified": true
 }
