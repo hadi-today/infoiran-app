@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-147 seq=147 exp=1798931900",
+      "advancedStatus": "pack_id=20270101-149 seq=149 exp=1798932338",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:18",
+      "lastChecked": "23:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:18",
+    "expiresAt": "2027-01-02 23:25",
     "items": [
       {
         "channel": "Iran International",
@@ -980,14 +980,28 @@
         "text": "An initial report received by InfoIran indicates that an area outside the city of Qom has been struck. Further details and the extent of damage have not been independently verified.",
         "time": "23:18",
         "ts": 1798845500
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Donald Trump, the President of the United States, announced on Truth Social that the United States has carried out a missile, air, and drone attack on the Islamic Republic. He wrote that such an attack has been \"rarely seen\" in modern wars. Trump said that the Islamic Republic's attacks against the US and other countries, Tehran's efforts to obtain nuclear weapons, and attacks on global shipping were reasons for the US military action.",
+        "time": "23:22",
+        "ts": 1798845738
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A video sent to Iran International shows continuous sounds of explosions around the city of Andisheh on Friday, 11 Dey.",
+        "time": "23:22",
+        "ts": 1798845754
       }
     ],
     "language": "en",
-    "packId": "20270101-147",
-    "sequence": 147,
+    "packId": "20270101-149",
+    "sequence": 149,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:18"
+    "updatedAt": "23:25"
   },
   "verified": true
 }
