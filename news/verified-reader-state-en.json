@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-112 seq=112 exp=1798914989",
+      "advancedStatus": "pack_id=20270101-113 seq=113 exp=1798915497",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "18:36",
+      "lastChecked": "18:44",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 18:36",
+    "expiresAt": "2027-01-02 18:44",
     "items": [
       {
         "channel": "Iran International",
@@ -854,14 +854,21 @@
         "text": "The mother of the late protester Elina Hojjati posted a video collecting her daughter's clothes and belongings, saying that every piece of clothing and item smells like her. She added that it is hard to keep mementos of someone you wished was there with them. Elina, a 23-year-old student, was killed by agents of the Islamic Republic in Tehran on the evening of 18 Dey 1404.",
         "time": "18:32",
         "ts": 1798828368
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Tasnim, a news agency affiliated with the IRGC, in response to the announcement of the British embassy staff leaving Tehran due to Iran's security situation, called on the Ministry of Foreign Affairs of the Islamic Republic to permanently close the British embassy. Tasnim wrote that this is the several time the British embassy has evacuated its staff at certain critical moments and then quietly returned them without paying the appropriate cost for these conspiracies and hostilities. The agency expects the Ministry of Foreign Affairs to take decisive action and inform the embassy that evacuation and participation in the American-Israeli conspiracy will not go without paying a corresponding price.",
+        "time": "18:42",
+        "ts": 1798828960
       }
     ],
     "language": "en",
-    "packId": "20270101-112",
-    "sequence": 112,
+    "packId": "20270101-113",
+    "sequence": 113,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "18:36"
+    "updatedAt": "18:44"
   },
   "verified": true
 }
