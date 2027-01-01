@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-55 seq=55 exp=1798888332",
+      "advancedStatus": "pack_id=20270101-56 seq=56 exp=1798888603",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:12",
+      "lastChecked": "11:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 11:12",
+    "expiresAt": "2027-01-02 11:16",
     "items": [
       {
         "channel": "HRANA",
@@ -868,14 +868,21 @@
         "text": "The Regulatory Authority for Audio-Visual Media in Cyberspace (SATRA) stopped the broadcast of a series due to the use of a song that had previously been licensed. Ali Sartipi, the director of Filmnet, said this decision was made after officials considered parts of the song criticizing Vladimir Putin, the President of Russia, as an insult to him.",
         "time": "11:11",
         "ts": 1798801873
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Bahram Chirehnejad, a resident of Behbahan, was arrested by security forces in this city on Thursday, 10 Dey and transferred to an unknown location. This news was confirmed to Harana by a source close to his family.",
+        "time": "11:12",
+        "ts": 1798801967
       }
     ],
     "language": "en",
-    "packId": "20270101-55",
-    "sequence": 55,
+    "packId": "20270101-56",
+    "sequence": 56,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:12"
+    "updatedAt": "11:16"
   },
   "verified": true
 }
