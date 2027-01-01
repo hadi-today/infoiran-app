@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-162 seq=162 exp=1798933408",
+      "advancedStatus": "pack_id=20270101-163 seq=163 exp=1798933590",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:43",
+      "lastChecked": "23:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:43",
+    "expiresAt": "2027-01-02 23:46",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -922,17 +922,23 @@
         "ts": 1798846856
       },
       {
+        "channel": "ایران اینترنشنال",
+        "text": "فرزین ندیمی، پژوهشگر ارشد امور دفاعی و امنیتی، گفت هدف اصلی حملات آمریکا و اسرائیل، از کار انداختن ساختار رهبری سیاسی و فرماندهی نظامی جمهوری اسلامی و تضعیف توان موشکی و پدافند هوایی است.",
+        "time": "23:43",
+        "ts": 1798846992
+      },
+      {
         "channel": "اینفوایران",
         "text": "بر اساس گزارشی منتسب به شبکه الجزیره، انفجارهای بزرگی در تل‌آویو، بیت‌المقدس و شهرک‌های اسرائیلی در مرکز کرانه باختری رخ داده است. جزئیات این گزارش هنوز مستقلاً تأیید نشده‌اند.",
         "time": "23:43",
         "ts": 1798847008
       }
     ],
-    "packId": "20270101-162",
-    "sequence": 162,
+    "packId": "20270101-163",
+    "sequence": 163,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "23:43"
+    "updatedAt": "23:46"
   },
   "verified": true
 }
