@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-33 seq=33 exp=1798880118",
+      "advancedStatus": "pack_id=20270101-35 seq=35 exp=1798880879",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:55",
+      "lastChecked": "09:07",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,29 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 08:55",
+    "expiresAt": "2027-01-02 09:07",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "The police commander of Taft reported the closure of an eco-tourism accommodation and coffee shop in this county due to reasons including non-compliance with trade and security regulations.",
-        "time": "08:57",
-        "ts": 1798707469
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video to Iran International showing the widespread presence of security forces on Tabarsi Boulevard in Mashhad during the national revolution anniversary days on the evening of Wednesday, 9th of Dey.",
-        "time": "09:00",
-        "ts": 1798707612
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Masoud Pezeshkian, the head of the Islamic Republic government, said the government has started energy saving from itself and the temperature at his workplace, office, and home is below 10 degrees. He added that if people did not save energy, the government would have to cut gas supply to several provinces. Pezeshkian said gas saving has reached 70 million cubic meters daily and the government is planning to increase gas delivery to industries.",
-        "time": "09:00",
-        "ts": 1798707630
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -868,14 +847,28 @@
         "text": "Mehdi Babaei, a member of Tehran City Council, reported the poor safety status of shopping malls and commercial complexes in the capital. He said that out of 6,473 identified commercial centers in Tehran, 4,609 are in the high-risk group and 23 in the very high-risk group. Also, about 70% of 129 critical buildings have been removed from the list, but the Aladdin shopping mall remains in the high-risk group and has not received final safety approval.",
         "time": "08:51",
         "ts": 1798793487
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A video received by Iran International shows graffiti of \"Long live the Shah\" in the city of Qom.",
+        "time": "09:02",
+        "ts": 1798794134
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Some Iran International viewers have reported severe internet disruptions, failure of VPNs, and ongoing security atmosphere in several cities. They have also reported the deployment of government forces and phone searches of citizens.",
+        "time": "09:03",
+        "ts": 1798794235
       }
     ],
     "language": "en",
-    "packId": "20270101-33",
-    "sequence": 33,
+    "packId": "20270101-35",
+    "sequence": 35,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:55"
+    "updatedAt": "09:07"
   },
   "verified": true
 }
