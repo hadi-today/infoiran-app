@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-97 seq=97 exp=1798909186",
+      "advancedStatus": "pack_id=20270101-98 seq=98 exp=1798909719",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:59",
+      "lastChecked": "17:08",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 16:59",
+    "expiresAt": "2027-01-02 17:08",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Siamak Aram, a political analyst, referred to the continuation of gatherings of Iranians abroad over the past year and said that experiences gained from protest movements and the common demand to end the Islamic Republic have been main factors in forming solidarity among Iranians inside and outside the country.",
-        "time": "17:01",
-        "ts": 1798736467
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -819,14 +812,21 @@
         "text": "Mohammad Hossein Kabadi, deputy operations head of the Red Crescent Rescue Organization, reported the crash of a helicopter in Yazd province and said the nature of the helicopter and the people on board are still unknown and the operation has just started. He added that communication with the team dispatched to the accident site is not possible and details will be announced shortly. Fars News Agency also reported the disappearance of a helicopter in the difficult-to-access areas of Mehriz in Yazd province and stated that rescue teams are searching.",
         "time": "16:58",
         "ts": 1798822739
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "From the early days after the January 1404 killings, the debate was not only about the exact number of people killed in the streets. Reports from Time magazine and Iran International cited higher numbers of casualties, which shifted the focus of the discussion. The main questions shifted from why so many were killed to where these numbers came from and why they are not transparent.",
+        "time": "17:07",
+        "ts": 1798823238
       }
     ],
     "language": "en",
-    "packId": "20270101-97",
-    "sequence": 97,
+    "packId": "20270101-98",
+    "sequence": 98,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:59"
+    "updatedAt": "17:08"
   },
   "verified": true
 }
