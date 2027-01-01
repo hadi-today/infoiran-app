@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-135 seq=135 exp=1798930407",
+      "advancedStatus": "pack_id=20270101-136 seq=136 exp=1798930650",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:53",
+      "lastChecked": "22:57",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 22:53",
+    "expiresAt": "2027-01-02 22:57",
     "items": [
       {
         "channel": "Iran International",
@@ -896,14 +896,21 @@
         "text": "Iranian media and messages received from Iran International audiences report widespread attacks on several cities in Iran. Tehran, Damavand, Parand, Nowshahr, Eslamabad-e Gharb, Abadan, Kabudarahang and around Nojeh Airbase, Isfahan, Baharestan Isfahan, Zanjan, Hamedan, Babolsar, Qaemshahr, Qazvin, and Khorramabad have been targeted. No details have been released yet about the perpetrators, targets, casualties, or possible damages.",
         "time": "22:51",
         "ts": 1798843871
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Axios reported, citing American and Israeli officials, that the US and Israel have launched extensive attacks against Iran after months of economic pressure and unsuccessful diplomatic efforts. According to an American official, Donald Trump decided on Thursday evening to resume the war. Iranian media reported explosions in Tehran, Mashhad, and other areas.",
+        "time": "22:53",
+        "ts": 1798843997
       }
     ],
     "language": "en",
-    "packId": "20270101-135",
-    "sequence": 135,
+    "packId": "20270101-136",
+    "sequence": 136,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "22:53"
+    "updatedAt": "22:57"
   },
   "verified": true
 }
