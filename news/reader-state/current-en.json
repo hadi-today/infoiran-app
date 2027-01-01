@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-118 seq=118 exp=1798918147",
+      "advancedStatus": "pack_id=20270101-120 seq=120 exp=1798918634",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:29",
+      "lastChecked": "19:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 19:29",
+    "expiresAt": "2027-01-02 19:37",
     "items": [
       {
         "channel": "Iran International",
@@ -868,14 +868,28 @@
         "text": "Tasnim news agency reported that none of the senior military, law enforcement, or government officials were on the helicopter that disappeared in Mehriz, Yazd province, and all three occupants were from the police aviation staff. Investigations and search operations to determine the helicopter's location and gather more information about the occupants' status are ongoing. The deputy governor of Yazd said rescue and military teams are searching the flight areas, but due to weather conditions and the difficult terrain, the search has not yet yielded results.",
         "time": "19:27",
         "ts": 1798831641
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "According to the annual statistical report of the Human Rights Activists in Iran, in 2026, 413 reports related to children's rights were collected. During this period, at least 11,843 cases of child abuse, 44 child murders, 9 suicides, and 86 child marriages were documented. Also, at least 687 individuals under 18 were arrested, with 555 of these arrests related to the protests of Dey 1404.",
+        "time": "19:28",
+        "ts": 1798831707
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A video received by Iran International shows that on Thursday, 10 Dey, a heavy security atmosphere prevailed around the Baghrizvan Cemetery in Isfahan.",
+        "time": "19:35",
+        "ts": 1798832104
       }
     ],
     "language": "en",
-    "packId": "20270101-118",
-    "sequence": 118,
+    "packId": "20270101-120",
+    "sequence": 120,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "19:29"
+    "updatedAt": "19:37"
   },
   "verified": true
 }
