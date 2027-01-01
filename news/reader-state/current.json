@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-100 seq=100 exp=1798910237",
+      "advancedStatus": "pack_id=20270101-101 seq=101 exp=1798910727",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:17",
+      "lastChecked": "17:25",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 17:17",
+    "expiresAt": "2027-01-02 17:25",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -710,13 +710,19 @@
         "text": "مدیرکل مدیریت بحران استان یزد اعلام کرد یک بالگرد نیروی انتظامی با ۲ سرنشین در ارتفاعات شهرستان مهریز ناپدید شده است. این بالگرد عصر جمعه به دلیل شرایط نامساعد جوی ارتباطش قطع شده است. هنوز مشخص نیست بالگرد سقوط کرده یا فرود اضطراری داشته و محل دقیق حادثه نامعلوم است.",
         "time": "17:16",
         "ts": 1798823785
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "اسناد از طبقه‌بندی خارج‌شده نهادهای اطلاعاتی آمریکا که کاخ سفید در اختیار رویترز گذاشته، نشان می‌دهد کوبا و نیکاراگوئه برای توسعه برنامه‌های پهپادی خود به چین وابسته‌اند و برای قطعات تخصصی، آموزش و پشتیبانی فنی از روسیه کمک می‌گیرند.",
+        "time": "17:23",
+        "ts": 1798824222
       }
     ],
-    "packId": "20270101-100",
-    "sequence": 100,
+    "packId": "20270101-101",
+    "sequence": 101,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "17:17"
+    "updatedAt": "17:25"
   },
   "verified": true
 }
