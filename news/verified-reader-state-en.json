@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-129 seq=129 exp=1798928966",
+      "advancedStatus": "pack_id=20270101-130 seq=130 exp=1798929207",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:29",
+      "lastChecked": "22:33",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 22:29",
+    "expiresAt": "2027-01-02 22:33",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Ali Dadpay, an economist, said that the cut in oil revenues and currency resource limitations increase the Islamic Republic's need for an agreement with the US and access to oil revenues. He added that this situation could strengthen Washington's leverage in negotiations and put the government in a more difficult choice.",
-        "time": "22:31",
-        "ts": 1798756263
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "According to a Wall Street Journal report, Donald Trump's advisors disagree on continuing the naval blockade of the Islamic Republic or returning to extensive military operations. More details with Amir Giti, a member of the Iran International editorial team.",
-        "time": "22:32",
-        "ts": 1798756328
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -889,14 +875,21 @@
         "text": "Mansheh Amir, a Middle East expert, said Israel is concerned that the Islamic Republic will continue its missile attacks on Israel and regional countries after a possible US operation ends. He considered Israel's military movements and state of alert as signs of increased likelihood of conflict.",
         "time": "22:28",
         "ts": 1798842480
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Images broadcasted with an explanation of an explosion in Mashhad have been reported.",
+        "time": "22:29",
+        "ts": 1798842545
       }
     ],
     "language": "en",
-    "packId": "20270101-129",
-    "sequence": 129,
+    "packId": "20270101-130",
+    "sequence": 130,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "22:29"
+    "updatedAt": "22:33"
   },
   "verified": true
 }
