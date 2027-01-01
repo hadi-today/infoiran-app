@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-104 seq=104 exp=1798911748",
+      "advancedStatus": "pack_id=20270101-105 seq=105 exp=1798912276",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:42",
+      "lastChecked": "17:51",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 17:42",
+    "expiresAt": "2027-01-02 17:51",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Marwan Amin said the recent protests in Iran are an effort by the Revolutionary Guards to provoke the streets and convey the message that Hezbollah remains an effective force in Lebanon. He added that the Islamic Republic, with symbolic support for Hezbollah, tries to show that the axis it leads in the region remains cohesive and strong.",
-        "time": "17:50",
-        "ts": 1798739401
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Likud party announced on Thursday, 10 Dey, that the appointment of opponents of Benjamin Netanyahu to the Committee for the Protection of Personalities by the government of Gadi Eizenkot endangers the life of the former Israeli Prime Minister and his family against threats from the Islamic Republic. The party said the Islamic Republic has openly threatened to kill him and his family. Likud added that the Islamic Republic has sent a group to kill Yair Netanyahu and forces affiliated with it have sent a drone towards the Netanyahu family's bedroom.",
-        "time": "17:51",
-        "ts": 1798739463
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -840,14 +826,21 @@
         "text": "According to reports received by Iran International, on Friday 11 Dey and on the eve of the anniversary of the Dey protests, internet access was disrupted in dozens of cities in Iran. Users say their internet was cut off or very slow, and many VPNs are not working. These disruptions were reported alongside increased security measures in cities and restrictions on holding ceremonies or the presence of victims' families in cemeteries.",
         "time": "17:34",
         "ts": 1798824846
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "The UK Foreign, Commonwealth and Development Office advises against all travel to Iran. It warns that British nationals and British-Iranian dual nationals are at high risk of arrest, interrogation, or detention. Those currently in Iran are urged to carefully consider the risks of remaining in the country.",
+        "time": "17:46",
+        "ts": 1798825591
       }
     ],
     "language": "en",
-    "packId": "20270101-104",
-    "sequence": 104,
+    "packId": "20270101-105",
+    "sequence": 105,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:42"
+    "updatedAt": "17:51"
   },
   "verified": true
 }
