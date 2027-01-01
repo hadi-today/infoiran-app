@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-142 seq=142 exp=1798931375",
+      "advancedStatus": "pack_id=20270101-143 seq=143 exp=1798931612",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:09",
+      "lastChecked": "23:13",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:09",
+    "expiresAt": "2027-01-02 23:13",
     "items": [
       {
         "channel": "Iran International",
@@ -952,14 +952,21 @@
         "text": "Iranian state broadcaster IRIB reports that Iran has launched strikes against US and Israeli targets in the region. InfoIran has not independently verified the claim.",
         "time": "23:08",
         "ts": 1798844909
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Axios reported that there was an attempt to assassinate Mojtaba Khamenei.",
+        "time": "23:11",
+        "ts": 1798845117
       }
     ],
     "language": "en",
-    "packId": "20270101-142",
-    "sequence": 142,
+    "packId": "20270101-143",
+    "sequence": 143,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:09"
+    "updatedAt": "23:13"
   },
   "verified": true
 }
