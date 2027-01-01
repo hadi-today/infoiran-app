@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-55 seq=55 exp=1798888332",
+      "advancedStatus": "pack_id=20270101-56 seq=56 exp=1798888603",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:12",
+      "lastChecked": "11:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 11:12",
+    "expiresAt": "2027-01-02 11:16",
     "items": [
       {
         "channel": "خبرگزاری هرانا",
@@ -746,13 +746,19 @@
         "text": "سازمان تنظیم مقررات رسانه‌های صوت و تصویر فراگیر در فضای مجازی (ساترا) پخش یک سریال را به دلیل استفاده از ترانه‌ای که پیش‌تر مجوز دریافت کرده بود، متوقف کرد. علی سرتیپی، مدیر فیلمنت، گفت این تصمیم پس از آن گرفته شد که مسئولان بخش‌هایی از ترانه در انتقاد از ولادیمیر پوتین، رئیس‌جمهور روسیه، را توهین به او تلقی کردند.",
         "time": "11:11",
         "ts": 1798801873
+      },
+      {
+        "channel": "خبرگزاری هرانا",
+        "text": "بهرام چیره‌نژاد، شهروند ساکن بهبهان، روز پنج‌شنبه ۱۰ دی توسط نیروهای امنیتی در این شهرستان بازداشت و به مکان نامعلومی منتقل شد. این خبر توسط یک منبع مطلع و نزدیک به خانواده وی به هرانا تایید شده است.",
+        "time": "11:12",
+        "ts": 1798801967
       }
     ],
-    "packId": "20270101-55",
-    "sequence": 55,
+    "packId": "20270101-56",
+    "sequence": 56,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "11:12"
+    "updatedAt": "11:16"
   },
   "verified": true
 }
