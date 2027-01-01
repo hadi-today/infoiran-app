@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-141 seq=141 exp=1798931309",
+      "advancedStatus": "pack_id=20270101-142 seq=142 exp=1798931375",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:08",
+      "lastChecked": "23:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:08",
+    "expiresAt": "2027-01-02 23:09",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Alireza Kiani said in episode 26 of the program \"Fereydoun\" that the US naval blockade is bringing the Islamic regime to its knees. He sarcastically mentioned the US Navy's efforts to fulfill Ali Khamenei's wish.",
-        "time": "23:09",
-        "ts": 1798758545
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -947,6 +940,13 @@
         "ts": 1798844847
       },
       {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Israeli army announced on Saturday, 12 Dey, that warning sirens sounded across Israel and internal front command instructions were sent directly to citizens' mobile phones. The Israeli army asked citizens to increase their readiness, be vigilant, and follow official instructions. According to the Israeli army, this warning is a preventive measure to prepare citizens against the possibility of missile launches into Israeli territory.",
+        "time": "23:07",
+        "ts": 1798844862
+      },
+      {
         "channel": "InfoIran",
         "language": "en",
         "text": "Iranian state broadcaster IRIB reports that Iran has launched strikes against US and Israeli targets in the region. InfoIran has not independently verified the claim.",
@@ -955,11 +955,11 @@
       }
     ],
     "language": "en",
-    "packId": "20270101-141",
-    "sequence": 141,
+    "packId": "20270101-142",
+    "sequence": 142,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:08"
+    "updatedAt": "23:09"
   },
   "verified": true
 }
