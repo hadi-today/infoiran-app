@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-133 seq=133 exp=1798929932",
+      "advancedStatus": "pack_id=20270101-134 seq=134 exp=1798930158",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:45",
+      "lastChecked": "22:49",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 22:45",
+    "expiresAt": "2027-01-02 22:49",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Alireza Kiani emphasized in episode 26 of the program \"Fereydoun\" that due to the ideological characteristics of the Islamic Revolutionary Guard Corps, the Venezuela model cannot be implemented in Iran and he was pursuing an Iranian Delsi Rodriguez.",
-        "time": "22:47",
-        "ts": 1798757275
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Arzoo Madani, the wife of the late Mojtaba Tarshiz, announced that the anniversary ceremony of his death will not be held due to cold weather. The ceremony, which was scheduled for Friday, 10th of Dey 1405, was canceled amid increased pressure from security agencies on the families of the martyrs of the National Iranian Revolution. Islamic Republic agents have threatened families that if the ceremony is held, some attendees might be killed.",
-        "time": "22:48",
-        "ts": 1798757288
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -903,14 +889,21 @@
         "text": "Initial reports on Saturday 12 Dey indicate that explosions were heard in Mehrshahr Karaj and the Narmak area of Tehran. The cause and exact location of the reported explosions are not yet known, and no information about possible damages or casualties has been released. Earlier, reports of several loud explosions in Mashhad had also been published.",
         "time": "22:43",
         "ts": 1798843383
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Hundreds of messages per minute are received from various areas of Tehran city, Tehran province, and Alborz about hearing explosion sounds. Messages from Sanandaj, Kermanshah, and Khorramabad have also been seen.",
+        "time": "22:46",
+        "ts": 1798843593
       }
     ],
     "language": "en",
-    "packId": "20270101-133",
-    "sequence": 133,
+    "packId": "20270101-134",
+    "sequence": 134,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "22:45"
+    "updatedAt": "22:49"
   },
   "verified": true
 }
