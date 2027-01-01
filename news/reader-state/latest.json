@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-149 seq=149 exp=1798932338",
+      "advancedStatus": "pack_id=20270101-150 seq=150 exp=1798932501",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:25",
+      "lastChecked": "23:28",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:25",
+    "expiresAt": "2027-01-02 23:28",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -854,13 +854,19 @@
         "text": "ویدیوی ارسال‌شده به ایران‌اینترنشنال، صدای پی‌در پی انفجارها را در اطراف شهر اندیشه در جمعه ۱۱ دی نشان می‌دهد.",
         "time": "23:22",
         "ts": 1798845754
+      },
+      {
+        "channel": "اینفوایران",
+        "text": "دونالد ترامپ در پیامی در تروث سوشال حملات آمریکا به ایران را تأیید کرد و مدعی شد که تلاش‌های دیپلماتیک نتیجه نداده و جمهوری اسلامی تهدیدی امنیتی است. رئیس‌جمهوری آمریکا همچنین هشدار داد که در صورت حمله ایران به زیرساخت‌های انرژی منطقه، آمریکا واکنش نشان خواهد داد و تأکید کرد که ایران نباید به سلاح هسته‌ای دست یابد.",
+        "time": "23:28",
+        "ts": 1798846101
       }
     ],
-    "packId": "20270101-149",
-    "sequence": 149,
+    "packId": "20270101-150",
+    "sequence": 150,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "23:25"
+    "updatedAt": "23:28"
   },
   "verified": true
 }
