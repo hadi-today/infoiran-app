@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-131 seq=131 exp=1798929442",
+      "advancedStatus": "pack_id=20270101-132 seq=132 exp=1798929927",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:37",
+      "lastChecked": "22:45",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 22:37",
+    "expiresAt": "2027-01-02 22:45",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -764,13 +764,19 @@
         "text": "گزارش شده است که در نزدیکی ابهر (زنجان) صدای انفجار شنیده شده است. همچنین در قزوین صدای یک انفجار گزارش شده است.",
         "time": "22:36",
         "ts": 1798842975
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "خبرنگار صداوسیمای جمهوری اسلامی از وقوع انفجار در منطقه جوادیه مشهد، نزدیک حرم امام هشتم شیعیان، خبر داد و اعلام کرد تعدادی در این حادثه زخمی شده‌اند. بر اساس این گزارش، دو تا سه ساختمان دچار آتش‌سوزی شده‌اند و نیروهای آتش‌نشانی در حال خاموش‌کردن آتش و کمک‌رسانی هستند. علت انفجار، شمار دقیق زخمی‌ها و میزان خسارت‌های احتمالی هنوز اعلام نشده است.",
+        "time": "22:42",
+        "ts": 1798843353
       }
     ],
-    "packId": "20270101-131",
-    "sequence": 131,
+    "packId": "20270101-132",
+    "sequence": 132,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "22:37"
+    "updatedAt": "22:45"
   },
   "verified": true
 }
