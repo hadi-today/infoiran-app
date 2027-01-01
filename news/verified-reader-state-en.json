@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-134 seq=134 exp=1798930158",
+      "advancedStatus": "pack_id=20270101-135 seq=135 exp=1798930407",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:49",
+      "lastChecked": "22:53",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 22:49",
+    "expiresAt": "2027-01-02 22:53",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Alireza Kiani, in episode 26 of the program 'Fereydoun,' referred to the failure of the Islamabad agreement and considers the split at the upper levels of power in the Islamic regime as an obstacle to repeating the Venezuelan experience after Maduro in Iran.",
-        "time": "22:52",
-        "ts": 1798757573
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -896,14 +889,21 @@
         "text": "Hundreds of messages per minute are received from various areas of Tehran city, Tehran province, and Alborz about hearing explosion sounds. Messages from Sanandaj, Kermanshah, and Khorramabad have also been seen.",
         "time": "22:46",
         "ts": 1798843593
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Iranian media and messages received from Iran International audiences report widespread attacks on several cities in Iran. Tehran, Damavand, Parand, Nowshahr, Eslamabad-e Gharb, Abadan, Kabudarahang and around Nojeh Airbase, Isfahan, Baharestan Isfahan, Zanjan, Hamedan, Babolsar, Qaemshahr, Qazvin, and Khorramabad have been targeted. No details have been released yet about the perpetrators, targets, casualties, or possible damages.",
+        "time": "22:51",
+        "ts": 1798843871
       }
     ],
     "language": "en",
-    "packId": "20270101-134",
-    "sequence": 134,
+    "packId": "20270101-135",
+    "sequence": 135,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "22:49"
+    "updatedAt": "22:53"
   },
   "verified": true
 }
