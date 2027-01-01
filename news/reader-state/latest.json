@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-144 seq=144 exp=1798931621",
+      "advancedStatus": "pack_id=20270101-145 seq=145 exp=1798931782",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:13",
+      "lastChecked": "23:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:13",
+    "expiresAt": "2027-01-02 23:16",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -824,13 +824,19 @@
         "text": "گزارش اولیه دریافتی اینفوایران حاکی از شنیده شدن صدای انفجار در سیریک، استان هرمزگان است. علت انفجار هنوز مستقلاً تأیید نشده است.",
         "time": "23:13",
         "ts": 1798845221
+      },
+      {
+        "channel": "اینفوایران",
+        "text": "آکسیوس به نقل از مقام‌های آمریکایی و اسرائیلی از حملات مشترک دو کشور به ایران خبر داد. روزنامه سان نام این عملیات را «اتحاد واقعی» (True Alliance) اعلام کرده است؛ نام رسمی هنوز مستقلاً تأیید نشده است.",
+        "time": "23:16",
+        "ts": 1798845382
       }
     ],
-    "packId": "20270101-144",
-    "sequence": 144,
+    "packId": "20270101-145",
+    "sequence": 145,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "23:13"
+    "updatedAt": "23:16"
   },
   "verified": true
 }
