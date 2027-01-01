@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-05 seq=5 exp=1798856075",
+      "advancedStatus": "pack_id=20270101-06 seq=6 exp=1798857089",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "02:14",
+      "lastChecked": "02:31",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 02:14",
+    "expiresAt": "2027-01-02 02:31",
     "items": [
       {
         "channel": "Iran International",
@@ -833,14 +833,21 @@
         "text": "Donald Trump, the President of the United States, said on Friday, 11 Dey, at the sidelines of the New Year ceremony at Mar-a-Lago, that he has not yet made a final decision about resuming military attacks against Iran, but when he decides, his decision will be serious. Trump added that he never talks about attacks, but they are mistreating. He also said regarding ending the war with Iran without sending ground troops, \"We have to see what happens.\"",
         "time": "02:13",
         "ts": 1798769622
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Donald Trump said that if he decides to carry out military attacks on the Islamic Republic, he will not inform in advance. He emphasized that no immediate military action is currently planned, but the Islamic Republic behaves badly and even copies his expressions.",
+        "time": "02:28",
+        "ts": 1798770533
       }
     ],
     "language": "en",
-    "packId": "20270101-05",
-    "sequence": 5,
+    "packId": "20270101-06",
+    "sequence": 6,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "02:14"
+    "updatedAt": "02:31"
   },
   "verified": true
 }
