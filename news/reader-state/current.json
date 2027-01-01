@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-120 seq=120 exp=1798918634",
+      "advancedStatus": "pack_id=20270101-121 seq=121 exp=1798919103",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "19:37",
+      "lastChecked": "19:45",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 19:37",
+    "expiresAt": "2027-01-02 19:45",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -758,13 +758,19 @@
         "text": "ویدیوی رسیده به ایران‌اینترنشنال نشان می‌دهد پنجشنبه ۱۰ دی، جو امنیتی شدید در حوالی آرامستان باغ رضوان اصفهان حاکم بود.",
         "time": "19:35",
         "ts": 1798832104
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "شبکه کان گزارش داد اسرائیل برای احتمال حمله به ایران در بالاترین سطح آماده‌باش قرار دارد. گادی آیزنکوت اهداف عملیات را بازتعریف خواهد کرد و سرنگونی حکومت جمهوری اسلامی هدف نخواهد بود. مقام‌های اسرائیلی گفتند عملیات فقط اهداف نظامی را در بر خواهد گرفت و اگر آمریکا اقدام نظامی کند، اسرائیل باید مشارکت کند.",
+        "time": "19:43",
+        "ts": 1798832623
       }
     ],
-    "packId": "20270101-120",
-    "sequence": 120,
+    "packId": "20270101-121",
+    "sequence": 121,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "19:37"
+    "updatedAt": "19:45"
   },
   "verified": true
 }
