@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-61 seq=61 exp=1798890434",
+      "advancedStatus": "pack_id=20270101-62 seq=62 exp=1798890696",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:47",
+      "lastChecked": "11:51",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 11:47",
+    "expiresAt": "2027-01-02 11:51",
     "items": [
       {
         "channel": "HRANA",
@@ -896,14 +896,21 @@
         "text": "Ehsan Shayesteh Afkham, who was arrested amid security developments related to the war, is serving his 15-year sentence in Tehran's Great Prison. He was sentenced to 15 years by Branch 26 of the Tehran Revolutionary Court headed by Judge Iman Afshari. His charges include legitimizing Israel, filming military sites, and sending images to opposition media.",
         "time": "11:43",
         "ts": 1798803803
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The International Federation of Journalists announced that at least 38 journalists and media workers were killed worldwide in 2026 in connection with their professional activities. Reza Akvanian, a journalist and human rights activist, spoke about the key findings of this report.",
+        "time": "11:49",
+        "ts": 1798804198
       }
     ],
     "language": "en",
-    "packId": "20270101-61",
-    "sequence": 61,
+    "packId": "20270101-62",
+    "sequence": 62,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:47"
+    "updatedAt": "11:51"
   },
   "verified": true
 }
