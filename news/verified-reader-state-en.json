@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-12 seq=12 exp=1798864619",
+      "advancedStatus": "pack_id=20270101-13 seq=13 exp=1798865369",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:36",
+      "lastChecked": "04:49",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 04:36",
+    "expiresAt": "2027-01-02 04:49",
     "items": [
       {
         "channel": "Iran International",
@@ -833,14 +833,21 @@
         "text": "Amir Giti, a member of the Iran International editorial team, examined conflicting reports about hearing explosion sounds in Bandar Abbas, Qeshm, and Isfahan. He said the source of the sounds is still unclear, and the Islamic Republic officials have not provided a clear explanation except for denying that Bandar Abbas airport was targeted.",
         "time": "04:35",
         "ts": 1798778157
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Masoud Nourmohammadi, cousin of Taraneh and Romina Rahimi, told Iran International that the two sisters have been tortured in prison and Taraneh was asked to deny the torture to be included in the pardon list. He called for international organizations to take action to stop Taraneh's execution and to free both sisters.",
+        "time": "04:48",
+        "ts": 1798778935
       }
     ],
     "language": "en",
-    "packId": "20270101-12",
-    "sequence": 12,
+    "packId": "20270101-13",
+    "sequence": 13,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:36"
+    "updatedAt": "04:49"
   },
   "verified": true
 }
