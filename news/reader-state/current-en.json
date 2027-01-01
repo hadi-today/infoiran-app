@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-60 seq=60 exp=1798889908",
+      "advancedStatus": "pack_id=20270101-61 seq=61 exp=1798890434",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:38",
+      "lastChecked": "11:47",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 11:38",
+    "expiresAt": "2027-01-02 11:47",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "As Hong Kong prepared to welcome the year 2027, 5,000 drones lit up the sky over Victoria Harbor on the evening of Wednesday, 9th of Dey. The show, titled \"Treasures of Chinese Culture,\" depicted images of traditional opera, martial arts, ancient calligraphy, and traditional Chinese paintings. The event, which drew a large crowd to the shore, set a record for the highest number of drones in a single show in Hong Kong.",
-        "time": "11:43",
-        "ts": 1798717382
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -896,14 +889,21 @@
         "text": "Hassan Hassanzadeh, commander of the Greater Tehran Corps, announced a \"Defensive and Security Power\" exercise from 16 to 19 Dey in the capital's squares. He stated that from 14 Dey for seven nights, \"Flag Tunnels\" will be set up on major Tehran streets. Reports have also emerged of increased security pressures on the families of the disappeared to prevent anniversary ceremonies for the killed.",
         "time": "11:36",
         "ts": 1798803375
+      },
+      {
+        "channel": "HRANA",
+        "language": "en",
+        "text": "Ehsan Shayesteh Afkham, who was arrested amid security developments related to the war, is serving his 15-year sentence in Tehran's Great Prison. He was sentenced to 15 years by Branch 26 of the Tehran Revolutionary Court headed by Judge Iman Afshari. His charges include legitimizing Israel, filming military sites, and sending images to opposition media.",
+        "time": "11:43",
+        "ts": 1798803803
       }
     ],
     "language": "en",
-    "packId": "20270101-60",
-    "sequence": 60,
+    "packId": "20270101-61",
+    "sequence": 61,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:38"
+    "updatedAt": "11:47"
   },
   "verified": true
 }
