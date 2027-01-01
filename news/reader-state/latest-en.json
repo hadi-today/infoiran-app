@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-157 seq=157 exp=1798933020",
+      "advancedStatus": "pack_id=20270101-158 seq=158 exp=1798933095",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:37",
+      "lastChecked": "23:38",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:37",
+    "expiresAt": "2027-01-02 23:38",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Iranian media reported hearing loud explosions early Friday, 11 Dey, in Bandar Abbas and Qeshm. Saham News and Bamdad No, citing initial reports, wrote that Bandar Abbas airport was targeted in an attack. Hormozgan Governor's Office denied these reports, stating the airport was not damaged and urged people to remain calm.",
-        "time": "23:37",
-        "ts": 1798760228
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1038,6 +1031,13 @@
         "ts": 1798846334
       },
       {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Tasnim news agency reported early on Saturday, 12 Dey, the start of the first wave of missile attacks by the Islamic Republic against US and Israeli bases and interests. These attacks began with the launch of numerous missiles. Tasnim did not provide further details about the targets and outcomes of these attacks.",
+        "time": "23:34",
+        "ts": 1798846457
+      },
+      {
         "channel": "InfoIran",
         "language": "en",
         "text": "An initial report received by InfoIran describes the sounds of military aircraft in Urmia, northwestern Iran. The report has not been independently verified.",
@@ -1053,11 +1053,11 @@
       }
     ],
     "language": "en",
-    "packId": "20270101-157",
-    "sequence": 157,
+    "packId": "20270101-158",
+    "sequence": 158,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:37"
+    "updatedAt": "23:38"
   },
   "verified": true
 }
