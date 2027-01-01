@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-152 seq=152 exp=1798932591",
+      "advancedStatus": "pack_id=20270101-153 seq=153 exp=1798932734",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:29",
+      "lastChecked": "23:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:29",
+    "expiresAt": "2027-01-02 23:32",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -872,13 +872,19 @@
         "text": "دونالد ترامپ در پیامی در تروث سوشال حملات آمریکا به ایران را تأیید کرد و مدعی شد که تلاش‌های دیپلماتیک نتیجه نداده و جمهوری اسلامی تهدیدی امنیتی است. رئیس‌جمهوری آمریکا همچنین هشدار داد که در صورت حمله ایران به زیرساخت‌های انرژی منطقه، آمریکا واکنش نشان خواهد داد و تأکید کرد که ایران نباید به سلاح هسته‌ای دست یابد.",
         "time": "23:28",
         "ts": 1798846101
+      },
+      {
+        "channel": "اینفوایران",
+        "text": "گزارش اولیه دریافتی اینفوایران حاکی از شنیده شدن صدای چند انفجار در تل‌آویو، اسرائیل، است. علت و جزئیات این انفجارها هنوز مستقلاً تأیید نشده‌اند.",
+        "time": "23:32",
+        "ts": 1798846334
       }
     ],
-    "packId": "20270101-152",
-    "sequence": 152,
+    "packId": "20270101-153",
+    "sequence": 153,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "23:29"
+    "updatedAt": "23:32"
   },
   "verified": true
 }
