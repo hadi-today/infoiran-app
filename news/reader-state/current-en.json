@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-159 seq=159 exp=1798933100",
+      "advancedStatus": "pack_id=20270101-160 seq=160 exp=1798933256",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:38",
+      "lastChecked": "23:40",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:38",
+    "expiresAt": "2027-01-02 23:40",
     "items": [
       {
         "channel": "Iran International",
@@ -1057,14 +1057,21 @@
         "text": "An initial report received by InfoIran indicates that an explosion was heard in Kermanshah, western Iran. The cause and details have not been independently verified.",
         "time": "23:37",
         "ts": 1798846620
+      },
+      {
+        "channel": "InfoIran",
+        "language": "en",
+        "text": "Iraqi sources report strikes on sites affiliated with the Popular Mobilization Forces in Wasit and Karbala provinces. Details and responsibility for the strikes have not been independently verified.",
+        "time": "23:40",
+        "ts": 1798846856
       }
     ],
     "language": "en",
-    "packId": "20270101-159",
-    "sequence": 159,
+    "packId": "20270101-160",
+    "sequence": 160,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:38"
+    "updatedAt": "23:40"
   },
   "verified": true
 }
