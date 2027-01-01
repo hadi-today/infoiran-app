@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-150 seq=150 exp=1798932501",
+      "advancedStatus": "pack_id=20270101-151 seq=151 exp=1798932586",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:28",
+      "lastChecked": "23:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:28",
+    "expiresAt": "2027-01-02 23:29",
     "items": [
       {
         "channel": "Iran International",
@@ -996,6 +996,13 @@
         "ts": 1798845754
       },
       {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Images have been released showing an assassination attempt in Tehran.",
+        "time": "23:23",
+        "ts": 1798845794
+      },
+      {
         "channel": "InfoIran",
         "language": "en",
         "text": "Donald Trump confirmed US strikes on Iran in a Truth Social post, claiming diplomatic efforts had failed and the Islamic Republic posed a security threat. The US president warned of retaliation if Iran attacks regional energy infrastructure and reiterated that Iran must not acquire a nuclear weapon.",
@@ -1004,11 +1011,11 @@
       }
     ],
     "language": "en",
-    "packId": "20270101-150",
-    "sequence": 150,
+    "packId": "20270101-151",
+    "sequence": 151,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:28"
+    "updatedAt": "23:29"
   },
   "verified": true
 }
