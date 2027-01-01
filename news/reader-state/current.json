@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-99 seq=99 exp=1798909974",
+      "advancedStatus": "pack_id=20270101-100 seq=100 exp=1798910237",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:12",
+      "lastChecked": "17:17",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 17:12",
+    "expiresAt": "2027-01-02 17:17",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -704,13 +704,19 @@
         "text": "از همان روزهای نخست پس از کشتار دی‌ماه ۱۴۰۴، بحث‌ها تنها بر سر تعداد کشته‌شدگان نبود. گزارش مجله تایم و ایران‌اینترنشنال ارقام بالاتری از کشته‌شدگان را اعلام کردند که باعث تغییر موضوع بحث شد. پرسش‌های اصلی به جای تعداد کشته‌شدگان، به منبع این اعداد و شفافیت آن‌ها معطوف شد.",
         "time": "17:07",
         "ts": 1798823238
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "مدیرکل مدیریت بحران استان یزد اعلام کرد یک بالگرد نیروی انتظامی با ۲ سرنشین در ارتفاعات شهرستان مهریز ناپدید شده است. این بالگرد عصر جمعه به دلیل شرایط نامساعد جوی ارتباطش قطع شده است. هنوز مشخص نیست بالگرد سقوط کرده یا فرود اضطراری داشته و محل دقیق حادثه نامعلوم است.",
+        "time": "17:16",
+        "ts": 1798823785
       }
     ],
-    "packId": "20270101-99",
-    "sequence": 99,
+    "packId": "20270101-100",
+    "sequence": 100,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "17:12"
+    "updatedAt": "17:17"
   },
   "verified": true
 }
