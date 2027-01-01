@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-99 seq=99 exp=1798909974",
+      "advancedStatus": "pack_id=20270101-100 seq=100 exp=1798910237",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:12",
+      "lastChecked": "17:17",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 17:12",
+    "expiresAt": "2027-01-02 17:17",
     "items": [
       {
         "channel": "Iran International",
@@ -819,14 +819,21 @@
         "text": "From the early days after the January 1404 killings, the debate was not only about the exact number of people killed in the streets. Reports from Time magazine and Iran International cited higher numbers of casualties, which shifted the focus of the discussion. The main questions shifted from why so many were killed to where these numbers came from and why they are not transparent.",
         "time": "17:07",
         "ts": 1798823238
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The director general of crisis management in Yazd province announced that a police helicopter with 2 occupants disappeared in the mountains of Mehriz county. The helicopter lost contact on Friday afternoon due to bad weather conditions. It is still unclear whether the helicopter crashed or made an emergency landing, and the exact location of the incident is unknown.",
+        "time": "17:16",
+        "ts": 1798823785
       }
     ],
     "language": "en",
-    "packId": "20270101-99",
-    "sequence": 99,
+    "packId": "20270101-100",
+    "sequence": 100,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:12"
+    "updatedAt": "17:17"
   },
   "verified": true
 }
