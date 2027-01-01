@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-123 seq=123 exp=1798922981",
+      "advancedStatus": "pack_id=20270101-124 seq=124 exp=1798923908",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "20:49",
+      "lastChecked": "21:05",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 20:49",
+    "expiresAt": "2027-01-02 21:05",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The office of the Emir of Qatar announced that Tamim bin Hamad Al Thani held a phone call with Donald Trump, the President of the United States, discussing regional developments and diplomatic efforts to reduce tensions. Both sides examined ways to prevent the spread of conflicts, ensure security and stability in the region, and guarantee freedom of navigation. The Emir of Qatar emphasized the necessity of resolving disputes through dialogue and diplomacy.",
-        "time": "20:50",
-        "ts": 1798750225
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A citizen sent a video to Iran International showing the poor and dangerous condition of the Qom to Dastjerd road and said that several cars overturn daily on this route.",
-        "time": "21:05",
-        "ts": 1798751107
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -889,14 +875,21 @@
         "text": "An Axios reporter reported that President Trump spoke harshly against Iran during a phone call with the Emir of Qatar on Thursday and emphasized that Iran should be punished for its behavior.",
         "time": "20:46",
         "ts": 1798836376
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Sources told the New York Post that Trump is expected to authorize new and severe airstrikes against Iran. Two sources said Trump has decided to carry out this air operation, although the timing of possible attacks is unclear. Trump said Thursday night that nothing imminent is happening, but Iran is misbehaving.",
+        "time": "21:01",
+        "ts": 1798837291
       }
     ],
     "language": "en",
-    "packId": "20270101-123",
-    "sequence": 123,
+    "packId": "20270101-124",
+    "sequence": 124,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "20:49"
+    "updatedAt": "21:05"
   },
   "verified": true
 }
