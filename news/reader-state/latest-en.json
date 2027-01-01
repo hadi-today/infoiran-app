@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-128 seq=128 exp=1798928723",
+      "advancedStatus": "pack_id=20270101-129 seq=129 exp=1798928966",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:25",
+      "lastChecked": "22:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 22:25",
+    "expiresAt": "2027-01-02 22:29",
     "items": [
       {
         "channel": "Iran International",
@@ -882,14 +882,21 @@
         "text": "Shayan Samiei, a national security expert, said that security meetings between the US and Israel, military coordination, and the withdrawal of British embassy staff from Tehran are signs of increased concerns about the possibility of military conflict. He added that the goal of the next round of operations may have shifted from changing behavior to changing the nature of the Islamic Republic.",
         "time": "22:23",
         "ts": 1798842236
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mansheh Amir, a Middle East expert, said Israel is concerned that the Islamic Republic will continue its missile attacks on Israel and regional countries after a possible US operation ends. He considered Israel's military movements and state of alert as signs of increased likelihood of conflict.",
+        "time": "22:28",
+        "ts": 1798842480
       }
     ],
     "language": "en",
-    "packId": "20270101-128",
-    "sequence": 128,
+    "packId": "20270101-129",
+    "sequence": 129,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "22:25"
+    "updatedAt": "22:29"
   },
   "verified": true
 }
