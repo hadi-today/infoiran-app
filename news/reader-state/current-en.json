@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-153 seq=153 exp=1798932734",
+      "advancedStatus": "pack_id=20270101-154 seq=154 exp=1798932844",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:32",
+      "lastChecked": "23:34",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:32",
+    "expiresAt": "2027-01-02 23:34",
     "items": [
       {
         "channel": "Iran International",
@@ -1003,6 +1003,13 @@
         "ts": 1798845794
       },
       {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Donald Trump stated that if Iran attacks regional energy facilities in any way, Iran's own energy facilities and other infrastructure and economic sectors will be completely destroyed simultaneously. He also referred to the US missile, air, and drone attacks on Iran and listed Iran's increasingly aggressive behavior in recent months. Trump emphasized that the Islamic Revolutionary Guard Corps is the source of Islamic terrorism and must be eradicated.",
+        "time": "23:24",
+        "ts": 1798845861
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "Donald Trump, the President of the United States, confirmed the start of extensive attacks on the Islamic Republic on Saturday, 12 Dey, and warned that if Iran attacks regional energy facilities, Iran's energy facilities and other infrastructure and economic sectors will be destroyed. Trump described the scale of the new US attacks as unprecedented in modern military times and accused the Islamic Republic of planning to assassinate American officials and developing chemical weapons. He called on the US Congress and the international community to review recently declassified security information and called the Revolutionary Guard the \"source of global Islamic terrorism.\"",
@@ -1025,11 +1032,11 @@
       }
     ],
     "language": "en",
-    "packId": "20270101-153",
-    "sequence": 153,
+    "packId": "20270101-154",
+    "sequence": 154,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:32"
+    "updatedAt": "23:34"
   },
   "verified": true
 }
