@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-82 seq=82 exp=1798900895",
+      "advancedStatus": "pack_id=20270101-83 seq=83 exp=1798901165",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:41",
+      "lastChecked": "14:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 14:41",
+    "expiresAt": "2027-01-02 14:46",
     "items": [
       {
         "channel": "Iran International",
@@ -847,14 +847,21 @@
         "text": "Tasnim News Agency reported that the loud explosions heard in Bandar Abbas were caused by Iranian military forces firing towards the Strait of Hormuz. The Revolutionary Guards also reported explosions and fires on two supertankers due to hitting naval mines. These explosions occurred on the afternoon of Friday, 11 Dey, causing windows to shake and explosion sounds to be heard in various parts of Bandar Abbas.",
         "time": "14:40",
         "ts": 1798814420
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A number of people gathered in front of the office of the newspaper Sazandegi and chanted slogans against Hossein Marashi, the secretary-general of the Executives of Construction Party. This gathering occurred after Tasnim News Agency reported on Monday, 7th of Dey, a suspicious meeting between Marashi and Steve Witkoff, the special envoy of the US president, in Turkey, claiming they discussed a deal involving one million barrels of oil. Marashi strongly denied the report and the claim of such a meeting and negotiation, stating he reserves the right to pursue legal action.",
+        "time": "14:44",
+        "ts": 1798814697
       }
     ],
     "language": "en",
-    "packId": "20270101-82",
-    "sequence": 82,
+    "packId": "20270101-83",
+    "sequence": 83,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:41"
+    "updatedAt": "14:46"
   },
   "verified": true
 }
