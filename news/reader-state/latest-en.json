@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-152 seq=152 exp=1798932591",
+      "advancedStatus": "pack_id=20270101-153 seq=153 exp=1798932734",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "23:29",
+      "lastChecked": "23:32",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 23:29",
+    "expiresAt": "2027-01-02 23:32",
     "items": [
       {
         "channel": "Iran International",
@@ -1015,14 +1015,21 @@
         "text": "Donald Trump confirmed US strikes on Iran in a Truth Social post, claiming diplomatic efforts had failed and the Islamic Republic posed a security threat. The US president warned of retaliation if Iran attacks regional energy infrastructure and reiterated that Iran must not acquire a nuclear weapon.",
         "time": "23:28",
         "ts": 1798846101
+      },
+      {
+        "channel": "InfoIran",
+        "language": "en",
+        "text": "An initial report received by InfoIran indicates that several explosions were heard in Tel Aviv, Israel. Their cause and further details have not been independently verified.",
+        "time": "23:32",
+        "ts": 1798846334
       }
     ],
     "language": "en",
-    "packId": "20270101-152",
-    "sequence": 152,
+    "packId": "20270101-153",
+    "sequence": 153,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "23:29"
+    "updatedAt": "23:32"
   },
   "verified": true
 }
