@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270101-130 seq=130 exp=1798929207",
+      "advancedStatus": "pack_id=20270101-131 seq=131 exp=1798929442",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "22:33",
+      "lastChecked": "22:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-01",
-    "expiresAt": "2027-01-02 22:33",
+    "expiresAt": "2027-01-02 22:37",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -758,13 +758,19 @@
         "text": "تصاویر پخش شده با شرح انفجار در مشهد گزارش شده است.",
         "time": "22:29",
         "ts": 1798842545
+      },
+      {
+        "channel": "وحید آنلاین",
+        "text": "گزارش شده است که در نزدیکی ابهر (زنجان) صدای انفجار شنیده شده است. همچنین در قزوین صدای یک انفجار گزارش شده است.",
+        "time": "22:36",
+        "ts": 1798842975
       }
     ],
-    "packId": "20270101-130",
-    "sequence": 130,
+    "packId": "20270101-131",
+    "sequence": 131,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "22:33"
+    "updatedAt": "22:37"
   },
   "verified": true
 }
