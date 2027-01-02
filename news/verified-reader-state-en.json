@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-26 seq=26 exp=1798938813",
+      "advancedStatus": "pack_id=20270102-27 seq=27 exp=1798939061",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:13",
+      "lastChecked": "01:17",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 01:13",
+    "expiresAt": "2027-01-03 01:17",
     "items": [
       {
         "channel": "Iran International",
@@ -1269,6 +1269,13 @@
         "ts": 1798851974
       },
       {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "CNN has reported that the United States has used the 'Mother of All Bombs' against Iran for the first time.",
+        "time": "01:08",
+        "ts": 1798852102
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "Yair Lapid, Israel's Foreign Minister, announced on Saturday, 12 Dey, that Israel is not seeking to expand military operations against the Islamic Republic to other fronts, but will respond decisively to any provocative action. Lapid described the joint US-Israel attacks as aimed at preventing the Islamic Republic from acquiring nuclear and unconventional weapons and said diplomatic efforts have failed due to the inflexibility of the Iranian government. He emphasized that Iran equipped with nuclear weapons is a threat to the entire world and they will never allow such a thing to happen.",
@@ -1284,11 +1291,11 @@
       }
     ],
     "language": "en",
-    "packId": "20270102-26",
-    "sequence": 26,
+    "packId": "20270102-27",
+    "sequence": 27,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "01:13"
+    "updatedAt": "01:17"
   },
   "verified": true
 }
