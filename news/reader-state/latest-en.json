@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-20 seq=20 exp=1798938104",
+      "advancedStatus": "pack_id=20270102-21 seq=21 exp=1798938281",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:01",
+      "lastChecked": "01:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 01:01",
+    "expiresAt": "2027-01-03 01:04",
     "items": [
       {
         "channel": "Iran International",
@@ -1234,6 +1234,13 @@
         "ts": 1798851574
       },
       {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Images published early on Saturday 12 Dey show that Israeli air defense was activated following a missile attack by the Islamic Republic to intercept missiles over the Old City of Jerusalem and is intercepting missiles near Al-Aqsa Mosque.",
+        "time": "01:00",
+        "ts": 1798851658
+      },
+      {
         "channel": "InfoIran",
         "language": "en",
         "text": "A compilation of preliminary reports received by InfoIran names 26 Iranian cities in accounts of attacks or explosions, including Tehran, Mashhad, Isfahan, Qom, Tabriz, Urmia, Shiraz and Karaj. Attacks in all of these cities have not been independently confirmed.",
@@ -1242,11 +1249,11 @@
       }
     ],
     "language": "en",
-    "packId": "20270102-20",
-    "sequence": 20,
+    "packId": "20270102-21",
+    "sequence": 21,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "01:01"
+    "updatedAt": "01:04"
   },
   "verified": true
 }
