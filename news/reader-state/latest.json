@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-108 seq=108 exp=1798970645",
+      "advancedStatus": "pack_id=20270102-109 seq=109 exp=1798971243",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:04",
+      "lastChecked": "10:14",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 10:04",
+    "expiresAt": "2027-01-03 10:14",
     "items": [
       {
         "channel": "خبرگزاری هرانا",
@@ -1346,13 +1346,19 @@
         "text": "ویدیوهای منتشر شده در سانه‌های اجتماعی، وضعیت پتروشیمی شازند اراک پس از حمله هوایی روز شنبه را نشان می‌دهد.",
         "time": "10:02",
         "ts": 1798884132
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "شورای امنیت ملی قبرس پس از شناسایی سه موشک جمهوری اسلامی بر فراز سوریه تشکیل جلسه داد. سامانه هشدار عمومی قبرس ساعت ۶:۲۷ صبح شنبه به وقت محلی فعال شد و ساعت ۶:۴۴ پایان وضعیت هشدار اعلام شد. هنوز مشخص نیست که آیا قبرس هدف این موشک‌ها بوده است یا نه و هشدار صرفا جنبه احتیاطی داشت.",
+        "time": "10:12",
+        "ts": 1798884772
       }
     ],
-    "packId": "20270102-108",
-    "sequence": 108,
+    "packId": "20270102-109",
+    "sequence": 109,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "10:04"
+    "updatedAt": "10:14"
   },
   "verified": true
 }
