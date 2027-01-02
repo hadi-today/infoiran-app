@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-11 seq=11 exp=1798935803",
+      "advancedStatus": "pack_id=20270102-12 seq=12 exp=1798936020",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:23",
+      "lastChecked": "00:27",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:23",
+    "expiresAt": "2027-01-03 00:27",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The UK Maritime Trade Operations center reported on Friday, 11 Dey, that a tanker about 17 kilometers north of Sohar port in Oman was hit by an unidentified projectile causing an explosion. The incident had no human casualties, and the extent of damage and environmental impact is still unknown. The center urged vessels to navigate cautiously in the area and report any suspicious activity.",
-        "time": "00:24",
-        "ts": 1798763094
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1183,14 +1176,21 @@
         "text": "US House Democratic leader Hakeem Jeffries says Democrats will advance binding legislation to end the Iran war early next week, according to The Wall Street Journal and The Guardian. A screenshot of a post attributed to White House official Stephen Miller alleges Iranian assassination plots and criticizes Democrats. The Miller post and its allegations remain independently unverified.",
         "time": "00:17",
         "ts": 1798849075
+      },
+      {
+        "channel": "InfoIran",
+        "language": "en",
+        "text": "According to a report attributed to Jamaran, Israeli Prime Minister Gadi Eisenkot said the stated objective of the operation is to substantially and durably weaken Iran’s nuclear and military capabilities. The original statement has not been independently verified.",
+        "time": "00:27",
+        "ts": 1798849620
       }
     ],
     "language": "en",
-    "packId": "20270102-11",
-    "sequence": 11,
+    "packId": "20270102-12",
+    "sequence": 12,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:23"
+    "updatedAt": "00:27"
   },
   "verified": true
 }
