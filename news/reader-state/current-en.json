@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-166 seq=166 exp=1798990133",
+      "advancedStatus": "pack_id=20270102-167 seq=167 exp=1798991215",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "15:28",
+      "lastChecked": "15:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 15:28",
+    "expiresAt": "2027-01-03 15:46",
     "items": [
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Yesterday, a 34-year-old man in Lahijan killed his 30-year-old ex-wife. The accused then attempted suicide and was transferred to a medical center.",
-        "time": "15:29",
-        "ts": 1798817373
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The first anniversary ceremony of the death of the martyr Mehdi Mohammadi Kartalai was held in Shushtar. This 16-year-old teenager was killed by gunfire from government forces to his heart during the National Revolution protests in the Shushtar area and the Aqili village of Khuzestan province. His body was handed over after receiving money and a pledge from his family and was buried on the morning of Saturday, 20 Dey 1404, under security conditions and with the presence of a limited number of relatives.",
-        "time": "15:32",
-        "ts": 1798817526
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -1617,14 +1603,21 @@
         "text": "Dan Quinn, Chairman of the Joint Chiefs of Staff of the United States, announced that US forces in the first two waves of joint operations with Israel against the Islamic Republic attacked more than a thousand targets with nearly a thousand munitions. He said the goal of the first phase of the operation was to achieve air superiority over Iran and disable the defensive and missile capabilities of the Islamic Republic. Quinn explained that the attacks began with cyber and space operations and then targeted command centers, underground military facilities, missile bases, and air defense systems.",
         "time": "15:26",
         "ts": 1798903581
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "It was reported that multiple explosions were heard in Muscat, Oman. It cannot be confirmed whether missiles hit targets or were intercepted in the air. It is the first time that the city of Muscat has been attacked in all recent wars.",
+        "time": "15:45",
+        "ts": 1798904725
       }
     ],
     "language": "en",
-    "packId": "20270102-166",
-    "sequence": 166,
+    "packId": "20270102-167",
+    "sequence": 167,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "15:28"
+    "updatedAt": "15:46"
   },
   "verified": true
 }
