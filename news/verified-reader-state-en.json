@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-186 seq=186 exp=1798997635",
+      "advancedStatus": "pack_id=20270102-187 seq=187 exp=1798997855",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:33",
+      "lastChecked": "17:37",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 17:33",
+    "expiresAt": "2027-01-03 17:37",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "According to reports received by Iran International, on Friday 11 Dey and on the eve of the anniversary of the Dey protests, internet access was disrupted in dozens of cities in Iran. Users say their internet was cut off or very slow, and many VPNs are not working. These disruptions were reported alongside increased security measures in cities and restrictions on holding ceremonies or the presence of victims' families in cemeteries.",
-        "time": "17:34",
-        "ts": 1798824846
-      },
       {
         "channel": "Vahid Online",
         "language": "en",
@@ -1652,14 +1645,21 @@
         "text": "Dan Keen, Chairman of the Joint Chiefs of Staff of the US Army, said the US Central Command, CENTCOM, continues to target the Islamic Republic's capability to produce nuclear, chemical, and biological weapons, and attacks on Iran's military industries and war infrastructure will continue.",
         "time": "17:31",
         "ts": 1798911084
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Videos sent to Iran International on Saturday 12 Dey show smoke from explosions at Fath Pardis base after airstrikes.",
+        "time": "17:34",
+        "ts": 1798911241
       }
     ],
     "language": "en",
-    "packId": "20270102-186",
-    "sequence": 186,
+    "packId": "20270102-187",
+    "sequence": 187,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:33"
+    "updatedAt": "17:37"
   },
   "verified": true
 }
