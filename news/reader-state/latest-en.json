@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-45 seq=45 exp=1798942741",
+      "advancedStatus": "pack_id=20270102-46 seq=46 exp=1798942967",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "02:19",
+      "lastChecked": "02:22",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 02:19",
+    "expiresAt": "2027-01-03 02:22",
     "items": [
       {
         "channel": "Vahid Online",
@@ -1400,14 +1400,21 @@
         "text": "The Israeli army warned all individuals present in military industry factories, nuclear facilities, or areas near these centers across Iran to immediately leave the location. The Israeli army stated that the presence of weapons or dangerous infrastructure in these areas endangers the lives of people nearby. The warning urged people to keep away from these facilities and weapons until further notice to protect their lives.",
         "time": "02:14",
         "ts": 1798856094
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "A senior Israeli official said Israel informed the US after the attack that it has \"strong evidence\" indicating Khamenei was present at the site targeted in the attack. The official said Israel is still trying to determine whether Khamenei was killed or not.",
+        "time": "02:18",
+        "ts": 1798856332
       }
     ],
     "language": "en",
-    "packId": "20270102-45",
-    "sequence": 45,
+    "packId": "20270102-46",
+    "sequence": 46,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "02:19"
+    "updatedAt": "02:22"
   },
   "verified": true
 }
