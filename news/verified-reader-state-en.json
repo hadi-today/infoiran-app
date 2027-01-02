@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-118 seq=118 exp=1798974367",
+      "advancedStatus": "pack_id=20270102-121 seq=121 exp=1798974800",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:06",
+      "lastChecked": "11:13",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 11:06",
+    "expiresAt": "2027-01-03 11:13",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The Regulatory Authority for Audio-Visual Media in Cyberspace (SATRA) stopped the broadcast of a series due to the use of a song that had previously been licensed. Ali Sartipi, the director of Filmnet, said this decision was made after officials considered parts of the song criticizing Vladimir Putin, the President of Russia, as an insult to him.",
-        "time": "11:11",
-        "ts": 1798801873
-      },
-      {
-        "channel": "HRANA",
-        "language": "en",
-        "text": "Bahram Chirehnejad, a resident of Behbahan, was arrested by security forces in this city on Thursday, 10 Dey and transferred to an unknown location. This news was confirmed to Harana by a source close to his family.",
-        "time": "11:12",
-        "ts": 1798801967
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1561,14 +1547,28 @@
         "text": "IRIB news agency reported on Saturday, 12 Dey, an attack on the Abadan oil refinery. IRIB says the United States and Israel attacked this refinery. The Abadan refinery is the oldest crude oil refining center in Iran.",
         "time": "11:03",
         "ts": 1798887780
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Saud Al-Otaibi, spokesperson for the Kuwaiti Ministry of Defense, announced that three Egyptian nationals were killed and three others injured due to shrapnel from missile and drone attacks by the Islamic Republic on Kuwait. According to Al-Otaibi, Kuwaiti armed forces have tracked and intercepted several ballistic missiles and drones of the Islamic Republic in Kuwaiti airspace since the early hours of Saturday, 12 Dey. The spokesperson described these attacks as an \"unjust aggression\" by the Islamic Republic and said several vital and civilian facilities and residential areas in Kuwait were targeted.",
+        "time": "11:08",
+        "ts": 1798888121
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "The Israeli army account wrote about this video: the moment of destroying a launcher in western Iran and neutralizing a missile launch.",
+        "time": "11:09",
+        "ts": 1798888143
       }
     ],
     "language": "en",
-    "packId": "20270102-118",
-    "sequence": 118,
+    "packId": "20270102-121",
+    "sequence": 121,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:06"
+    "updatedAt": "11:13"
   },
   "verified": true
 }
