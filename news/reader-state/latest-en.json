@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-01 seq=1 exp=1798934521",
+      "advancedStatus": "pack_id=20270102-02 seq=2 exp=1798934582",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:02",
+      "lastChecked": "00:03",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:02",
+    "expiresAt": "2027-01-03 00:03",
     "items": [
       {
         "channel": "Iran International",
@@ -1122,6 +1122,13 @@
         "ts": 1798847714
       },
       {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "NetBlocks reported that real-time data shows that simultaneously with attacks by the US and Israel on Iran as part of a new joint military operation, the internet in Iran has been almost completely cut off. This action will likely largely sever the connection of the Iranian people with the outside world.",
+        "time": "23:56",
+        "ts": 1798847799
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "Domestic media report the activation of Tehran's air defense and multiple explosions in various cities across Iran. Explosions have been reported from Karaj, Isfahan, and Zanjan to Ahvaz, Ilam, Kermanshah, and Mashhad.",
@@ -1137,11 +1144,11 @@
       }
     ],
     "language": "en",
-    "packId": "20270102-01",
-    "sequence": 1,
+    "packId": "20270102-02",
+    "sequence": 2,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:02"
+    "updatedAt": "00:03"
   },
   "verified": true
 }
