@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-38 seq=38 exp=1798941595",
+      "advancedStatus": "pack_id=20270102-39 seq=39 exp=1798941763",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:59",
+      "lastChecked": "02:02",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 01:59",
+    "expiresAt": "2027-01-03 02:02",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1172,13 +1172,19 @@
         "text": "ویدیوی رسیده به ایران‌اینترنشنال نشان می‌دهد که بامداد شنبه انفجارهایی در کرج به وقوع پیوست.",
         "time": "01:58",
         "ts": 1798855089
+      },
+      {
+        "channel": "اینفوایران",
+        "text": "بر اساس گزارشی دریافتی، دونالد ترامپ گفته است تمرکز عملیات نظامی آمریکا در ایران ممکن است تغییر کند. متن اصلی این اظهارات هنوز مستقلاً تأیید نشده است.",
+        "time": "02:02",
+        "ts": 1798855363
       }
     ],
-    "packId": "20270102-38",
-    "sequence": 38,
+    "packId": "20270102-39",
+    "sequence": 39,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "01:59"
+    "updatedAt": "02:02"
   },
   "verified": true
 }
