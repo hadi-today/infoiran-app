@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-09 seq=9 exp=1798935526",
+      "advancedStatus": "pack_id=20270102-10 seq=10 exp=1798935554",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:18",
+      "lastChecked": "00:19",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:18",
+    "expiresAt": "2027-01-03 00:19",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1000,17 +1000,23 @@
         "ts": 1798848863
       },
       {
+        "channel": "ایران اینترنشنال",
+        "text": "ارتش اسرائیل شنبه ۱۲ دی در اطلاعیه‌ای تازه اعلام کرد موشک‌هایی از ایران به سوی اسرائیل شلیک شده‌اند و سامانه‌های پدافند هوایی برای رهگیری آن‌ها فعال شده‌اند.",
+        "time": "00:16",
+        "ts": 1798849013
+      },
+      {
         "channel": "اینفوایران",
         "text": "حکیم جفریز اعلام کرد دموکرات‌های مجلس نمایندگان آمریکا اوایل هفته آینده طرحی الزام‌آور برای پایان دادن به جنگ ایران ارائه می‌کنند (وال‌استریت ژورنال و گاردین). در تصویری از پستی منتسب به استیون میلر، او ضمن انتقاد از دموکرات‌ها مدعی طرح‌های ترور مقامات آمریکایی توسط ایران شد. اصالت پست میلر و صحت ادعاهای آن هنوز مستقلاً تأیید نشده است.",
         "time": "00:17",
         "ts": 1798849075
       }
     ],
-    "packId": "20270102-09",
-    "sequence": 9,
+    "packId": "20270102-10",
+    "sequence": 10,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "00:18"
+    "updatedAt": "00:19"
   },
   "verified": true
 }
