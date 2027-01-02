@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-72 seq=72 exp=1798951038",
+      "advancedStatus": "pack_id=20270102-73 seq=73 exp=1798951453",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:37",
+      "lastChecked": "04:44",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 04:37",
+    "expiresAt": "2027-01-03 04:44",
     "items": [
       {
         "channel": "Iran International",
@@ -1540,14 +1540,21 @@
         "text": "It was reported that at 7:55 and 7:58 there were massive explosions in Khorramshahr. The sound of the explosions was very terrifying and houses were shaking. It was said that the explosions were probably near the coast but this is not certain.",
         "time": "04:36",
         "ts": 1798864614
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "CENTCOM account post reports that American forces, by resuming the \"Epic Fury\" operation, are targeting Iranian military objectives with intense attacks.",
+        "time": "04:42",
+        "ts": 1798864935
       }
     ],
     "language": "en",
-    "packId": "20270102-72",
-    "sequence": 72,
+    "packId": "20270102-73",
+    "sequence": 73,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:37"
+    "updatedAt": "04:44"
   },
   "verified": true
 }
