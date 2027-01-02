@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-85 seq=85 exp=1798959914",
+      "advancedStatus": "pack_id=20270102-86 seq=86 exp=1798961050",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "07:05",
+      "lastChecked": "07:24",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 07:05",
+    "expiresAt": "2027-01-03 07:24",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The San Antonio Spurs basketball team defeated the Charlotte Hornets with the brilliance of Victor Wembanyama and set a new historic record, remaining firmly at the top of the Western Conference. Wembanyama scored 31 points, grabbed 13 rebounds, and made 4 blocks, marking his nineteenth consecutive game with over 25 points. The Spurs hold the top spot in the Western Conference with 30 wins out of 36 games.",
-        "time": "07:16",
-        "ts": 1798787781
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -1582,14 +1575,21 @@
         "text": "NetBlocks, the global internet access monitoring organization, reported an intensification of internet disruptions in Iran. According to this organization, the Islamic Republic authorities have cut off several of the last active communication networks in the country, further restricting citizens' ability to communicate and access information simultaneously with military attacks by the US and Israel on Iran.",
         "time": "07:01",
         "ts": 1798873281
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Ben Sabti, a researcher on Iran and Israel, said that the rise of Gadi Eisenkot has not changed Israel's goals regarding the Islamic Republic. He added that the number of missiles fired at Israel has decreased compared to previous rounds of the war.",
+        "time": "07:20",
+        "ts": 1798874448
       }
     ],
     "language": "en",
-    "packId": "20270102-85",
-    "sequence": 85,
+    "packId": "20270102-86",
+    "sequence": 86,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "07:05"
+    "updatedAt": "07:24"
   },
   "verified": true
 }
