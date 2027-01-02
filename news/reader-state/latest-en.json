@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-41 seq=41 exp=1798941832",
+      "advancedStatus": "pack_id=20270102-42 seq=42 exp=1798942069",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "02:03",
+      "lastChecked": "02:07",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 02:03",
+    "expiresAt": "2027-01-03 02:07",
     "items": [
       {
         "channel": "Iran International",
@@ -1386,14 +1386,21 @@
         "text": "According to a preliminary report, Donald Trump said the focus of the US military campaign in Iran may change. The original statement has not been independently verified.",
         "time": "02:02",
         "ts": 1798855363
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Prince Reza Pahlavi reacted on Saturday, 12 Dey, to the joint attacks by the US and Israel on the Islamic Republic, saying the only way to end this decades-long war is to end this regime. He added that this is possible by weakening the leadership of the Islamic Republic and its internal repression apparatus and empowering the people to return to the streets at the right time. He also called on the US and Israel to focus their actions on the government and its repression tools and urged tech companies and governments to restore free internet access in Iran.",
+        "time": "02:06",
+        "ts": 1798855607
       }
     ],
     "language": "en",
-    "packId": "20270102-41",
-    "sequence": 41,
+    "packId": "20270102-42",
+    "sequence": 42,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "02:03"
+    "updatedAt": "02:07"
   },
   "verified": true
 }
