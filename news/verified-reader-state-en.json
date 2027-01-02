@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-180 seq=180 exp=1798995708",
+      "advancedStatus": "pack_id=20270102-181 seq=181 exp=1798996477",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:01",
+      "lastChecked": "17:14",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 17:01",
+    "expiresAt": "2027-01-03 17:14",
     "items": [
-      {
-        "channel": "Vahid Online",
-        "language": "en",
-        "text": "Britain has become the second country in the world to implement the \"generational tobacco ban\" law. According to this law, individuals who turn 18 from January 1 of this year onwards will never be allowed to legally purchase cigarettes and other tobacco products. The UK government says the goal of this measure is to create a tobacco-free generation and protect future generations from cigarette addiction.",
-        "time": "17:05",
-        "ts": 1798823132
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "From the early days after the January 1404 killings, the debate was not only about the exact number of people killed in the streets. Reports from Time magazine and Iran International cited higher numbers of casualties, which shifted the focus of the discussion. The main questions shifted from why so many were killed to where these numbers came from and why they are not transparent.",
-        "time": "17:07",
-        "ts": 1798823238
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1652,14 +1638,21 @@
         "text": "This map shows the locations of airstrikes by the US and Israel on various parts of Iran on the 11th and 12th of Dey. This information is based on reports from Iranian citizens.",
         "time": "16:59",
         "ts": 1798909159
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "The Islamic Revolutionary Guard Corps claimed that in the sixth wave of the \"Fath al-Mobin\" operation, it targeted the British Akrotiri Air Base in Cyprus and the American military camp near Al-Kharj Air Base in Saudi Arabia. The IRGC Navy's public relations announced that it targeted the American destroyer USS Paul Hamilton 290 kilometers south of Chabahar port. No independent confirmation has yet been released by the US Central Command regarding the missile hit or possible damages.",
+        "time": "17:12",
+        "ts": 1798909945
       }
     ],
     "language": "en",
-    "packId": "20270102-180",
-    "sequence": 180,
+    "packId": "20270102-181",
+    "sequence": 181,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:01"
+    "updatedAt": "17:14"
   },
   "verified": true
 }
