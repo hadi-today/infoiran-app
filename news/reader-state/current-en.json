@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-99 seq=99 exp=1798966784",
+      "advancedStatus": "pack_id=20270102-101 seq=101 exp=1798967579",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "08:59",
+      "lastChecked": "09:12",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,29 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 08:59",
+    "expiresAt": "2027-01-03 09:12",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "A video received by Iran International shows graffiti of \"Long live the Shah\" in the city of Qom.",
-        "time": "09:02",
-        "ts": 1798794134
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Some Iran International viewers have reported severe internet disruptions, failure of VPNs, and ongoing security atmosphere in several cities. They have also reported the deployment of government forces and phone searches of citizens.",
-        "time": "09:03",
-        "ts": 1798794235
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mohammad Ali Jafari, commander of the Baqiyatallah headquarters, said they have planned to break the naval blockade and will carry out this action at the appropriate time. He added that actions against oil tankers illegally transporting oil continue.",
-        "time": "09:12",
-        "ts": 1798794756
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1575,14 +1554,28 @@
         "text": "Avigdor Lieberman, Israel's Defense Minister, said on Saturday, 12 Dey, that the time for talking is over and the time for action has come. He made these remarks after the start of a joint operation by the Israeli and US armies against the Islamic Republic. Lieberman stated the operation's goal is to remove what he called an existential threat to Israel and said Israel will not allow its enemies to gain power.",
         "time": "08:56",
         "ts": 1798880204
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Anwar Gargash, diplomatic advisor to the UAE president, said on Saturday, 12 Dey, that the Islamic Republic made \"another mistake\" by attacking the UAE, Gulf Arab countries, and Jordan, worsening its troubles and the regional crisis. He added that the people of the UAE are united in support of their leadership and that protecting the country, its security, and sovereignty is a priority. Gargash said everyone will protect their homeland together with strength, solidarity, and unwavering determination.",
+        "time": "09:03",
+        "ts": 1798880622
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The Israeli army stated that it targeted the leader of the Islamic Republic in Mashhad and is examining the results of the attack.",
+        "time": "09:10",
+        "ts": 1798881051
       }
     ],
     "language": "en",
-    "packId": "20270102-99",
-    "sequence": 99,
+    "packId": "20270102-101",
+    "sequence": 101,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "08:59"
+    "updatedAt": "09:12"
   },
   "verified": true
 }
