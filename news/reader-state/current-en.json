@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-147 seq=147 exp=1798985989",
+      "advancedStatus": "pack_id=20270102-148 seq=148 exp=1798986193",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:19",
+      "lastChecked": "14:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 14:19",
+    "expiresAt": "2027-01-03 14:23",
     "items": [
       {
         "channel": "Iran International",
@@ -1568,14 +1568,21 @@
         "text": "Citizens reported explosions or attacks in several Iranian cities on the afternoon of Saturday, 12 Dey. Explosions occurred around 17:00 in Tehran and Shiraz, with more than four strikes targeting Kharazi town in western Tehran. In Bandar Abbas, explosions happened on average every half hour from 12:30 to 17:30, and air defense activity was reported in Kermanshah.",
         "time": "14:16",
         "ts": 1798899362
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Abbas Araghchi, Iran's foreign minister, said he has not personally contacted Mojtaba Khamenei but is sure the Supreme Leader of the Islamic Republic is alive and well. He confirmed the deaths of Saeed Jalili and Ali Bagheri Kani in attacks by the US and Israel. Araghchi considered a US military victory over the Islamic Republic impossible and said the war must be resolved through negotiation.",
+        "time": "14:18",
+        "ts": 1798899509
       }
     ],
     "language": "en",
-    "packId": "20270102-147",
-    "sequence": 147,
+    "packId": "20270102-148",
+    "sequence": 148,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:19"
+    "updatedAt": "14:23"
   },
   "verified": true
 }
