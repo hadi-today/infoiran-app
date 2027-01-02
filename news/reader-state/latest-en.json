@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-06 seq=6 exp=1798934978",
+      "advancedStatus": "pack_id=20270102-07 seq=7 exp=1798935094",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:09",
+      "lastChecked": "00:11",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:09",
+    "expiresAt": "2027-01-03 00:11",
     "items": [
       {
         "channel": "Iran International",
@@ -1155,14 +1155,21 @@
         "text": "Preliminary reports received by InfoIran describe sounds in Dubai, UAE, attributed to air defence activity. These reports have not been independently verified.",
         "time": "00:09",
         "ts": 1798848577
+      },
+      {
+        "channel": "InfoIran",
+        "language": "en",
+        "text": "A preliminary report received by InfoIran indicates that warning sirens have sounded in Al-Kharj, Saudi Arabia. The report has not been independently verified.",
+        "time": "00:11",
+        "ts": 1798848693
       }
     ],
     "language": "en",
-    "packId": "20270102-06",
-    "sequence": 6,
+    "packId": "20270102-07",
+    "sequence": 7,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:09"
+    "updatedAt": "00:11"
   },
   "verified": true
 }
