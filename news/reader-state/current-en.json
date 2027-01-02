@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-121 seq=121 exp=1798974800",
+      "advancedStatus": "pack_id=20270102-122 seq=122 exp=1798975004",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:13",
+      "lastChecked": "11:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 11:13",
+    "expiresAt": "2027-01-03 11:16",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mohammad Javad Haj Ali Akbari, Tehran Friday prayer leader, likened immodesty and shamelessness to a dangerous virus and said this issue is an obstacle to achieving social justice. He added that the lack of modesty and shame exposes people to various material and spiritual oppressions and this matter is directly related to social justice.",
-        "time": "11:13",
-        "ts": 1798802013
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1561,14 +1554,21 @@
         "text": "The Israeli army account wrote about this video: the moment of destroying a launcher in western Iran and neutralizing a missile launch.",
         "time": "11:09",
         "ts": 1798888143
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "In a video received by Iran International, a citizen reported an explosion in Naz Fardis town and said a military center affiliated with the IRGC was targeted in the attack.",
+        "time": "11:14",
+        "ts": 1798888494
       }
     ],
     "language": "en",
-    "packId": "20270102-121",
-    "sequence": 121,
+    "packId": "20270102-122",
+    "sequence": 122,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:13"
+    "updatedAt": "11:16"
   },
   "verified": true
 }
