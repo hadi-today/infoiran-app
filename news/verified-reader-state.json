@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-27 seq=27 exp=1798939061",
+      "advancedStatus": "pack_id=20270102-28 seq=28 exp=1798939413",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:17",
+      "lastChecked": "01:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 01:17",
+    "expiresAt": "2027-01-03 01:23",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1106,13 +1106,19 @@
         "text": "گزارش اولیه دریافتی اینفوایران از حملاتی در مناطقی از استان سیستان و بلوچستان حکایت دارد. جزئیات این گزارش هنوز مستقلاً تأیید نشده است.",
         "time": "01:12",
         "ts": 1798852353
+      },
+      {
+        "channel": "اینفوایران",
+        "text": "در گزارشی اولیه به نقل از منابع داخل ایران، ادعا شده غلامحسین محسنی اژه‌ای، رئیس قوه قضائیه، کشته شده است. این ادعا هنوز تأیید رسمی یا مستقل ندارد.",
+        "time": "01:23",
+        "ts": 1798853013
       }
     ],
-    "packId": "20270102-27",
-    "sequence": 27,
+    "packId": "20270102-28",
+    "sequence": 28,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "01:17"
+    "updatedAt": "01:23"
   },
   "verified": true
 }
