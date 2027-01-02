@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-01 seq=1 exp=1798934521",
+      "advancedStatus": "pack_id=20270102-02 seq=2 exp=1798934582",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:02",
+      "lastChecked": "00:03",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:02",
+    "expiresAt": "2027-01-03 00:03",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -964,6 +964,12 @@
         "ts": 1798847714
       },
       {
+        "channel": "وحید آنلاین",
+        "text": "نت‌بلاکس گزارش داده است که داده‌های لحظه‌ای نشان می‌دهد هم‌زمان با حملات آمریکا و اسرائیل به ایران در چارچوب یک عملیات نظامی مشترک تازه، اینترنت در ایران تقریباً به‌طور کامل قطع شده است. این اقدام احتمالاً ارتباط مردم ایران با جهان خارج را تا حد زیادی قطع خواهد کرد.",
+        "time": "23:56",
+        "ts": 1798847799
+      },
+      {
         "channel": "ایران اینترنشنال",
         "text": "رسانه‌های داخلی از فعال‌شدن پدافند هوایی تهران و وقوع انفجارهای متعدد در شهرهای مختلف ایران خبر می‌دهند. از کرج، اصفهان و زنجان تا اهواز، ایلام، کرمانشاه و مشهد، صدای انفجار گزارش شده است.",
         "time": "23:57",
@@ -976,11 +982,11 @@
         "ts": 1798848121
       }
     ],
-    "packId": "20270102-01",
-    "sequence": 1,
+    "packId": "20270102-02",
+    "sequence": 2,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "00:02"
+    "updatedAt": "00:03"
   },
   "verified": true
 }
