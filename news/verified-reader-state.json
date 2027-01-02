@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-110 seq=110 exp=1798971800",
+      "advancedStatus": "pack_id=20270102-111 seq=111 exp=1798972002",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:23",
+      "lastChecked": "10:26",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 10:23",
+    "expiresAt": "2027-01-03 10:26",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1346,13 +1346,19 @@
         "text": "شورای امنیت ملی قبرس پس از شناسایی سه موشک جمهوری اسلامی بر فراز سوریه تشکیل جلسه داد. سامانه هشدار عمومی قبرس ساعت ۶:۲۷ صبح شنبه به وقت محلی فعال شد و ساعت ۶:۴۴ پایان وضعیت هشدار اعلام شد. هنوز مشخص نیست که آیا قبرس هدف این موشک‌ها بوده است یا نه و هشدار صرفا جنبه احتیاطی داشت.",
         "time": "10:12",
         "ts": 1798884772
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، برخاستن دود از حوالی شهرستان جم را نشان داد که به‌گفته او ناشی از حمله ظهر شنبه به پایگاه نظامی چمران است. در ویدیوی ارسالی دست‌کم دو بار صدای انفجار به گوش می‌رسد.",
+        "time": "10:23",
+        "ts": 1798885426
       }
     ],
-    "packId": "20270102-110",
-    "sequence": 110,
+    "packId": "20270102-111",
+    "sequence": 111,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "10:23"
+    "updatedAt": "10:26"
   },
   "verified": true
 }
