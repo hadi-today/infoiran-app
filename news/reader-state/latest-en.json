@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-65 seq=65 exp=1798947960",
+      "advancedStatus": "pack_id=20270102-66 seq=66 exp=1798948180",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "03:46",
+      "lastChecked": "03:49",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 03:46",
+    "expiresAt": "2027-01-03 03:49",
     "items": [
       {
         "channel": "Iran International",
@@ -1514,6 +1514,13 @@
         "ts": 1798860784
       },
       {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Media in Iran reported, quoting the Atomic Energy Organization, about an attack by the US and Israel on the Fordow nuclear site in Qom. The Atomic Energy Organization stated that inspections by the National Nuclear Safety Center indicate no risk of radiation contamination around the site.",
+        "time": "03:43",
+        "ts": 1798861397
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "Iranian media reported on Saturday, 12 Dey, that Ali Bagheri Kani, deputy secretary of the Supreme National Security Council of the Islamic Republic, was killed during joint US and Israeli attacks on Iran. Bagheri Kani was previously the political deputy of the Ministry of Foreign Affairs and a senior nuclear negotiator of the Islamic Republic. No further details have been released about the location and manner of his death.",
@@ -1529,11 +1536,11 @@
       }
     ],
     "language": "en",
-    "packId": "20270102-65",
-    "sequence": 65,
+    "packId": "20270102-66",
+    "sequence": 66,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "03:46"
+    "updatedAt": "03:49"
   },
   "verified": true
 }
