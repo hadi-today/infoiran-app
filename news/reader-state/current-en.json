@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-14 seq=14 exp=1798936773",
+      "advancedStatus": "pack_id=20270102-15 seq=15 exp=1798937023",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:39",
+      "lastChecked": "00:43",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:39",
+    "expiresAt": "2027-01-03 00:43",
     "items": [
       {
         "channel": "Iran International",
@@ -1197,14 +1197,21 @@
         "text": "Videos received by Iran International show smoke and fire from an explosion near Chitgar, Tehran on Saturday 12 Dey.",
         "time": "00:37",
         "ts": 1798850225
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "The New York Times reported on Saturday, 12 Dey, citing two senior Islamic Republic officials and a member of the IRGC, that the homes of Mohammad Reza Aref, Mohammad Bagher Ghalibaf, Gholamhossein Mohseni Ejei, and Eskandar Momeni were targeted in airstrikes on Tehran. These sources also reported that Mojtaba Khamenei's shelter in Mashhad was targeted and said Ahmad Vahidi, the IRGC commander-in-chief, was with him during the attack. No information about the status of these officials has been released yet.",
+        "time": "00:41",
+        "ts": 1798850468
       }
     ],
     "language": "en",
-    "packId": "20270102-14",
-    "sequence": 14,
+    "packId": "20270102-15",
+    "sequence": 15,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:39"
+    "updatedAt": "00:43"
   },
   "verified": true
 }
