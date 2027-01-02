@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-171 seq=171 exp=1798992194",
+      "advancedStatus": "pack_id=20270102-172 seq=172 exp=1798992414",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:03",
+      "lastChecked": "16:06",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 16:03",
+    "expiresAt": "2027-01-03 16:06",
     "items": [
       {
         "channel": "Iran International",
@@ -1631,14 +1631,21 @@
         "text": "A citizen sent a video to Iran International showing a white smoke trail in the sky of Shiraz and said that a missile was launched from this city on Saturday afternoon.",
         "time": "16:02",
         "ts": 1798905732
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Emmanuel Macron, President of France, announced that following attacks by the Islamic Republic that have also put Cyprus at risk, he has ordered the deployment of the air defense frigate \"Forbin\" to help protect Cyprus and Europe. Macron wrote on Saturday 12 Dey on X that after talks with Nikos Christodoulides, President of Cyprus, he issued this order and the Forbin frigate is to be sent to the region to assist in defending the country. He called the Islamic Republic's attacks on Cyprus \"unacceptable\" and said military attacks in the Middle East threaten the security of the entire region.",
+        "time": "16:04",
+        "ts": 1798905887
       }
     ],
     "language": "en",
-    "packId": "20270102-171",
-    "sequence": 171,
+    "packId": "20270102-172",
+    "sequence": 172,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:03"
+    "updatedAt": "16:06"
   },
   "verified": true
 }
