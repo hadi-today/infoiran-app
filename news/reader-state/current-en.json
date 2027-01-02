@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-183 seq=183 exp=1798996671",
+      "advancedStatus": "pack_id=20270102-184 seq=184 exp=1798997430",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "17:17",
+      "lastChecked": "17:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 17:17",
+    "expiresAt": "2027-01-03 17:30",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Declassified documents from US intelligence agencies provided by the White House to Reuters show that Cuba and Nicaragua rely on China to develop their drone programs and seek specialized parts, training, and technical support from Russia.",
-        "time": "17:23",
-        "ts": 1798824222
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1652,14 +1645,21 @@
         "text": "Iranian media reported on Saturday 12 Dey 1405 that Ahmad Abdollahzadeh, deputy of intelligence and security of the General Staff of the Armed Forces of the Islamic Republic, was killed along with his family members in an attack by the US and Israel.",
         "time": "17:14",
         "ts": 1798910048
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Benjamin Netanyahu, former Prime Minister of Israel, announced on Saturday, 12 Dey, that the current military operation against Iran is the result of months of planning and cooperation with Donald Trump. He said that two previous joint wars by the US and Israel removed the immediate threat of Iran obtaining nuclear weapons. Netanyahu added that the Iranian regime has reached the weakest position in its history.",
+        "time": "17:28",
+        "ts": 1798910880
       }
     ],
     "language": "en",
-    "packId": "20270102-183",
-    "sequence": 183,
+    "packId": "20270102-184",
+    "sequence": 184,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "17:17"
+    "updatedAt": "17:30"
   },
   "verified": true
 }
