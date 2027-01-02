@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-177 seq=177 exp=1798993070",
+      "advancedStatus": "pack_id=20270102-178 seq=178 exp=1798993613",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:17",
+      "lastChecked": "16:26",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 16:17",
+    "expiresAt": "2027-01-03 16:26",
     "items": [
       {
         "channel": "Iran International",
@@ -1652,14 +1652,21 @@
         "text": "John Ratcliffe, head of the US Central Intelligence Agency (CIA), said the Islamic Republic has a long history of negotiating in bad faith and has tried to buy time for continuing its destructive and terrorist activities by misleading negotiation parties. He said the Islamic Republic should not have interpreted US goodwill in diplomacy as a sign of weakness and is now facing the consequences of its miscalculation. Ratcliffe also said that according to US assessments, the Islamic Republic is determined to rebuild its nuclear weapons program and related facilities.",
         "time": "16:15",
         "ts": 1798906535
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "A video published on social media on Saturday, 12 Dey, shows a long line of cars waiting for gasoline in Tehran.",
+        "time": "16:24",
+        "ts": 1798907060
       }
     ],
     "language": "en",
-    "packId": "20270102-177",
-    "sequence": 177,
+    "packId": "20270102-178",
+    "sequence": 178,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:17"
+    "updatedAt": "16:26"
   },
   "verified": true
 }
