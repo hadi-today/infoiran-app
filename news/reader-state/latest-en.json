@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-47 seq=47 exp=1798943407",
+      "advancedStatus": "pack_id=20270102-48 seq=48 exp=1798943615",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "02:30",
+      "lastChecked": "02:33",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 02:30",
+    "expiresAt": "2027-01-03 02:33",
     "items": [
       {
         "channel": "Iran International",
@@ -1407,14 +1407,21 @@
         "text": "According to a report attributed to Raja News, Ali Bagheri Kani, a deputy secretary of Iran’s Supreme National Security Council, has been killed in US-Israeli strikes. The original report and his death have not been independently confirmed.",
         "time": "02:30",
         "ts": 1798857006
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Donald Trump said the US targeted a location believed to host a meeting with the leader of the Islamic Republic and the commander of the Islamic Revolutionary Guard Corps. He stated the chance of both being killed is \"50-50, maybe 70-30.\" Trump added that we might know within 24 or 48 hours and said he will be informed when \"a body is recovered.\"",
+        "time": "02:32",
+        "ts": 1798857172
       }
     ],
     "language": "en",
-    "packId": "20270102-47",
-    "sequence": 47,
+    "packId": "20270102-48",
+    "sequence": 48,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "02:30"
+    "updatedAt": "02:33"
   },
   "verified": true
 }
