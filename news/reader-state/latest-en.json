@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-122 seq=122 exp=1798975004",
+      "advancedStatus": "pack_id=20270102-123 seq=123 exp=1798975396",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "11:16",
+      "lastChecked": "11:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 11:16",
+    "expiresAt": "2027-01-03 11:23",
     "items": [
       {
         "channel": "Iran International",
@@ -1561,14 +1561,21 @@
         "text": "In a video received by Iran International, a citizen reported an explosion in Naz Fardis town and said a military center affiliated with the IRGC was targeted in the attack.",
         "time": "11:14",
         "ts": 1798888494
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "IRIB news agency reported on the afternoon of Saturday, 12 Dey, about a renewed attack on the Natanz nuclear facilities in central Iran. The Israeli army announced it is carrying out a large-scale attack on the uranium enrichment facilities of the Islamic Republic in Natanz. The Israeli army said the Islamic Republic has secretly tried to restore its enrichment capabilities at this site since the \"Lion's Dawn\" operation.",
+        "time": "11:21",
+        "ts": 1798888879
       }
     ],
     "language": "en",
-    "packId": "20270102-122",
-    "sequence": 122,
+    "packId": "20270102-123",
+    "sequence": 123,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "11:16"
+    "updatedAt": "11:23"
   },
   "verified": true
 }
