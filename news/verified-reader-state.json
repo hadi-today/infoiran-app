@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-20 seq=20 exp=1798938104",
+      "advancedStatus": "pack_id=20270102-21 seq=21 exp=1798938281",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:01",
+      "lastChecked": "01:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 01:01",
+    "expiresAt": "2027-01-03 01:04",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1060,17 +1060,23 @@
         "ts": 1798851574
       },
       {
+        "channel": "ایران اینترنشنال",
+        "text": "تصاویر منتشرشده در بامداد شنبه ۱۲ دی نشان می‌دهند پدافند هوایی اسرائیل در پی حمله موشکی جمهوری اسلامی، برای رهگیری موشک‌ها در آسمان شهر قدیم اورشلیم فعال شده است و موشک‌ها را در نزدیکی مسجدالاقصی رهگیری می‌کند.",
+        "time": "01:00",
+        "ts": 1798851658
+      },
+      {
         "channel": "اینفوایران",
         "text": "در جمع‌بندی گزارش‌های اولیه دریافتی اینفوایران، نام ۲۶ شهر ایران در گزارش‌های مربوط به حملات یا انفجارها آمده است، از جمله تهران، مشهد، اصفهان، قم، تبریز، ارومیه، شیراز و کرج. وقوع حمله در همه این شهرها هنوز مستقلاً تأیید نشده است.",
         "time": "01:01",
         "ts": 1798851704
       }
     ],
-    "packId": "20270102-20",
-    "sequence": 20,
+    "packId": "20270102-21",
+    "sequence": 21,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "01:01"
+    "updatedAt": "01:04"
   },
   "verified": true
 }
