@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-79 seq=79 exp=1798955992",
+      "advancedStatus": "pack_id=20270102-80 seq=80 exp=1798956957",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "05:59",
+      "lastChecked": "06:15",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 05:59",
+    "expiresAt": "2027-01-03 06:15",
     "items": [
       {
         "channel": "Iran International",
@@ -1561,14 +1561,21 @@
         "text": "The Islamic Revolutionary Guard Corps announced that in last night's attacks by the US and Israel, several civilian scientific and political figures as well as civilian infrastructure including bridges and power stations were targeted. The corps stated that from 17:00 on Saturday 12 Dey, docking of oil tankers at oil terminals in the Persian Gulf and the Sea of Oman is prohibited. The corps threatened that any oil terminal violating this order will be a legitimate target and that the next response to continued attacks on infrastructure and figures will be directed at infrastructure.",
         "time": "05:56",
         "ts": 1798869404
+      },
+      {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Clayton, the US Director of National Intelligence, and Ratcliffe, the CIA Director, stated in a joint statement that Iran has accelerated the development of warhead caps containing chemical weapons for delivering chemical agents since November 2026. Iran aims to build missiles within months that can deliver these warheads to targets.",
+        "time": "06:15",
+        "ts": 1798870510
       }
     ],
     "language": "en",
-    "packId": "20270102-79",
-    "sequence": 79,
+    "packId": "20270102-80",
+    "sequence": 80,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "05:59"
+    "updatedAt": "06:15"
   },
   "verified": true
 }
