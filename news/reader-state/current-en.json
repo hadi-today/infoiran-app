@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-148 seq=148 exp=1798986193",
+      "advancedStatus": "pack_id=20270102-149 seq=149 exp=1798986597",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:23",
+      "lastChecked": "14:29",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 14:23",
+    "expiresAt": "2027-01-03 14:29",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "The commander of Tehran's IRGC announced security measures and a four-day drill in the capital's squares ahead of the anniversary of the Dey massacre. At the same time, citizens reported a security atmosphere in cemeteries and house arrest of some families of the disappeared. An interview was conducted with Mehdi Tajik, a member of the Iran International editorial team.",
-        "time": "14:24",
-        "ts": 1798813466
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1575,14 +1568,21 @@
         "text": "Abbas Araghchi, Iran's foreign minister, said he has not personally contacted Mojtaba Khamenei but is sure the Supreme Leader of the Islamic Republic is alive and well. He confirmed the deaths of Saeed Jalili and Ali Bagheri Kani in attacks by the US and Israel. Araghchi considered a US military victory over the Islamic Republic impossible and said the war must be resolved through negotiation.",
         "time": "14:18",
         "ts": 1798899509
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Reports and citizens' accounts indicate that internet access in Iran, which was already disrupted, has been further disrupted by the Islamic Republic authorities with the start of a new phase of the war. Citizens report internet outages in dozens of cities.",
+        "time": "14:27",
+        "ts": 1798900078
       }
     ],
     "language": "en",
-    "packId": "20270102-148",
-    "sequence": 148,
+    "packId": "20270102-149",
+    "sequence": 149,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:23"
+    "updatedAt": "14:29"
   },
   "verified": true
 }
