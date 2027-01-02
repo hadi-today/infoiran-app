@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-42 seq=42 exp=1798942069",
+      "advancedStatus": "pack_id=20270102-43 seq=43 exp=1798942340",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "02:07",
+      "lastChecked": "02:12",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 02:07",
+    "expiresAt": "2027-01-03 02:12",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Fox News reported on Friday, January 1, 2027, citing informed officials that the US government is actively preparing for a possible military operation against Iran. Participants in the Wednesday meeting discussed the need to be ready to resume attacks on Iran, but the US president has not yet made a final decision. Trump also emphasized in an interview with Axios on Thursday that he has not yet decided on new attacks against Iran.",
-        "time": "02:08",
-        "ts": 1798769336
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1393,14 +1386,21 @@
         "text": "Prince Reza Pahlavi reacted on Saturday, 12 Dey, to the joint attacks by the US and Israel on the Islamic Republic, saying the only way to end this decades-long war is to end this regime. He added that this is possible by weakening the leadership of the Islamic Republic and its internal repression apparatus and empowering the people to return to the streets at the right time. He also called on the US and Israel to focus their actions on the government and its repression tools and urged tech companies and governments to restore free internet access in Iran.",
         "time": "02:06",
         "ts": 1798855607
+      },
+      {
+        "channel": "InfoIran",
+        "language": "en",
+        "text": "A preliminary report received by InfoIran indicates that explosions have been heard in Zanjan, Iran. The report has not been independently verified.",
+        "time": "02:12",
+        "ts": 1798855940
       }
     ],
     "language": "en",
-    "packId": "20270102-42",
-    "sequence": 42,
+    "packId": "20270102-43",
+    "sequence": 43,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "02:07"
+    "updatedAt": "02:12"
   },
   "verified": true
 }
