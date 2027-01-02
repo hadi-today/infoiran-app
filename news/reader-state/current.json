@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-34 seq=34 exp=1798940478",
+      "advancedStatus": "pack_id=20270102-35 seq=35 exp=1798940781",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:41",
+      "lastChecked": "01:46",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 01:41",
+    "expiresAt": "2027-01-03 01:46",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1148,13 +1148,19 @@
         "text": "بنا بر گزارش کانال «راه دیالمه» که گفته می‌شود وابسته به امیرحسین ثابتی از نزدیکان سعید جلیلی است، سعید جلیلی به همراه خانواده‌اش کشته شده است.",
         "time": "01:39",
         "ts": 1798853951
+      },
+      {
+        "channel": "اینفوایران",
+        "text": "بر اساس گزارشی دریافتی اینفوایران که به صداوسیما نسبت داده شده، کشته‌شدن سعید جلیلی و اعضایی از خانواده‌اش اعلام شده است. اصل اعلامیه منتسب به صداوسیما هنوز مستقلاً بررسی و تأیید نشده است.",
+        "time": "01:46",
+        "ts": 1798854381
       }
     ],
-    "packId": "20270102-34",
-    "sequence": 34,
+    "packId": "20270102-35",
+    "sequence": 35,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "01:41"
+    "updatedAt": "01:46"
   },
   "verified": true
 }
