@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-179 seq=179 exp=1798994181",
+      "advancedStatus": "pack_id=20270102-180 seq=180 exp=1798995708",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "16:36",
+      "lastChecked": "17:01",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 16:36",
+    "expiresAt": "2027-01-03 17:01",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Fars News Agency reported that a helicopter went missing in the difficult-to-access areas of Mehriz in Yazd province. Rescue teams are searching for it. No further details have been released at the time of this report.",
-        "time": "16:47",
-        "ts": 1798822048
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Mohammad Hossein Kabadi, deputy operations head of the Red Crescent Rescue Organization, reported the crash of a helicopter in Yazd province and said the nature of the helicopter and the people on board are still unknown and the operation has just started. He added that communication with the team dispatched to the accident site is not possible and details will be announced shortly. Fars News Agency also reported the disappearance of a helicopter in the difficult-to-access areas of Mehriz in Yazd province and stated that rescue teams are searching.",
-        "time": "16:58",
-        "ts": 1798822739
-      },
       {
         "channel": "Vahid Online",
         "language": "en",
@@ -1659,14 +1645,21 @@
         "text": "The UK Maritime Trade Operations announced that a tanker near the port of Fujairah, UAE, was targeted by three unidentified projectiles and caught fire. The incident occurred at 10 AM GMT and the fire has been contained. All crew members are safe and no environmental pollution has been reported.",
         "time": "16:33",
         "ts": 1798907584
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "This map shows the locations of airstrikes by the US and Israel on various parts of Iran on the 11th and 12th of Dey. This information is based on reports from Iranian citizens.",
+        "time": "16:59",
+        "ts": 1798909159
       }
     ],
     "language": "en",
-    "packId": "20270102-179",
-    "sequence": 179,
+    "packId": "20270102-180",
+    "sequence": 180,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "16:36"
+    "updatedAt": "17:01"
   },
   "verified": true
 }
