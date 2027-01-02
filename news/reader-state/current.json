@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-04 seq=4 exp=1798934838",
+      "advancedStatus": "pack_id=20270102-05 seq=5 exp=1798934954",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:07",
+      "lastChecked": "00:09",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:07",
+    "expiresAt": "2027-01-03 00:09",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -980,13 +980,19 @@
         "text": "اکسیوس، شنبه ۱۲ دی، به نقل از سه منبع مطلع گزارش داد اسرائیل در جریان حملات جدید به ایران، برای کشتن مجتبی خامنه‌ای، رهبر جمهوری اسلامی، در شهر مشهد تلاش کرده است. اکسیوس این اقدام را نشانه تشدید چشمگیر جنگ دانست و نوشت حملات مشترک آمریکا و اسرائیل به زیرساخت‌های هسته‌ای و انرژی ایران محدود نمی‌شود. هنوز اطلاعاتی درباره نتیجه این حمله و وضعیت مجتبی خامنه‌ای منتشر نشده است.",
         "time": "00:02",
         "ts": 1798848155
+      },
+      {
+        "channel": "اینفوایران",
+        "text": "گزارش‌های اولیه دریافتی اینفوایران از انفجارهای شدید در محدوده مهرآباد و اندیشه تهران حکایت دارند. این گزارش‌ها هنوز مستقلاً تأیید نشده‌اند.",
+        "time": "00:09",
+        "ts": 1798848554
       }
     ],
-    "packId": "20270102-04",
-    "sequence": 4,
+    "packId": "20270102-05",
+    "sequence": 5,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "00:07"
+    "updatedAt": "00:09"
   },
   "verified": true
 }
