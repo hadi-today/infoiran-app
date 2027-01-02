@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-33 seq=33 exp=1798940251",
+      "advancedStatus": "pack_id=20270102-34 seq=34 exp=1798940478",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:37",
+      "lastChecked": "01:41",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 01:37",
+    "expiresAt": "2027-01-03 01:41",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1142,13 +1142,19 @@
         "text": "گزارش اولیه دریافتی اینفوایران از حملاتی به کویت و اسرائیل حکایت دارد. جزئیات این گزارش هنوز مستقلاً تأیید نشده است.",
         "time": "01:37",
         "ts": 1798853835
+      },
+      {
+        "channel": "وحید آنلاین",
+        "text": "بنا بر گزارش کانال «راه دیالمه» که گفته می‌شود وابسته به امیرحسین ثابتی از نزدیکان سعید جلیلی است، سعید جلیلی به همراه خانواده‌اش کشته شده است.",
+        "time": "01:39",
+        "ts": 1798853951
       }
     ],
-    "packId": "20270102-33",
-    "sequence": 33,
+    "packId": "20270102-34",
+    "sequence": 34,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "01:37"
+    "updatedAt": "01:41"
   },
   "verified": true
 }
