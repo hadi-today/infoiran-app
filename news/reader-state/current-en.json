@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-15 seq=15 exp=1798937023",
+      "advancedStatus": "pack_id=20270102-16 seq=16 exp=1798937269",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:43",
+      "lastChecked": "00:47",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:43",
+    "expiresAt": "2027-01-03 00:47",
     "items": [
       {
         "channel": "Iran International",
@@ -1204,14 +1204,21 @@
         "text": "The New York Times reported on Saturday, 12 Dey, citing two senior Islamic Republic officials and a member of the IRGC, that the homes of Mohammad Reza Aref, Mohammad Bagher Ghalibaf, Gholamhossein Mohseni Ejei, and Eskandar Momeni were targeted in airstrikes on Tehran. These sources also reported that Mojtaba Khamenei's shelter in Mashhad was targeted and said Ahmad Vahidi, the IRGC commander-in-chief, was with him during the attack. No information about the status of these officials has been released yet.",
         "time": "00:41",
         "ts": 1798850468
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Mohammad Al-Momani, Jordan's Minister of State for Communications, announced that missiles have entered the country's airspace and the armed forces are confronting them. He said Jordan does not allow any party to violate its airspace and that sky monitoring, tracking airspace violations, and assessing the situation continue. Al-Momani added that further details and developments will be released in official statements and urged people to follow instructions and get news from official sources.",
+        "time": "00:44",
+        "ts": 1798850649
       }
     ],
     "language": "en",
-    "packId": "20270102-15",
-    "sequence": 15,
+    "packId": "20270102-16",
+    "sequence": 16,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:43"
+    "updatedAt": "00:47"
   },
   "verified": true
 }
