@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-13 seq=13 exp=1798936515",
+      "advancedStatus": "pack_id=20270102-14 seq=14 exp=1798936773",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:35",
+      "lastChecked": "00:39",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:35",
+    "expiresAt": "2027-01-03 00:39",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1022,13 +1022,19 @@
         "text": "گزارش‌های اولیه دریافتی اینفوایران از شنیده‌شدن انفجارهای شدید دیگری در تهران حکایت دارند. جزئیات و صحت این گزارش‌ها هنوز مستقلاً تأیید نشده‌اند.",
         "time": "00:35",
         "ts": 1798850114
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "ویدیوهای رسیده به ایران‌اینترنشنال دود و آتش برخاسته از انفجار را در حوالی چیتگر تهران در شنبه ۱۲ دی نشان می‌دهد.",
+        "time": "00:37",
+        "ts": 1798850225
       }
     ],
-    "packId": "20270102-13",
-    "sequence": 13,
+    "packId": "20270102-14",
+    "sequence": 14,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "00:35"
+    "updatedAt": "00:39"
   },
   "verified": true
 }
