@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-10 seq=10 exp=1798935554",
+      "advancedStatus": "pack_id=20270102-11 seq=11 exp=1798935803",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:19",
+      "lastChecked": "00:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:19",
+    "expiresAt": "2027-01-03 00:23",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1000,6 +1000,12 @@
         "ts": 1798848863
       },
       {
+        "channel": "وحید آنلاین",
+        "text": "پنج منبع آگاه به سی‌ان‌ان گفتند انتظار می‌رود حملات نظامی مشترک آمریکا و اسرائیل به ایران عملیاتی مستمر باشد که چندین روز ادامه خواهد داشت. یکی از این منابع این عملیات را ازسرگیری «گسترده‌مقیاس» عملیات نظامی توصیف کرد. یک منبع اسرائیلی آگاه از برنامه‌ریزی این عملیات گفت انتظار می‌رود این حملات بین سه تا هفت روز ادامه داشته باشد.",
+        "time": "00:14",
+        "ts": 1798848895
+      },
+      {
         "channel": "ایران اینترنشنال",
         "text": "ارتش اسرائیل شنبه ۱۲ دی در اطلاعیه‌ای تازه اعلام کرد موشک‌هایی از ایران به سوی اسرائیل شلیک شده‌اند و سامانه‌های پدافند هوایی برای رهگیری آن‌ها فعال شده‌اند.",
         "time": "00:16",
@@ -1012,11 +1018,11 @@
         "ts": 1798849075
       }
     ],
-    "packId": "20270102-10",
-    "sequence": 10,
+    "packId": "20270102-11",
+    "sequence": 11,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "00:19"
+    "updatedAt": "00:23"
   },
   "verified": true
 }
