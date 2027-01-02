@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-10 seq=10 exp=1798935554",
+      "advancedStatus": "pack_id=20270102-11 seq=11 exp=1798935803",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:19",
+      "lastChecked": "00:23",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:19",
+    "expiresAt": "2027-01-03 00:23",
     "items": [
       {
         "channel": "Iran International",
@@ -1164,6 +1164,13 @@
         "ts": 1798848863
       },
       {
+        "channel": "Vahid Online",
+        "language": "en",
+        "text": "Five informed sources told CNN that the joint military attacks by the US and Israel on Iran are expected to be a continuous operation lasting several days. One of these sources described the operation as a resumption of a \"large-scale\" military operation. An Israeli source familiar with the planning of this operation said the attacks are expected to last between three to seven days.",
+        "time": "00:14",
+        "ts": 1798848895
+      },
+      {
         "channel": "Iran International",
         "language": "en",
         "text": "The Israeli army announced on Saturday, 12 Dey, that missiles were fired from Iran towards Israel and air defense systems were activated to intercept them.",
@@ -1179,11 +1186,11 @@
       }
     ],
     "language": "en",
-    "packId": "20270102-10",
-    "sequence": 10,
+    "packId": "20270102-11",
+    "sequence": 11,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "00:19"
+    "updatedAt": "00:23"
   },
   "verified": true
 }
