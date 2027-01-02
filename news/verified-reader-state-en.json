@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-74 seq=74 exp=1798952068",
+      "advancedStatus": "pack_id=20270102-75 seq=75 exp=1798952275",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "04:54",
+      "lastChecked": "04:57",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 04:54",
+    "expiresAt": "2027-01-03 04:57",
     "items": [
       {
         "channel": "Iran International",
@@ -1540,14 +1540,21 @@
         "text": "Bijan Kian, a national security expert, said the killing of Ali Khamenei weakened the cohesion and concentration of power in the Islamic Republic. He said the US and Israel are creating the conditions for the Iranian people to end this regime, but they do not accept responsibility for changing the government.",
         "time": "04:52",
         "ts": 1798865529
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Jamshid Barzegar, journalist and political analyst, said the extent of the attacks could severely reduce the Islamic Republic's offensive capability. According to him, the goal of the US and Israel is not necessarily the overthrow of the Islamic Republic but possibly the defeat of the government and forcing it to accept US conditions.",
+        "time": "04:57",
+        "ts": 1798865825
       }
     ],
     "language": "en",
-    "packId": "20270102-74",
-    "sequence": 74,
+    "packId": "20270102-75",
+    "sequence": 75,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "04:54"
+    "updatedAt": "04:57"
   },
   "verified": true
 }
