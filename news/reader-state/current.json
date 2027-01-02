@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-28 seq=28 exp=1798939413",
+      "advancedStatus": "pack_id=20270102-29 seq=29 exp=1798939817",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "01:23",
+      "lastChecked": "01:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 01:23",
+    "expiresAt": "2027-01-03 01:30",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1112,13 +1112,19 @@
         "text": "در گزارشی اولیه به نقل از منابع داخل ایران، ادعا شده غلامحسین محسنی اژه‌ای، رئیس قوه قضائیه، کشته شده است. این ادعا هنوز تأیید رسمی یا مستقل ندارد.",
         "time": "01:23",
         "ts": 1798853013
+      },
+      {
+        "channel": "اینفوایران",
+        "text": "گزارش اولیه دریافتی اینفوایران از قطع برق در نطنز و اردستان پس از حملات آمریکا و اسرائیل حکایت دارد. علت و گستره قطعی برق هنوز مستقلاً تأیید نشده است.",
+        "time": "01:30",
+        "ts": 1798853416
       }
     ],
-    "packId": "20270102-28",
-    "sequence": 28,
+    "packId": "20270102-29",
+    "sequence": 29,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "01:23"
+    "updatedAt": "01:30"
   },
   "verified": true
 }
