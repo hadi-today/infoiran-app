@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-12 seq=12 exp=1798936020",
+      "advancedStatus": "pack_id=20270102-13 seq=13 exp=1798936515",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "00:27",
+      "lastChecked": "00:35",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 00:27",
+    "expiresAt": "2027-01-03 00:35",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1016,13 +1016,19 @@
         "text": "بر اساس گزارشی منتسب به جماران، گادی آیزنکوت، نخست‌وزیر اسرائیل، گفته است هدف اعلام‌شده عملیات، تضعیف چشمگیر و پایدار توانایی‌های هسته‌ای و نظامی ایران است. متن اصلی این اظهارات هنوز مستقلاً بررسی نشده است.",
         "time": "00:27",
         "ts": 1798849620
+      },
+      {
+        "channel": "اینفوایران",
+        "text": "گزارش‌های اولیه دریافتی اینفوایران از شنیده‌شدن انفجارهای شدید دیگری در تهران حکایت دارند. جزئیات و صحت این گزارش‌ها هنوز مستقلاً تأیید نشده‌اند.",
+        "time": "00:35",
+        "ts": 1798850114
       }
     ],
-    "packId": "20270102-12",
-    "sequence": 12,
+    "packId": "20270102-13",
+    "sequence": 13,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "00:27"
+    "updatedAt": "00:35"
   },
   "verified": true
 }
