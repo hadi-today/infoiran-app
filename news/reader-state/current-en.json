@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-145 seq=145 exp=1798985765",
+      "advancedStatus": "pack_id=20270102-146 seq=146 exp=1798985982",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "14:16",
+      "lastChecked": "14:19",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 14:16",
+    "expiresAt": "2027-01-03 14:19",
     "items": [
       {
         "channel": "Iran International",
@@ -1554,14 +1554,21 @@
         "text": "CENTCOM posts that American forces are neutralizing threats from Iran's Islamic Revolutionary Guard Corps during the resumption of the \"Epic Fury\" operation.",
         "time": "14:14",
         "ts": 1798899259
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Avigdor Lieberman, Israel's defense minister, announced that Israel and the United States have achieved important strategic gains in the early stages of a military operation against the Islamic Republic, with full details to be revealed in the coming days. Lieberman expressed gratitude for the cooperation between the US and Israeli armed forces and thanked Donald Trump and Pete Hegseth for their support and military cooperation. He stated that the operation is not yet complete and the final assessment of achievements will be made after the mission is finished.",
+        "time": "14:15",
+        "ts": 1798899344
       }
     ],
     "language": "en",
-    "packId": "20270102-145",
-    "sequence": 145,
+    "packId": "20270102-146",
+    "sequence": 146,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "14:16"
+    "updatedAt": "14:19"
   },
   "verified": true
 }
