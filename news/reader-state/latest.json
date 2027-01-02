@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-101 seq=101 exp=1798967579",
+      "advancedStatus": "pack_id=20270102-102 seq=102 exp=1798967792",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:12",
+      "lastChecked": "09:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 09:12",
+    "expiresAt": "2027-01-03 09:16",
     "items": [
       {
         "channel": "ایران اینترنشنال",
@@ -1346,13 +1346,19 @@
         "text": "ارتش اسرائیل اعلام کرد که رهبر جمهوری اسلامی را در مشهد هدف قرار داده است و در حال بررسی نتایج این حمله می‌باشد.",
         "time": "09:10",
         "ts": 1798881051
+      },
+      {
+        "channel": "ایران اینترنشنال",
+        "text": "سیمایی، وزیر علوم، تحقیقات و فناوری جمهوری اسلامی، در بیانیه‌ای شنبه ۱۲ دی اعلام کرد کامران دانشجو، وزیر پیشین علوم، تحقیقات و فناوری، به همراه خانواده‌اش در حمله آمریکا و اسرائیل کشته شده است. وزارت خارجه آمریکا در اسفند ۱۳۹۸ او را به‌عنوان مدیر پروژه ۱۱۱ «طرح آماد» معرفی کرد که برنامه مخفیانه ساخت سلاح هسته‌ای جمهوری اسلامی بود.",
+        "time": "09:13",
+        "ts": 1798881185
       }
     ],
-    "packId": "20270102-101",
-    "sequence": 101,
+    "packId": "20270102-102",
+    "sequence": 102,
     "source": "GitHub static mirror",
     "status": "Verified backend pack",
-    "updatedAt": "09:12"
+    "updatedAt": "09:16"
   },
   "verified": true
 }
