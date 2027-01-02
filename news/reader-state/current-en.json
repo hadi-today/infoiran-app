@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-107 seq=107 exp=1798970450",
+      "advancedStatus": "pack_id=20270102-108 seq=108 exp=1798970645",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "10:00",
+      "lastChecked": "10:04",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,22 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 10:00",
+    "expiresAt": "2027-01-03 10:04",
     "items": [
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "It was reported from Mashhad that since Thursday 10 Dey the city has become highly securitized and Behesht Reza is filled with security forces and armored vehicles. In Kashan, armed police relief units and Basij forces were present in Kamal-ol-Molk Square. In Isfahan, suppressive security forces have been stationed at the entrance of Baghr Rizvan and the city atmosphere has become very securitized.",
-        "time": "10:01",
-        "ts": 1798797679
-      },
-      {
-        "channel": "Iran International",
-        "language": "en",
-        "text": "Esteghlal club announced it has reached a preliminary agreement with Sardar Azmoun, the Iranian national football team striker, and Shabab Al-Ahli club of the UAE. Mostafa Motedine, Esteghlal's CEO, traveled to the UAE and negotiated with Azmoun and Shabab Al-Ahli officials about the transfer conditions. Negotiations to finalize the transfer continue, and if remaining issues are resolved, Azmoun's joining Esteghlal will enter the final stage.",
-        "time": "10:01",
-        "ts": 1798797686
-      },
       {
         "channel": "HRANA",
         "language": "en",
@@ -1575,14 +1561,21 @@
         "text": "Simultaneous with the continuation of attacks by the US and Israel on Iran, political and media reactions in Europe and US intelligence documents about activities attributed to the Islamic Republic in this continent have been examined.",
         "time": "09:58",
         "ts": 1798883936
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Videos published on social media show the condition of the Shazand Arak petrochemical plant after the airstrike on Saturday.",
+        "time": "10:02",
+        "ts": 1798884132
       }
     ],
     "language": "en",
-    "packId": "20270102-107",
-    "sequence": 107,
+    "packId": "20270102-108",
+    "sequence": 108,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "10:00"
+    "updatedAt": "10:04"
   },
   "verified": true
 }
