@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-101 seq=101 exp=1798967579",
+      "advancedStatus": "pack_id=20270102-102 seq=102 exp=1798967792",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "09:12",
+      "lastChecked": "09:16",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,7 +13,7 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 09:12",
+    "expiresAt": "2027-01-03 09:16",
     "items": [
       {
         "channel": "Iran International",
@@ -1568,14 +1568,21 @@
         "text": "The Israeli army stated that it targeted the leader of the Islamic Republic in Mashhad and is examining the results of the attack.",
         "time": "09:10",
         "ts": 1798881051
+      },
+      {
+        "channel": "Iran International",
+        "language": "en",
+        "text": "Simayi, the Minister of Science, Research and Technology of the Islamic Republic, announced in a statement on Saturday, 12 Dey that Kamran Daneshjoo, former Minister of Science, Research and Technology, was killed along with his family in an attack by the US and Israel. The US State Department introduced him in Esfand 1398 as the director of Project 111 'Amad Plan,' a secret program for developing nuclear weapons in the Islamic Republic.",
+        "time": "09:13",
+        "ts": 1798881185
       }
     ],
     "language": "en",
-    "packId": "20270102-101",
-    "sequence": 101,
+    "packId": "20270102-102",
+    "sequence": 102,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "09:12"
+    "updatedAt": "09:16"
   },
   "verified": true
 }
