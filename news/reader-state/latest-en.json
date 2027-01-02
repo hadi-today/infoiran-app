@@ -1,11 +1,11 @@
 {
   "diagnostics": [
     {
-      "advancedStatus": "pack_id=20270102-46 seq=46 exp=1798942967",
+      "advancedStatus": "pack_id=20270102-47 seq=47 exp=1798943407",
       "candidateCount": 1,
       "detail": "Reader-state JSON was exported only after shared verifier acceptance.",
       "kind": "backend",
-      "lastChecked": "02:22",
+      "lastChecked": "02:30",
       "name": "Backend verifier",
       "severity": "ok",
       "userStatus": "Verified"
@@ -13,15 +13,8 @@
   ],
   "pack": {
     "date": "2027-01-02",
-    "expiresAt": "2027-01-03 02:22",
+    "expiresAt": "2027-01-03 02:30",
     "items": [
-      {
-        "channel": "Vahid Online",
-        "language": "en",
-        "text": "Donald Trump said that if he decides to carry out military attacks on the Islamic Republic, he will not inform in advance. He emphasized that no immediate military action is currently planned, but the Islamic Republic behaves badly and even copies his expressions.",
-        "time": "02:28",
-        "ts": 1798770533
-      },
       {
         "channel": "Iran International",
         "language": "en",
@@ -1407,14 +1400,21 @@
         "text": "A senior Israeli official said Israel informed the US after the attack that it has \"strong evidence\" indicating Khamenei was present at the site targeted in the attack. The official said Israel is still trying to determine whether Khamenei was killed or not.",
         "time": "02:18",
         "ts": 1798856332
+      },
+      {
+        "channel": "InfoIran",
+        "language": "en",
+        "text": "According to a report attributed to Raja News, Ali Bagheri Kani, a deputy secretary of Iran’s Supreme National Security Council, has been killed in US-Israeli strikes. The original report and his death have not been independently confirmed.",
+        "time": "02:30",
+        "ts": 1798857006
       }
     ],
     "language": "en",
-    "packId": "20270102-46",
-    "sequence": 46,
+    "packId": "20270102-47",
+    "sequence": 47,
     "source": "GitHub static mirror English",
     "status": "Verified backend pack",
-    "updatedAt": "02:22"
+    "updatedAt": "02:30"
   },
   "verified": true
 }
